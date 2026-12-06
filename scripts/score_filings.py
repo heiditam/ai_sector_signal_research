@@ -1,7 +1,7 @@
 """
 Download and score SEC 8-K earnings releases (Item 2.02, Exhibit 99) for every ticker.
 
-    caffeinate -i python3 scripts/score_filings.py > logs/score_filings.log 2>&1
+    caffeinate -i py312 scripts/score_filings.py >> logs/score_filings.log 2>&1
     python3 scripts/score_filings.py --time-only NVDA MMM     # estimate run time first
 
 - Run from the repository root, after data_cleaning_v3.ipynb has saved sp500_tickers.csv.
@@ -33,6 +33,7 @@ START, END = '2014-01-01', date.today().strftime('%Y-%m-%d')   # 2014 gives a pr
 NLI_MODEL = 'MoritzLaurer/deberta-v3-base-zeroshot-v2.0'
 THRESHOLD = 0.8          # NLI entailment probability needed to count a sentence toward a topic
 MAX_CANDIDATES = 60      # sentences per filing sent to the NLI model
+CHUNK_SIZE = 160         # sentences per model call; a multiple of 16 and 32 keeps batches unchanged
 
 # Each topic is a plain-English hypothesis the model checks against a sentence
 TOPICS = {
@@ -205,9 +206,22 @@ def load_models():
     return nli, finbert
 
 
+def chunks(items, size=CHUNK_SIZE):
+    for i in range(0, len(items), size):
+        yield items[i:i + size]
+
+
+def free_gpu_memory():
+    import torch
+    if torch.backends.mps.is_available():
+        torch.mps.empty_cache()
+
+
 def score_ticker(texts, nli, finbert):
-    """Topic shares and AI tone for each filing. All of a ticker's candidate sentences go to
-    the models in one call each, because every model call has a fixed start-up cost."""
+    """Topic shares and AI tone for each filing. A ticker's candidate sentences go to the models
+    in chunks of CHUNK_SIZE, freeing GPU memory between chunks, so memory stays flat even for
+    tickers with 1,000+ sentences (LVS). Chunking does not change the scores: a chunk of 160
+    sentences is exactly 60 NLI batches (160 x 6 claims / 16) and 5 FinBERT batches (160 / 32)."""
     filings, all_cands = [], []
     for text in texts['Text']:
         sents = split_sentences(clean_filing_text(text))
@@ -216,16 +230,18 @@ def score_ticker(texts, nli, finbert):
         all_cands.extend(cands)
 
     nli_out = []
-    if all_cands:
-        nli_out = nli(all_cands, candidate_labels=list(TOPICS.values()),
-                      hypothesis_template='{}', multi_label=True, batch_size=16)
-        nli_out = [nli_out] if isinstance(nli_out, dict) else nli_out
+    for chunk in chunks(all_cands):
+        out = nli(chunk, candidate_labels=list(TOPICS.values()),
+                  hypothesis_template='{}', multi_label=True, batch_size=16)
+        nli_out.extend([out] if isinstance(out, dict) else out)
+        free_gpu_memory()
     is_ai = [bool(AI_RE.search(s)) for s in all_cands]
     ai_sents = [s for s, a in zip(all_cands, is_ai) if a]
     tone = []
-    if ai_sents:
-        tone = [r['score'] if r['label'] == 'positive' else -r['score'] if r['label'] == 'negative' else 0.0
-                for r in finbert(ai_sents, batch_size=32)]
+    for chunk in chunks(ai_sents):
+        tone.extend(r['score'] if r['label'] == 'positive' else -r['score'] if r['label'] == 'negative' else 0.0
+                    for r in finbert(chunk, batch_size=32))
+        free_gpu_memory()
     tone_iter = iter(tone)
     tone_by_cand = [next(tone_iter) if a else None for a in is_ai]
 
