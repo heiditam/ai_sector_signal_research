@@ -34,6 +34,7 @@ NLI_MODEL = 'MoritzLaurer/deberta-v3-base-zeroshot-v2.0'
 THRESHOLD = 0.8          # NLI entailment probability needed to count a sentence toward a topic
 MAX_CANDIDATES = 60      # sentences per filing sent to the NLI model
 CHUNK_SIZE = 160         # sentences per model call; a multiple of 16 and 32 keeps batches unchanged
+RETRY_BATCH = 2          # batch size for a chunk that ran out of GPU memory
 
 # Each topic is a plain-English hypothesis the model checks against a sentence
 TOPICS = {
@@ -217,6 +218,23 @@ def free_gpu_memory():
         torch.mps.empty_cache()
 
 
+def run_with_retry(model, chunk, batch_size, **kwargs):
+    """Run one chunk; if the GPU runs out of memory, free it and retry with batches of
+    RETRY_BATCH. Only chunks that would otherwise fail are affected; smaller batches change
+    scores only by floating-point rounding (less padding)."""
+    try:
+        return model(chunk, batch_size=batch_size, **kwargs)
+    except RuntimeError as e:
+        if 'out of memory' not in str(e):
+            raise
+        free_gpu_memory()
+        print(f'    out of GPU memory; retrying {len(chunk)} sentences with batch size {RETRY_BATCH}',
+              flush=True)
+        return model(chunk, batch_size=RETRY_BATCH, **kwargs)
+    finally:
+        free_gpu_memory()
+
+
 def score_ticker(texts, nli, finbert):
     """Topic shares and AI tone for each filing. A ticker's candidate sentences go to the models
     in chunks of CHUNK_SIZE, freeing GPU memory between chunks, so memory stays flat even for
@@ -231,17 +249,15 @@ def score_ticker(texts, nli, finbert):
 
     nli_out = []
     for chunk in chunks(all_cands):
-        out = nli(chunk, candidate_labels=list(TOPICS.values()),
-                  hypothesis_template='{}', multi_label=True, batch_size=16)
+        out = run_with_retry(nli, chunk, 16, candidate_labels=list(TOPICS.values()),
+                             hypothesis_template='{}', multi_label=True)
         nli_out.extend([out] if isinstance(out, dict) else out)
-        free_gpu_memory()
     is_ai = [bool(AI_RE.search(s)) for s in all_cands]
     ai_sents = [s for s, a in zip(all_cands, is_ai) if a]
     tone = []
     for chunk in chunks(ai_sents):
         tone.extend(r['score'] if r['label'] == 'positive' else -r['score'] if r['label'] == 'negative' else 0.0
-                    for r in finbert(chunk, batch_size=32))
-        free_gpu_memory()
+                    for r in run_with_retry(finbert, chunk, 32))
     tone_iter = iter(tone)
     tone_by_cand = [next(tone_iter) if a else None for a in is_ai]
 
