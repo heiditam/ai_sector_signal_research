@@ -1,0 +1,197 @@
+% !TEX TS-program = xelatex
+% !BIB TS-program = bibtex
+% v3 draft. v1 (19 AI-sector stocks, keyword counts) is in paper_2col.tex and is left unchanged.
+% Sections marked \tbd{} wait for the rebuild and the confirmatory runs; do not fill them before then.
+\documentclass[10pt,letterpaper]{article}
+\usepackage{style/dsc180reportstyle}
+\usepackage{pdfpages}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{geometry}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\geometry{margin=0.75in}
+\setlength{\columnsep}{0.25in}
+\sloppy
+
+\newcommand{\tbd}[1]{\textcolor{red}{[TBD: #1]}}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%% Title and Authors
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{AI Disclosure in Earnings Releases, 2015--2025: \\Measurement and a Pre-Registered Test of Return Predictability}
+
+\author{
+  Heidi Tam \\
+  {\tt ht546@cornell.edu}
+}
+
+\begin{document}
+
+\maketitle
+
+\begin{center}
+\begin{minipage}{0.75\textwidth}
+\begin{abstract}
+\textcolor{black}{
+    We measure how S\&P 500 companies discuss artificial intelligence in their quarterly earnings releases (SEC Form 8-K, Item 2.02) from 2015 to 2025, and test whether that language predicts returns. Using zero-shot natural language inference (NLI) and FinBERT on about 26,000 releases from a point-in-time universe of 600 stocks, we find that the share of releases mentioning AI rose from 1.3\% in 2015 to 23.8\% in 2025, that this language is concentrated in information technology, and that it is almost entirely one-directional: in 2025, 151 releases reported growing AI demand and 2 reported weakening demand. We then test, under a design registered before the text was rescored, whether changes in AI-demand, capital-expenditure, and AI-tone language add predictive value beyond price features for sector-relative returns. \tbd{primary $\Delta$IC result, event-study and Fama--MacBeth results, 2026 holdout}. The design follows from a lesson in our earlier study, in which a one-day lookahead error turned a null result into a highly significant one.
+}
+\begin{center}
+\small \textbf{Code:} \href{https://github.com/heiditam/ai_sector_signal_research}{GitHub repository}
+\maketoc
+\end{center}
+
+\end{abstract}
+\end{minipage}
+\end{center}
+\clearpage
+
+\twocolumn
+
+\section{Introduction}
+Following the release of ChatGPT in November 2022, generative AI spread quickly across industries. In 2025, over 60\% of the capital expenditure of the four largest hyperscalers (\$156B of \$260B) went toward AI, including GPUs and data centers \cite{shieldops2025hyperscaler}. Firms increasingly describe AI demand and AI investment to investors, which raises two questions: \textit{how has this disclosure changed, and does it contain information about future returns that prices do not already reflect?}
+
+We study earnings releases furnished under Item 2.02 of Form 8-K (Exhibit 99). Because they are furnished rather than filed, they face less legal scrutiny than audited reports and largely reflect how management chooses to frame its results \cite{sec_form8k}. They are also mandated, timestamped to the second by the SEC, and consistently structured across firms.
+
+Our earlier study tested keyword counts for 19 AI-sector stocks and found no incremental value beyond volatility. It also found that an off-by-one error in the target had produced an IC of 0.061, and that even one day of overlap between the label window and the feature date turned the null result into a highly significant one. This study addresses that study's limitations (a hand-picked universe, keyword counts that ignore direction, a short sample) and its main methodological lesson: the confirmatory tests, sample, and features were registered in writing before the filings were rescored, and 2026 is sealed as a holdout.
+
+\noindent This motivates two research questions:
+
+\noindent\setlength{\fboxsep}{4pt}\fbox{
+    \parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule-4pt\relax}{
+        \small\begin{description}\setlength{\leftmargin}{0pt}
+            \item[RQ1.] How did AI-related disclosure in S\&P 500 earnings releases change from 2015 to 2025, across time, sectors, and direction (growing versus weakening demand)?
+            \item[RQ2.] Do changes in AI-demand, capital-expenditure, and AI-tone language add predictive value beyond price features for sector-relative returns, in a daily model, around each release, and in Fama--MacBeth regressions?
+        \end{description}
+    }}
+
+This paper makes three contributions. First, it measures AI disclosure with NLI, which distinguishes growing from weakening demand, rather than with keyword counts. Second, it documents how that disclosure evolved across the S\&P 500 over eleven years. Third, it tests return predictability in a pre-registered design with a point-in-time universe, a sealed holdout, and automated checks against lookahead bias.
+
+\subsection{Related Works}
+Prior work shows that text can predict stock returns. Ke, Kelly, and Xiu extract return-relevant sentiment from news without pre-existing dictionaries \cite{ke2019text}. In \textit{Lazy Prices}, Cohen, Malloy, and Nguyen show that changes in a firm's 10-K and 10-Q relative to its previous filings predict lower future returns, because investors are inattentive to subtle changes \cite{cohen2020lazy}; we follow them in measuring each signal as a change from the firm's previous release. Loughran and McDonald show that general-purpose sentiment dictionaries misclassify most finance words \cite{https://doi.org/10.1111/j.1540-6261.2010.01625.x}; their lexicon also predates generative AI. FinBERT adapts BERT to financial text \cite{araci2019finbert}, and zero-shot NLI classifies text against labels written in plain English, with no task-specific training data \cite{laurer2023zeroshot}.
+
+Gu, Kelly, and Xiu find that tree ensembles capture nonlinear interactions among return predictors and that volatility and momentum are among the most informative \cite{10.1093/rfs/hhaa009}. We use LightGBM with these price features as the baseline, and report Fama--MacBeth regressions \cite{fama1973risk}, the standard test in empirical finance, alongside the machine-learning evaluation.
+
+\section{Methodology}
+
+\subsection{Universe and Prices}
+The universe is the S\&P 500 as it stood on each date, reconstructed from the index's change history. Of the 762 stocks that were members at some point from 2014, 259 have since been removed. yfinance provides usable prices (at least 95\% of membership days) for 97 of them, giving a universe of 600 stocks: the 503 current members and 97 former members. A stock enters the sample only on days it was in the index. Adding the former members raises coverage of the index's members from 65\% to 77\% in 2015 and from 94\% to 98\% in 2025. The remaining 162 former members are missing; we measure the effect of this survivorship bias by repeating the primary test on the 503 current members. Sectors follow today's GICS classification; for former members they were assigned by hand.
+
+Daily prices and volume start in 2014, so that the 52-week-high feature has a full year of history by January 2015. The development sample is 2015--2025.
+
+\subsection{Filing Text and Scoring}
+We collect Exhibit 99 of every Item 2.02 filing from SEC EDGAR from 2014, so that each 2015 release has a previous release to compare against. In total we score 30,630 releases from 2014 to 2026 (median 53 per company). Text is cleaned (HTML, dates, and dollar amounts removed; wrapped lines rejoined) and split into sentences, protecting common abbreviations. Sentences that mention AI, chips, data centers, or capital spending are kept as candidates (at most 60 per release).
+
+Each candidate sentence is scored by a zero-shot NLI model (DeBERTa-v3, \texttt{deberta-v3-base-zeroshot-v2.0}) against six plain-English claims, for example \textit{``The company reports growing customer demand for its AI products or services.''} A sentence counts toward a topic when the entailment probability is at least 0.8. For release $f$ of company $i$, the share for topic $c$ is
+\[
+s_{i,c,f} = \frac{\left|\{\text{sentences in } f \text{ implying } c\}\right|}{\left|\{\text{sentences in } f\}\right|},
+\]
+and the four registered signals are
+\begin{itemize}[leftmargin=1em,itemsep=0pt]
+    \item \texttt{ai\_demand\_net}: share of growing-AI-demand sentences minus share of weakening-AI-demand sentences;
+    \item \texttt{capex\_net}: share of rising-capital-spending sentences minus share of falling-capital-spending sentences;
+    \item \texttt{ai\_tone}: mean FinBERT sentiment of the release's AI sentences, from $-1$ to $+1$ (0 if there are none);
+    \item \texttt{ai\_sentence\_ratio}: share of sentences that mention AI.
+\end{itemize}
+\tbd{NLI accuracy against hand-labeled sentences: threshold chosen on one half, precision and recall reported on the other (registered 2026-11-29)}.
+
+\textbf{Timing.} Each release is assigned to the first trading day whose 4 pm ET close comes after the SEC accepted the filing, so a release filed after the close is first used the next trading day.
+
+\subsection{Daily Panel}
+Each row is a stock and a trading day. \textbf{Price features:} returns over 1, 3, 5, 10, and 20 days; volatility over 5 and 20 days; 14-day RSI; returns relative to SOXX and QQQ; volume relative to its 20-day average; and distance from the 52-week high. \textbf{Filing features:} the most recent release's signals, carried forward for up to 120 days. \textbf{News features:} FinBERT sentiment of EODHD headlines, article count, share of positive headlines, and EODHD's own sentiment score, assigned by the same 4 pm rule. EODHD covers 0--3\% of weekdays for typical stocks before 2021 and 31--63\% from 2021, so news features are set to missing before 2021-01-01. All features are converted to percentile ranks within GICS sector and date.
+
+\textbf{Target.} The forward return $R_{i,t} = \sum_{h=1}^{5} r_{i,t+h}$ is compared with the median of the stock's sector $S(i)$ on the same day,
+\[
+y_{i,t} = \mathbf{1}\!\left[ R_{i,t} > \operatorname*{median}_{j \in S(i)} R_{j,t} \right],
+\]
+which removes market and sector direction and gives a roughly 50/50 class balance.
+
+\subsection{Pre-Registration and Holdout}
+The sample, features, and tests below were registered on 2026-11-27, before the filings were rescored, together with a list of every result seen before that date. Later changes are recorded in a dated deviation log. Rows from 2026 were moved to separate files before any confirmatory test, and SHA-256 hashes of those files were committed to the repository; automated tests check that the development data end on 2025-12-23 (the last day whose five-day target uses only 2025 prices) and that the sealed files still match their hashes. The 2026 holdout is run once, after all development analyses.
+
+\subsection{Tests}
+\textbf{Daily model (primary).} A LightGBM classifier (600 trees, learning rate 0.05, 31 leaves, fixed seed) is trained with walk-forward validation: five expanding folds, a 21-trading-day gap between training and test periods, and early stopping on the last 15\% of each training window after a five-day purge. The primary test is $\Delta$IC, the full model's daily IC minus that of a price-only model, averaged over all development test days and tested with Newey--West standard errors (20 lags), two-sided, $\alpha = 0.05$. % TODO: the pre-registration says "daily rank IC"; training_v3 computes Pearson IC on the 0/1 label. Resolve before running.
+Secondary tests, Holm-corrected within their family, are feature-group ablations and the value of news on 2021--2025 test days.
+
+\textbf{Event study.} With one row per release, we regress sector-relative drift on the change in each signal since the company's previous release, controlling for the announcement return (day $D$ to $D+1$), \texttt{ret\_20d}, and \texttt{vol\_20d}. Regressions are run each calendar quarter on percentile ranks, and the mean slope is tested with Newey--West standard errors (2 lags). The primary window is $D+2$ to $D+21$ (four tests, Holm); $D+2$ to $D+6$ and $D+2$ to $D+61$ are secondary (eight tests, Holm). A release is excluded from a window that ends in 2026.
+
+\textbf{Daily Fama--MacBeth.} Every fifth trading day, so that five-day returns do not overlap, we regress sector-relative five-day returns on one text feature and controls (\texttt{ret\_5d}, \texttt{ret\_20d}, \texttt{vol\_20d}, distance from the 52-week high), all as centered percentile ranks within sector and date. Mean slopes are tested with Newey--West standard errors (4 lags), Holm-corrected across the four text features.
+
+\section{Results}
+
+\subsection{How AI Disclosure Changed (RQ1)}
+These results describe the text only and use no returns.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Share of earnings releases with each signal, by year (\%).}
+\label{tab:trend}
+\begin{tabular}{@{}l r r r@{}}
+\toprule
+\textbf{Year} & \textbf{Mentions AI} & \textbf{AI demand} & \textbf{Capex} \\
+\midrule
+2015 & 1.3 & 0.3 & 9.0 \\
+2016 & 1.6 & 0.3 & 8.8 \\
+2017 & 2.8 & 0.4 & 8.3 \\
+2018 & 3.8 & 0.9 & 8.7 \\
+2019 & 3.8 & 0.6 & 9.9 \\
+2020 & 4.9 & 0.2 & 13.4 \\
+2021 & 5.3 & 0.4 & 10.9 \\
+2022 & 5.8 & 0.6 & 11.0 \\
+2023 & 10.0 & 2.2 & 10.8 \\
+2024 & 18.8 & 4.5 & 12.0 \\
+2025 & 23.8 & 6.2 & 11.1 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+{\scriptsize \textit{Note:} Columns are the share of releases with a nonzero \texttt{ai\_sentence\_ratio}, \texttt{ai\_demand\_net}, and \texttt{capex\_net}. Year is the year the SEC accepted the filing. Source: \texttt{descriptives\_v3.ipynb}.}
+\end{table}
+
+\textbf{AI disclosure rose sharply after ChatGPT.} The share of releases mentioning AI rose from 1.3\% in 2015 to 5.8\% in 2022, then to 23.8\% in 2025 (Table~\ref{tab:trend}). The mean share of AI sentences per release rose about twentyfold, from 0.03\% to 0.62\%. Before 2023, more than 94\% of releases contain no AI sentence.
+
+\textbf{It is concentrated in technology.} In 2023--2025, 54\% of information technology releases and 36\% of communication services releases mention AI, compared with 2--15\% in every other sector. Because features are ranked within sector, the AI signals vary mainly among technology firms.
+
+\textbf{It is almost entirely positive in direction.} Releases reporting growing AI demand rose from 13 in 2022 to 151 in 2025, while releases reporting weakening AI demand numbered 0--3 a year from 2023 to 2025. The mean tone of AI sentences was similar in 2019 (0.34) and 2025 (0.36). Capital-spending language is the exception: in 2025, 244 releases described rising and 48 described falling capital spending, and it appears in 9--13\% of releases in every year.
+
+\textbf{The measure identifies the expected firms.} The ten companies with the most AI-demand language in 2025 include Super Micro Computer, Corning, Adobe, Dell, Cadence, Cisco, NVIDIA, IBM, and Broadcom.
+
+\subsection{Return Predictability (RQ2)}
+\tbd{daily model: fold table, mean daily IC, primary $\Delta$IC with Newey--West $p$; ablations; news on 2021--2025}
+
+\tbd{event study: slopes and Holm-adjusted $p$ for the four signals at $D+2$ to $D+21$; secondary windows}
+
+\tbd{daily Fama--MacBeth: mean slopes and Holm-adjusted $p$}
+
+\tbd{robustness: primary test on the 503 current members}
+
+\tbd{2026 holdout, run once}
+
+\section{Discussion}
+
+\subsection{Limitations}
+\textbf{Sparse signals.} Before 2023, AI signals are zero in most releases, so a test averaged over 2015--2025 has little variation to work with in its first eight years; a true effect concentrated in 2023--2025 could go undetected. \texttt{capex\_net} is the only text feature with steady variation across the full sample.
+
+\textbf{One-directional language.} Because firms rarely report weakening AI demand, \texttt{ai\_demand\_net} largely measures whether a release discusses growing AI demand. \texttt{ai\_tone} is set to 0 for releases without AI sentences, so it does not distinguish a release with no AI discussion from one with neutral AI discussion.
+
+\textbf{Coverage.} 162 former index members lack usable prices. Some companies that reorganized under a new SEC registrant (for example BlackRock, APA, and Bunge) have fewer historical releases than their listing history implies. Sectors for former members use today's GICS structure and were assigned by hand. News is available only from 2021.
+
+\subsection{Implications}
+\tbd{after results}
+
+\section{Conclusion}
+\tbd{after results}
+
+\newpage
+{\small
+\bibliographystyle{plain}
+\bibliography{references}
+}
+
+\section*{Use of Generative AI}
+Claude (Anthropic) was used to assist with debugging analysis code, reviewing
+statistical methodology, and editing and formatting the manuscript. The author
+designed the study, ran all analyses, verified all results, and takes full
+responsibility for the content.
+
+\end{document}

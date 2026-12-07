@@ -93,3 +93,1388 @@ Traceback (most recent call last):
     return self._sslobj.read(len)
            ^^^^^^^^^^^^^^^^^^^^^^
 KeyboardInterrupt
+Traceback (most recent call last):
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 311, in <module>
+    main()
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 252, in main
+    from edgar import set_identity
+ImportError: cannot import name 'set_identity' from 'edgar' (/opt/anaconda3/lib/python3.11/site-packages/edgar/__init__.py)
+600 tickers, 2014-01-01 to 2026-11-29
+Model device: mps
+Device set to use mps
+Device set to use mps
+  ABBV: 73 filings, 8 candidate sentences, text 23s, scoring 2s
+  ABNB: 24 filings, 96 candidate sentences, text 12s, scoring 9s
+  ABT: 56 filings, 3 candidate sentences, text 24s, scoring 2s
+  ACGL: 62 filings, 12 candidate sentences, text 18s, scoring 2s
+  ACN: 52 filings, 41 candidate sentences, text 15s, scoring 5s
+  ADBE: 51 filings, 44 candidate sentences, text 11s, scoring 6s
+  ADI: 52 filings, 73 candidate sentences, text 14s, scoring 11s
+  ADM: 54 filings, 9 candidate sentences, text 21s, scoring 4s
+  ADP: 53 filings, 12 candidate sentences, text 22s, scoring 3s
+  ADSK: 56 filings, 121 candidate sentences, text 15s, scoring 19s
+  AEE: 52 filings, 47 candidate sentences, text 17s, scoring 6s
+  AEP: 52 filings, 27 candidate sentences, text 18s, scoring 3s
+  AES: 42 filings, 197 candidate sentences, text 18s, scoring 21s
+  AFL: 53 filings, 0 candidate sentences, text 107s, scoring 1s
+  AIG: 60 filings, 24 candidate sentences, text 78s, scoring 27s
+  AIV: 50 filings, 188 candidate sentences, text 56s, scoring 284s
+  AIZ: 58 filings, 4 candidate sentences, text 24s, scoring 9s
+  AJG: 52 filings, 9 candidate sentences, text 35s, scoring 15s
+  AKAM: 52 filings, 241 candidate sentences, text 21s, scoring 62s
+  ALB: 56 filings, 156 candidate sentences, text 22s, scoring 198s
+25/600 tickers done (21 min)
+  ALGN: 52 filings, 76 candidate sentences, text 15s, scoring 46s
+  ALK: 52 filings, 47 candidate sentences, text 36s, scoring 14s
+  ALL: 60 filings, 1 candidate sentences, text 28s, scoring 2s
+  ALLE: 53 filings, 143 candidate sentences, text 20s, scoring 75s
+  AMAT: 51 filings, 98 candidate sentences, text 28s, scoring 17s
+  AMCR: 30 filings, 14 candidate sentences, text 16s, scoring 5s
+  AMD: 55 filings, 855 candidate sentences, text 19s, scoring 128s
+  AME: 52 filings, 10 candidate sentences, text 15s, scoring 6s
+  AMG: 52 filings, 0 candidate sentences, text 16s, scoring 0s
+  AMGN: 52 filings, 253 candidate sentences, text 22s, scoring 84s
+  AMP: 51 filings, 5 candidate sentences, text 28s, scoring 3s
+  AMT: 52 filings, 720 candidate sentences, text 25s, scoring 498s
+  AMTM: 9 filings, 12 candidate sentences, text 6s, scoring 3s
+  AMZN: 52 filings, 498 candidate sentences, text 21s, scoring 141s
+  AN: 53 filings, 68 candidate sentences, text 29s, scoring 18s
+  ANET: 50 filings, 201 candidate sentences, text 18s, scoring 55s
+  AON: 52 filings, 338 candidate sentences, text 26s, scoring 63s
+  AOS: 55 filings, 67 candidate sentences, text 12s, scoring 34s
+  APA: 28 filings, 225 candidate sentences, text 12s, scoring 53s
+  APD: 54 filings, 500 candidate sentences, text 26s, scoring 70s
+  APH: 62 filings, 51 candidate sentences, text 18s, scoring 7s
+  APO: 20 filings, 0 candidate sentences, text 7s, scoring 0s
+  APP: 24 filings, 15 candidate sentences, text 5s, scoring 3s
+  APTV: 58 filings, 93 candidate sentences, text 19s, scoring 55s
+  ARE: 53 filings, 263 candidate sentences, text 158s, scoring 74s
+50/600 tickers done (56 min)
+  ARES: 52 filings, 11 candidate sentences, text 25s, scoring 9s
+  ATI: 58 filings, 110 candidate sentences, text 21s, scoring 11s
+  ATO: 52 filings, 178 candidate sentences, text 16s, scoring 27s
+  AVGO: 34 filings, 152 candidate sentences, text 12s, scoring 25s
+  AVY: 52 filings, 22 candidate sentences, text 32s, scoring 22s
+  AWK: 56 filings, 179 candidate sentences, text 15s, scoring 49s
+  AXON: 52 filings, 251 candidate sentences, text 21s, scoring 63s
+  AXP: 52 filings, 22 candidate sentences, text 17s, scoring 22s
+  AYI: 52 filings, 11 candidate sentences, text 15s, scoring 11s
+  AZO: 52 filings, 8 candidate sentences, text 16s, scoring 9s
+  BA: 57 filings, 79 candidate sentences, text 21s, scoring 28s
+  BAC: 53 filings, 27 candidate sentences, text 29s, scoring 10s
+  BALL: 52 filings, 90 candidate sentences, text 18s, scoring 27s
+  BAX: 55 filings, 100 candidate sentences, text 26s, scoring 23s
+  BBWI: 84 filings, 16 candidate sentences, text 20s, scoring 17s
+  BBY: 52 filings, 42 candidate sentences, text 26s, scoring 8s
+  BDX: 59 filings, 33 candidate sentences, text 26s, scoring 36s
+  BE: 35 filings, 57 candidate sentences, text 12s, scoring 16s
+  BEN: 52 filings, 2 candidate sentences, text 32s, scoring 1s
+  BF-B: 51 filings, 24 candidate sentences, text 16s, scoring 3s
+  BG: 12 filings, 12 candidate sentences, text 4s, scoring 4s
+  BHF: 43 filings, 2 candidate sentences, text 18s, scoring 1s
+  BIIB: 52 filings, 115 candidate sentences, text 18s, scoring 29s
+  BIO: 53 filings, 52 candidate sentences, text 26s, scoring 24s
+Traceback (most recent call last):
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 311, in <module>
+    main()
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 278, in main
+    scores, n = score_ticker(texts, nli, finbert)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 220, in score_ticker
+    nli_out = nli(all_cands, candidate_labels=list(TOPICS.values()),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 206, in __call__
+    return super().__call__(sequences, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1360, in __call__
+    outputs = list(final_iterator)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 124, in __next__
+    item = next(self.iterator)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 269, in __next__
+    processed = self.infer(next(self.iterator), **self.params)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1286, in forward
+    model_outputs = self._forward(model_inputs, **forward_params)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 229, in _forward
+    outputs = self.model(**model_inputs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 1179, in forward
+    outputs = self.deberta(
+              ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 874, in forward
+    encoder_outputs = self.encoder(
+                      ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 674, in forward
+    output_states, attn_weights = layer_module(
+                                  ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 451, in forward
+    layer_output = self.output(intermediate_output, attention_output)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 421, in forward
+    hidden_states = self.LayerNorm(hidden_states + input_tensor)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/normalization.py", line 217, in forward
+    return F.layer_norm(
+           ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/functional.py", line 2900, in layer_norm
+    return torch.layer_norm(
+           ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+600 tickers, 2014-01-01 to 2026-11-30
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+  BKNG: 53 filings, 55 candidate sentences, text 0s, scoring 6s
+75/600 tickers done (0 min)
+  BKR: 39 filings, 180 candidate sentences, text 15s, scoring 14s
+  BLDR: 57 filings, 111 candidate sentences, text 22s, scoring 14s
+  BLK: 9 filings, 2 candidate sentences, text 14s, scoring 2s
+  BMY: 52 filings, 3 candidate sentences, text 29s, scoring 2s
+  BNY: 55 filings, 4 candidate sentences, text 45s, scoring 10s
+  BR: 60 filings, 132 candidate sentences, text 32s, scoring 15s
+  BRK-B: 39 filings, 0 candidate sentences, text 9s, scoring 0s
+  BRO: 50 filings, 0 candidate sentences, text 18s, scoring 0s
+  BSX: 58 filings, 2 candidate sentences, text 24s, scoring 7s
+  BWA: 48 filings, 132 candidate sentences, text 17s, scoring 17s
+  BX: 53 filings, 8 candidate sentences, text 48s, scoring 7s
+  BXP: 52 filings, 368 candidate sentences, text 133s, scoring 44s
+  C: 61 filings, 3 candidate sentences, text 72s, scoring 2s
+  CAG: 54 filings, 41 candidate sentences, text 29s, scoring 9s
+  CAH: 56 filings, 11 candidate sentences, text 29s, scoring 6s
+  CARR: 27 filings, 104 candidate sentences, text 16s, scoring 11s
+  CASY: 80 filings, 114 candidate sentences, text 29s, scoring 10s
+  CAT: 54 filings, 88 candidate sentences, text 42s, scoring 7s
+  CB: 60 filings, 6 candidate sentences, text 18s, scoring 2s
+  CBOE: 54 filings, 58 candidate sentences, text 24s, scoring 5s
+  CBRE: 54 filings, 235 candidate sentences, text 25s, scoring 42s
+  CCI: 55 filings, 918 candidate sentences, text 35s, scoring 130s
+  CCL: 50 filings, 107 candidate sentences, text 19s, scoring 29s
+  CDNS: 53 filings, 120 candidate sentences, text 18s, scoring 28s
+  CDW: 54 filings, 142 candidate sentences, text 19s, scoring 129s
+100/600 tickers done (22 min)
+  CE: 53 filings, 154 candidate sentences, text 22s, scoring 36s
+  CEG: 19 filings, 30 candidate sentences, text 18s, scoring 4s
+  CF: 105 filings, 441 candidate sentences, text 60s, scoring 202s
+  CFG: 49 filings, 2 candidate sentences, text 65s, scoring 8s
+  CHD: 52 filings, 181 candidate sentences, text 18s, scoring 130s
+  CHRW: 54 filings, 112 candidate sentences, text 31s, scoring 11s
+Traceback (most recent call last):
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 311, in <module>
+    main()
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 278, in main
+    scores, n = score_ticker(texts, nli, finbert)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 220, in score_ticker
+    nli_out = nli(all_cands, candidate_labels=list(TOPICS.values()),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 206, in __call__
+    return super().__call__(sequences, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1360, in __call__
+    outputs = list(final_iterator)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 124, in __next__
+    item = next(self.iterator)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 269, in __next__
+    processed = self.infer(next(self.iterator), **self.params)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1286, in forward
+    model_outputs = self._forward(model_inputs, **forward_params)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 229, in _forward
+    outputs = self.model(**model_inputs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 1179, in forward
+    outputs = self.deberta(
+              ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 874, in forward
+    encoder_outputs = self.encoder(
+                      ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 674, in forward
+    output_states, attn_weights = layer_module(
+                                  ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 442, in forward
+    attention_output, att_matrix = self.attention(
+                                   ^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 375, in forward
+    self_output, att_matrix = self.self(
+                              ^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 255, in forward
+    rel_att = self.disentangled_attention_bias(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 329, in disentangled_attention_bias
+    c2p_att = torch.gather(
+              ^^^^^^^^^^^^^
+KeyboardInterrupt
+600 tickers, 2014-01-01 to 2026-12-01
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+  CHTR: 52 filings, 748 candidate sentences, text 0s, scoring 219s
+  CI: 31 filings, 1 candidate sentences, text 13s, scoring 6s
+  CIEN: 53 filings, 26 candidate sentences, text 24s, scoring 5s
+  CINF: 60 filings, 15 candidate sentences, text 34s, scoring 21s
+  CL: 53 filings, 136 candidate sentences, text 24s, scoring 26s
+  CLF: 57 filings, 91 candidate sentences, text 16s, scoring 9s
+  CLX: 53 filings, 10 candidate sentences, text 12s, scoring 2s
+  CMCSA: 52 filings, 521 candidate sentences, text 27s, scoring 329s
+  CME: 52 filings, 8 candidate sentences, text 22s, scoring 87s
+  CMG: 52 filings, 4 candidate sentences, text 24s, scoring 26s
+  CMI: 51 filings, 37 candidate sentences, text 27s, scoring 9s
+  CMS: 53 filings, 14 candidate sentences, text 18s, scoring 4s
+  CNC: 55 filings, 130 candidate sentences, text 264s, scoring 108s
+SGML fetch failed for 0001193125-15-367125, falling back to homepage: peer closed connection without sending complete message body (incomplete chunked read)
+  CNP: 56 filings, 83 candidate sentences, text 747s, scoring 50s
+  CNX: 56 filings, 329 candidate sentences, text 36s, scoring 1234s
+  COF: 52 filings, 0 candidate sentences, text 10s, scoring 0s
+  COHR: 52 filings, 43 candidate sentences, text 29s, scoring 26s
+Traceback (most recent call last):
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 311, in <module>
+    main()
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 276, in main
+    texts = load_text(ticker)
+            ^^^^^^^^^^^^^^^^^
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 191, in load_text
+    texts = fetch_filings(ticker)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 171, in fetch_filings
+    text = attachment.text()
+           ^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/edgar/attachments.py", line 432, in text
+    document = Document.parse(content)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/edgar/files/html.py", line 531, in parse
+    root = HtmlDocument.get_root(html)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/edgar/files/html_documents.py", line 476, in get_root
+    soup = BeautifulSoup(html, features='lxml')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/bs4/__init__.py", line 335, in __init__
+    self._feed()
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/bs4/__init__.py", line 478, in _feed
+    self.builder.feed(self.markup)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/bs4/builder/_lxml.py", line 380, in feed
+    self.parser.feed(markup)
+  File "src/lxml/parser.pxi", line 1361, in lxml.etree._FeedParser.feed
+  File "src/lxml/parser.pxi", line 1481, in lxml.etree._FeedParser.feed
+  File "src/lxml/parsertarget.pxi", line 161, in lxml.etree._TargetParserContext._handleParseResult
+  File "src/lxml/parsertarget.pxi", line 156, in lxml.etree._TargetParserContext._handleParseResult
+  File "src/lxml/etree.pyx", line 447, in lxml.etree._ExceptionContext._raise_if_stored
+  File "src/lxml/saxparser.pxi", line 451, in lxml.etree._handleSaxTargetStartNoNs
+  File "src/lxml/saxparser.pxi", line 466, in lxml.etree._callTargetSaxStart
+  File "src/lxml/parsertarget.pxi", line 94, in lxml.etree._PythonSaxParserTarget._handleSaxStart
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/bs4/builder/_lxml.py", line 303, in start
+    self.soup.handle_starttag(
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/bs4/__init__.py", line 749, in handle_starttag
+    tag = self.element_classes.get(Tag, Tag)(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/bs4/element.py", line 1262, in __init__
+    attrs = builder._replace_cdata_list_attribute_values(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/bs4/builder/__init__.py", line 315, in _replace_cdata_list_attribute_values
+    if attr in universal or (tag_specific and attr in tag_specific):
+                             ^^^^^^^^^^^^
+KeyboardInterrupt
+600 tickers, 2014-01-01 to 2026-12-01
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+  COIN: 24 filings, 29 candidate sentences, text 14s, scoring 16s
+  COO: 50 filings, 118 candidate sentences, text 23s, scoring 16s
+125/600 tickers done (1 min)
+  COP: 52 filings, 203 candidate sentences, text 26s, scoring 15s
+  COR: 52 filings, 111 candidate sentences, text 27s, scoring 24s
+  COST: 51 filings, 35 candidate sentences, text 13s, scoring 14s
+  COTY: 56 filings, 119 candidate sentences, text 41s, scoring 44s
+  CPAY: 53 filings, 38 candidate sentences, text 27s, scoring 35s
+  CPB: 54 filings, 154 candidate sentences, text 36s, scoring 30s
+  CPRI: 54 filings, 31 candidate sentences, text 24s, scoring 14s
+  CPRT: 54 filings, 0 candidate sentences, text 17s, scoring 0s
+  CPT: 51 filings, 159 candidate sentences, text 25s, scoring 19s
+  CRH: 12 filings, 42 candidate sentences, text 5s, scoring 16s
+  CRL: 52 filings, 43 candidate sentences, text 23s, scoring 23s
+  CRM: 52 filings, 283 candidate sentences, text 24s, scoring 63s
+  CRWD: 32 filings, 122 candidate sentences, text 13s, scoring 20s
+  CSCO: 52 filings, 98 candidate sentences, text 32s, scoring 41s
+  CSGP: 52 filings, 11 candidate sentences, text 74s, scoring 24s
+  CSX: 53 filings, 54 candidate sentences, text 26s, scoring 23s
+SGML fetch failed for 0000723254-21-000018, falling back to homepage: SEC returned HTML or XML content instead of expected SGML filing data. This may indicate an invalid request or temporary SEC server issue.
+  CTAS: 50 filings, 62 candidate sentences, text 37s, scoring 35s
+Traceback (most recent call last):
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 311, in <module>
+    main()
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 278, in main
+    scores, n = score_ticker(texts, nli, finbert)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 220, in score_ticker
+    nli_out = nli(all_cands, candidate_labels=list(TOPICS.values()),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 206, in __call__
+    return super().__call__(sequences, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1360, in __call__
+    outputs = list(final_iterator)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 124, in __next__
+    item = next(self.iterator)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 269, in __next__
+    processed = self.infer(next(self.iterator), **self.params)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1287, in forward
+    model_outputs = self._ensure_tensor_on_device(model_outputs, device=torch.device("cpu"))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1190, in _ensure_tensor_on_device
+    return {name: self._ensure_tensor_on_device(tensor, device) for name, tensor in inputs.items()}
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1198, in _ensure_tensor_on_device
+    return inputs.to(device)
+           ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+600 tickers, 2014-01-01 to 2026-12-02
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+  CTSH: 54 filings, 302 candidate sentences, text 1s, scoring 29s
+  CTVA: 32 filings, 8 candidate sentences, text 9s, scoring 1s
+  CVNA: 41 filings, 811 candidate sentences, text 17s, scoring 54s
+  CVS: 59 filings, 12 candidate sentences, text 27s, scoring 4s
+  CVX: 57 filings, 146 candidate sentences, text 20s, scoring 34s
+  CZR: 53 filings, 83 candidate sentences, text 19s, scoring 7s
+  D: 53 filings, 4 candidate sentences, text 27s, scoring 9s
+  DAL: 53 filings, 303 candidate sentences, text 23s, scoring 53s
+150/600 tickers done (6 min)
+  DASH: 24 filings, 15 candidate sentences, text 11s, scoring 3s
+  DD: 43 filings, 118 candidate sentences, text 15s, scoring 12s
+  DDOG: 29 filings, 160 candidate sentences, text 8s, scoring 23s
+  DE: 52 filings, 64 candidate sentences, text 36s, scoring 15s
+  DECK: 52 filings, 7 candidate sentences, text 11s, scoring 2s
+  DELL: 43 filings, 148 candidate sentences, text 17s, scoring 53s
+  DG: 52 filings, 94 candidate sentences, text 18s, scoring 28s
+  DGX: 53 filings, 126 candidate sentences, text 17s, scoring 46s
+  DHI: 55 filings, 26 candidate sentences, text 38s, scoring 21s
+  DHR: 67 filings, 73 candidate sentences, text 21s, scoring 24s
+  DIS: 31 filings, 102 candidate sentences, text 14s, scoring 10s
+  DLR: 66 filings, 2553 candidate sentences, text 0s, scoring 362s
+  DLTR: 54 filings, 47 candidate sentences, text 22s, scoring 14s
+  DOC: 52 filings, 62 candidate sentences, text 54s, scoring 53s
+  DOV: 58 filings, 105 candidate sentences, text 32s, scoring 49s
+  DOW: 31 filings, 60 candidate sentences, text 13s, scoring 8s
+  DPZ: 54 filings, 178 candidate sentences, text 15s, scoring 21s
+  DRI: 54 filings, 30 candidate sentences, text 16s, scoring 2s
+  DTE: 104 filings, 147 candidate sentences, text 50s, scoring 28s
+  DUK: 69 filings, 57 candidate sentences, text 80s, scoring 12s
+  DVA: 53 filings, 159 candidate sentences, text 28s, scoring 49s
+  DVN: 55 filings, 214 candidate sentences, text 27s, scoring 62s
+  DXC: 39 filings, 111 candidate sentences, text 18s, scoring 12s
+  DXCM: 63 filings, 4 candidate sentences, text 14s, scoring 2s
+  EBAY: 53 filings, 43 candidate sentences, text 19s, scoring 34s
+175/600 tickers done (31 min)
+  ECHO: 4 filings, 4 candidate sentences, text 4s, scoring 7s
+  ECL: 70 filings, 71 candidate sentences, text 35s, scoring 14s
+  ED: 53 filings, 0 candidate sentences, text 16s, scoring 0s
+  EFX: 54 filings, 49 candidate sentences, text 19s, scoring 33s
+  EG: 53 filings, 1 candidate sentences, text 25s, scoring 36s
+  EIX: 52 filings, 115 candidate sentences, text 24s, scoring 37s
+  EL: 52 filings, 91 candidate sentences, text 28s, scoring 87s
+  ELV: 54 filings, 4 candidate sentences, text 29s, scoring 4s
+  EME: 53 filings, 11 candidate sentences, text 14s, scoring 3s
+  EMN: 53 filings, 69 candidate sentences, text 20s, scoring 9s
+  EMR: 59 filings, 89 candidate sentences, text 25s, scoring 66s
+  ENPH: 53 filings, 52 candidate sentences, text 18s, scoring 31s
+600 tickers, 2014-01-01 to 2026-12-03
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+  EOG: 52 filings, 311 candidate sentences, text 1s, scoring 48s
+  EPAM: 53 filings, 59 candidate sentences, text 17s, scoring 7s
+  EQIX: 53 filings, 930 candidate sentences, text 27s, scoring 108s
+  EQT: 57 filings, 370 candidate sentences, text 22s, scoring 119s
+  ERIE: 52 filings, 0 candidate sentences, text 11s, scoring 0s
+  ES: 57 filings, 8 candidate sentences, text 18s, scoring 23s
+  ESS: 51 filings, 249 candidate sentences, text 51s, scoring 53s
+  ETN: 55 filings, 130 candidate sentences, text 41s, scoring 10s
+  ETR: 58 filings, 29 candidate sentences, text 57s, scoring 16s
+  ETSY: 49 filings, 119 candidate sentences, text 26s, scoring 34s
+  EVRG: 35 filings, 53 candidate sentences, text 8s, scoring 16s
+  EW: 53 filings, 119 candidate sentences, text 19s, scoring 12s
+  EXC: 51 filings, 138 candidate sentences, text 81s, scoring 13s
+200/600 tickers done (14 min)
+  EXE: 53 filings, 357 candidate sentences, text 22s, scoring 102s
+  EXPD: 71 filings, 38 candidate sentences, text 27s, scoring 16s
+  EXPE: 53 filings, 292 candidate sentences, text 48s, scoring 33s
+  EXR: 51 filings, 51 candidate sentences, text 17s, scoring 6s
+  F: 55 filings, 129 candidate sentences, text 17s, scoring 36s
+  FANG: 56 filings, 235 candidate sentences, text 33s, scoring 44s
+  FAST: 52 filings, 116 candidate sentences, text 17s, scoring 18s
+  FCX: 58 filings, 641 candidate sentences, text 98s, scoring 108s
+  FDS: 51 filings, 167 candidate sentences, text 23s, scoring 12s
+  FDX: 58 filings, 100 candidate sentences, text 22s, scoring 27s
+  FDXF: 3 filings, 2 candidate sentences, text 1s, scoring 1s
+  FE: 55 filings, 52 candidate sentences, text 15s, scoring 5s
+  FERG: 10 filings, 19 candidate sentences, text 3s, scoring 4s
+  FFIV: 54 filings, 53 candidate sentences, text 15s, scoring 12s
+  FICO: 52 filings, 114 candidate sentences, text 15s, scoring 30s
+  FIS: 60 filings, 277 candidate sentences, text 27s, scoring 36s
+  FISV: 57 filings, 116 candidate sentences, text 24s, scoring 23s
+  FITB: 52 filings, 1 candidate sentences, text 95s, scoring 19s
+  FIX: 52 filings, 53 candidate sentences, text 16s, scoring 34s
+  FLEX: 52 filings, 27 candidate sentences, text 16s, scoring 17s
+  FLR: 56 filings, 35 candidate sentences, text 13s, scoring 33s
+  FLS: 41 filings, 28 candidate sentences, text 22s, scoring 6s
+  FMC: 62 filings, 55 candidate sentences, text 18s, scoring 72s
+  FOSL: 53 filings, 3 candidate sentences, text 18s, scoring 2s
+  FOX: 32 filings, 0 candidate sentences, text 9s, scoring 0s
+225/600 tickers done (36 min)
+  FOXA: 32 filings, 0 candidate sentences, text 7s, scoring 0s
+  FRT: 52 filings, 74 candidate sentences, text 55s, scoring 25s
+  FSLR: 54 filings, 115 candidate sentences, text 18s, scoring 37s
+  FTI: 41 filings, 109 candidate sentences, text 27s, scoring 11s
+  FTNT: 54 filings, 210 candidate sentences, text 14s, scoring 19s
+  FTV: 47 filings, 32 candidate sentences, text 15s, scoring 4s
+  GD: 52 filings, 169 candidate sentences, text 20s, scoring 95s
+  GDDY: 50 filings, 140 candidate sentences, text 22s, scoring 64s
+600 tickers, 2014-01-01 to 2026-12-03
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+  GE: 55 filings, 20 candidate sentences, text 27s, scoring 5s
+  GEHC: 20 filings, 66 candidate sentences, text 8s, scoring 5s
+  GEN: 54 filings, 13 candidate sentences, text 18s, scoring 10s
+  GEV: 10 filings, 34 candidate sentences, text 3s, scoring 3s
+  GHC: 52 filings, 32 candidate sentences, text 20s, scoring 3s
+  GILD: 54 filings, 22 candidate sentences, text 22s, scoring 3s
+  GIS: 52 filings, 1 candidate sentences, text 27s, scoring 3s
+  GL: 52 filings, 0 candidate sentences, text 15s, scoring 1s
+  GLW: 53 filings, 130 candidate sentences, text 31s, scoring 35s
+  GM: 53 filings, 85 candidate sentences, text 25s, scoring 34s
+  GME: 56 filings, 114 candidate sentences, text 18s, scoring 23s
+  GNRC: 54 filings, 158 candidate sentences, text 18s, scoring 17s
+  GNW: 61 filings, 35 candidate sentences, text 27s, scoring 19s
+  GOOG: 46 filings, 238 candidate sentences, text 19s, scoring 46s
+  GOOGL: 46 filings, 238 candidate sentences, text 19s, scoring 34s
+  GPC: 53 filings, 49 candidate sentences, text 14s, scoring 21s
+  GPN: 57 filings, 16 candidate sentences, text 28s, scoring 13s
+250/600 tickers done (10 min)
+  GRMN: 55 filings, 59 candidate sentences, text 22s, scoring 29s
+  GS: 54 filings, 0 candidate sentences, text 39s, scoring 1s
+  GT: 55 filings, 101 candidate sentences, text 23s, scoring 82s
+  GWW: 52 filings, 103 candidate sentences, text 30s, scoring 56s
+  HAL: 15 filings, 108 candidate sentences, text 25s, scoring 69s
+  HAS: 54 filings, 12 candidate sentences, text 33s, scoring 30s
+  HBAN: 53 filings, 1 candidate sentences, text 31s, scoring 17s
+  HCA: 65 filings, 107 candidate sentences, text 32s, scoring 13s
+  HD: 52 filings, 17 candidate sentences, text 17s, scoring 4s
+  HIG: 57 filings, 2 candidate sentences, text 37s, scoring 3s
+  HII: 52 filings, 157 candidate sentences, text 46s, scoring 42s
+  HLT: 54 filings, 260 candidate sentences, text 35s, scoring 47s
+  HOG: 52 filings, 39 candidate sentences, text 15s, scoring 4s
+  HON: 65 filings, 162 candidate sentences, text 21s, scoring 25s
+  HONA: 3 filings, 5 candidate sentences, text 3s, scoring 1s
+  HOOD: 35 filings, 8 candidate sentences, text 10s, scoring 2s
+  HP: 55 filings, 188 candidate sentences, text 18s, scoring 22s
+  HPE: 55 filings, 276 candidate sentences, text 28s, scoring 240s
+  HPQ: 54 filings, 122 candidate sentences, text 37s, scoring 54s
+  HRB: 53 filings, 55 candidate sentences, text 24s, scoring 50s
+  HRL: 54 filings, 78 candidate sentences, text 27s, scoring 29s
+  HSIC: 54 filings, 2 candidate sentences, text 30s, scoring 18s
+  HST: 52 filings, 432 candidate sentences, text 64s, scoring 51s
+  HSY: 54 filings, 30 candidate sentences, text 25s, scoring 21s
+  HUBB: 54 filings, 92 candidate sentences, text 22s, scoring 15s
+275/600 tickers done (37 min)
+  HUM: 53 filings, 11 candidate sentences, text 29s, scoring 8s
+  HWM: 67 filings, 211 candidate sentences, text 82s, scoring 55s
+  IBKR: 52 filings, 0 candidate sentences, text 54s, scoring 0s
+  IBM: 45 filings, 159 candidate sentences, text 60s, scoring 55s
+  ICE: 52 filings, 85 candidate sentences, text 18s, scoring 18s
+600 tickers, 2014-01-01 to 2026-12-04
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+  IDXX: 54 filings, 151 candidate sentences, text 1s, scoring 34s
+  IEX: 52 filings, 140 candidate sentences, text 24s, scoring 65s
+SGML fetch failed for 0000051253-23-000015, falling back to homepage: Unknown SGML format. Content length: 278. Preview: '<HTML><HEAD><TITLE>Error</TITLE></HEAD><BODY> An error occurred while processing your request.<p> Reference&#32;&#35;98&#46;a604d217&#46;1796395032&#46;b99b366 <P>https&#58;&#47;&#47;errors&#46;edgesu'
+  IFF: 54 filings, 63 candidate sentences, text 199s, scoring 36s
+  ILMN: 67 filings, 118 candidate sentences, text 123s, scoring 25s
+  INCY: 52 filings, 2 candidate sentences, text 32s, scoring 25s
+  INTC: 53 filings, 581 candidate sentences, text 22s, scoring 209s
+  INTU: 62 filings, 46 candidate sentences, text 22s, scoring 17s
+  INVH: 41 filings, 299 candidate sentences, text 47s, scoring 252s
+  IP: 52 filings, 17 candidate sentences, text 25s, scoring 21s
+  IPGP: 56 filings, 58 candidate sentences, text 13s, scoring 14s
+  IQV: 52 filings, 21 candidate sentences, text 15s, scoring 13s
+  IR: 39 filings, 90 candidate sentences, text 16s, scoring 30s
+  IRM: 52 filings, 407 candidate sentences, text 31s, scoring 173s
+  ISRG: 66 filings, 19 candidate sentences, text 17s, scoring 16s
+  IT: 52 filings, 148 candidate sentences, text 17s, scoring 34s
+  ITW: 51 filings, 7 candidate sentences, text 16s, scoring 9s
+  IVZ: 52 filings, 53 candidate sentences, text 39s, scoring 15s
+  J: 56 filings, 63 candidate sentences, text 21s, scoring 32s
+  JBHT: 56 filings, 113 candidate sentences, text 25s, scoring 26s
+  JBL: 51 filings, 47 candidate sentences, text 18s, scoring 41s
+300/600 tickers done (30 min)
+  JCI: 56 filings, 211 candidate sentences, text 34s, scoring 64s
+  JEF: 64 filings, 8 candidate sentences, text 22s, scoring 4s
+  JKHY: 66 filings, 70 candidate sentences, text 20s, scoring 18s
+  JNJ: 55 filings, 0 candidate sentences, text 0s, scoring 0s
+  JPM: 52 filings, 10 candidate sentences, text 32s, scoring 6s
+  KDP: 50 filings, 53 candidate sentences, text 41s, scoring 6s
+  KEY: 52 filings, 1 candidate sentences, text 60s, scoring 4s
+  KEYS: 49 filings, 14 candidate sentences, text 16s, scoring 14s
+  KHC: 48 filings, 76 candidate sentences, text 25s, scoring 22s
+  KIM: 51 filings, 14 candidate sentences, text 21s, scoring 11s
+  KKR: 53 filings, 5 candidate sentences, text 47s, scoring 10s
+  KLAC: 53 filings, 38 candidate sentences, text 13s, scoring 23s
+  KMB: 53 filings, 74 candidate sentences, text 20s, scoring 23s
+SGML fetch failed for 0001506307-20-000037, falling back to homepage: SEC returned HTML or XML content instead of expected SGML filing data. This may indicate an invalid request or temporary SEC server issue.
+  KMI: 52 filings, 320 candidate sentences, text 36s, scoring 66s
+  KMX: 52 filings, 93 candidate sentences, text 20s, scoring 19s
+  KO: 52 filings, 68 candidate sentences, text 41s, scoring 28s
+  KR: 54 filings, 42 candidate sentences, text 19s, scoring 18s
+600 tickers, 2014-01-01 to 2026-12-04
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+  KSS: 57 filings, 25 candidate sentences, text 0s, scoring 3s
+  L: 52 filings, 0 candidate sentences, text 21s, scoring 0s
+  LDOS: 52 filings, 38 candidate sentences, text 57s, scoring 9s
+  LEN: 53 filings, 0 candidate sentences, text 14s, scoring 1s
+  LH: 52 filings, 201 candidate sentences, text 41s, scoring 33s
+SGML fetch failed for 0000202058-16-000017, falling back to homepage: SEC returned HTML or XML content instead of expected SGML filing data. This may indicate an invalid request or temporary SEC server issue.
+  LHX: 58 filings, 81 candidate sentences, text 93s, scoring 28s
+  LII: 52 filings, 98 candidate sentences, text 60s, scoring 11s
+  LIN: 29 filings, 74 candidate sentences, text 15s, scoring 7s
+325/600 tickers done (7 min)
+  LITE: 50 filings, 117 candidate sentences, text 15s, scoring 10s
+  LKQ: 57 filings, 58 candidate sentences, text 23s, scoring 9s
+  LLY: 58 filings, 32 candidate sentences, text 17s, scoring 4s
+  LMT: 53 filings, 141 candidate sentences, text 20s, scoring 28s
+  LNC: 53 filings, 12 candidate sentences, text 22s, scoring 2s
+  LNT: 53 filings, 267 candidate sentences, text 16s, scoring 27s
+  LOW: 54 filings, 80 candidate sentences, text 15s, scoring 9s
+  LRCX: 51 filings, 102 candidate sentences, text 13s, scoring 9s
+  LULU: 51 filings, 0 candidate sentences, text 11s, scoring 0s
+  LUMN: 54 filings, 566 candidate sentences, text 20s, scoring 75s
+  LUV: 76 filings, 281 candidate sentences, text 27s, scoring 38s
+Traceback (most recent call last):
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 311, in <module>
+    main()
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 252, in main
+    from edgar import set_identity
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/edgar/__init__.py", line 10, in <module>
+    from edgar._filings import (
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/edgar/_filings.py", line 33, in <module>
+    from edgar.attachments import Attachment, Attachments, AttachmentServer, FilingHomepage
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/edgar/attachments.py", line 34, in <module>
+    from edgar.httpclient import async_http_client
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/edgar/httpclient.py", line 22, in <module>
+    from httpxthrottlecache import HttpxThrottleCache
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/httpxthrottlecache/__init__.py", line 2, in <module>
+    from .httpxclientmanager import HttpxThrottleCache
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/httpxthrottlecache/httpxclientmanager.py", line 16, in <module>
+    from .filecache.transport import CachingTransport
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/httpxthrottlecache/filecache/transport.py", line 17, in <module>
+    from filelock import AsyncFileLock, FileLock
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/filelock/__init__.py", line 37, in <module>
+    from .asyncio import (
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/filelock/asyncio.py", line 36, in <module>
+    @dataclass
+     ^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/dataclasses.py", line 1266, in dataclass
+    return wrap(cls)
+           ^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/dataclasses.py", line 1256, in wrap
+    return _process_class(cls, init, repr, eq, order, unsafe_hash,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/dataclasses.py", line 1063, in _process_class
+    _init_fn(all_init_fields,
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/dataclasses.py", line 619, in _init_fn
+    return _create_fn('__init__',
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/dataclasses.py", line 473, in _create_fn
+    exec(txt, globals, ns)
+KeyboardInterrupt
+600 tickers, 2014-01-01 to 2026-12-05
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+600 tickers, 2014-01-01 to 2026-12-05
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+  LVS: FAILED (MPS backend out of memory (MPS allocated: 4.15 GB, other allocations: 4.85 GB, max allowed: 9.07 GB). Tried to allocate 84.67 MB on private pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to disable upper limit for memory allocations (may cause system failure).)
+  LW: FAILED (MPS backend out of memory (MPS allocated: 4.15 GB, other allocations: 4.87 GB, max allowed: 9.07 GB). Tried to allocate 165.95 MB on private pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to disable upper limit for memory allocations (may cause system failure).)
+  LYB: 54 filings, 93 candidate sentences, text 24s, scoring 10s
+  LYV: 52 filings, 360 candidate sentences, text 78s, scoring 58s
+  M: 58 filings, 45 candidate sentences, text 31s, scoring 6s
+SGML fetch failed for 0001141391-15-000005, falling back to homepage: SEC returned HTML or XML content instead of expected SGML filing data. This may indicate an invalid request or temporary SEC server issue.
+  MA: 53 filings, 15 candidate sentences, text 52s, scoring 4s
+  MAA: 51 filings, 410 candidate sentences, text 56s, scoring 102s
+  MAC: 53 filings, 110 candidate sentences, text 60s, scoring 137s
+  MAR: 53 filings, 33 candidate sentences, text 71s, scoring 19s
+  MAS: 53 filings, 31 candidate sentences, text 38s, scoring 33s
+  MAT: 53 filings, 83 candidate sentences, text 44s, scoring 355s
+  MBC: 17 filings, 45 candidate sentences, text 25s, scoring 6s
+  MCD: 54 filings, 33 candidate sentences, text 24s, scoring 13s
+  MCHP: 59 filings, 200 candidate sentences, text 22s, scoring 44s
+350/600 tickers done (39 min)
+  MCK: 56 filings, 41 candidate sentences, text 50s, scoring 26s
+  MCO: 54 filings, 195 candidate sentences, text 60s, scoring 156s
+600 tickers, 2014-01-01 to 2026-12-05
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+Traceback (most recent call last):
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 311, in <module>
+    main()
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 278, in main
+    scores, n = score_ticker(texts, nli, finbert)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 220, in score_ticker
+    nli_out = nli(all_cands, candidate_labels=list(TOPICS.values()),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 206, in __call__
+    return super().__call__(sequences, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1360, in __call__
+    outputs = list(final_iterator)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 124, in __next__
+    item = next(self.iterator)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 269, in __next__
+    processed = self.infer(next(self.iterator), **self.params)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1286, in forward
+    model_outputs = self._forward(model_inputs, **forward_params)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 229, in _forward
+    outputs = self.model(**model_inputs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 1179, in forward
+    outputs = self.deberta(
+              ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 874, in forward
+    encoder_outputs = self.encoder(
+                      ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 674, in forward
+    output_states, attn_weights = layer_module(
+                                  ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 451, in forward
+    layer_output = self.output(intermediate_output, attention_output)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 421, in forward
+    hidden_states = self.LayerNorm(hidden_states + input_tensor)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/normalization.py", line 217, in forward
+    return F.layer_norm(
+           ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/functional.py", line 2900, in layer_norm
+    return torch.layer_norm(
+           ^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+600 tickers, 2014-01-01 to 2026-12-05
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+Traceback (most recent call last):
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 311, in <module>
+    main()
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 278, in main
+    scores, n = score_ticker(texts, nli, finbert)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/heiditam/Documents/summer_2026/factor_model/scripts/score_filings.py", line 220, in score_ticker
+    nli_out = nli(all_cands, candidate_labels=list(TOPICS.values()),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 206, in __call__
+    return super().__call__(sequences, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1360, in __call__
+    outputs = list(final_iterator)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 124, in __next__
+    item = next(self.iterator)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/pt_utils.py", line 269, in __next__
+    processed = self.infer(next(self.iterator), **self.params)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/base.py", line 1286, in forward
+    model_outputs = self._forward(model_inputs, **forward_params)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/pipelines/zero_shot_classification.py", line 229, in _forward
+    outputs = self.model(**model_inputs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 1179, in forward
+    outputs = self.deberta(
+              ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 874, in forward
+    encoder_outputs = self.encoder(
+                      ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 674, in forward
+    output_states, attn_weights = layer_module(
+                                  ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 442, in forward
+    attention_output, att_matrix = self.attention(
+                                   ^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 375, in forward
+    self_output, att_matrix = self.self(
+                              ^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 255, in forward
+    rel_att = self.disentangled_attention_bias(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/transformers/models/deberta_v2/modeling_deberta_v2.py", line 327, in disentangled_attention_bias
+    c2p_att = torch.bmm(query_layer, pos_key_layer.transpose(-1, -2))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Exception ignored in atexit callback: <function dump_compile_times at 0x15bf376a0>
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/_dynamo/utils.py", line 399, in dump_compile_times
+    log.info(compile_times(repr="str", aggregate=True))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/_dynamo/utils.py", line 385, in compile_times
+    out += tabulate(rows, headers=("Function", "Runtimes (s)"))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/torch/_dynamo/utils.py", line 148, in tabulate
+    import tabulate
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/tabulate/__init__.py", line 15, in <module>
+    import wcwidth  # optional wide-character (CJK) support
+    ^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1087, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1186, in get_data
+KeyboardInterrupt: 
+600 tickers, 2014-01-01 to 2026-12-05
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+  LVS: FAILED (MPS backend out of memory (MPS allocated: 4.18 GB, other allocations: 4.80 GB, max allowed: 9.07 GB). Tried to allocate 126.38 MB on private pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to disable upper limit for memory allocations (may cause system failure).)
+  LW: FAILED (MPS backend out of memory (MPS allocated: 4.17 GB, other allocations: 4.87 GB, max allowed: 9.07 GB). Tried to allocate 165.95 MB on private pool. Use PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.0 to disable upper limit for memory allocations (may cause system failure).)
+350/600 tickers done (4 min)
+  MDLZ: 53 filings, 155 candidate sentences, text 0s, scoring 22s
+  MDT: 50 filings, 4 candidate sentences, text 29s, scoring 7s
+  MET: 84 filings, 19 candidate sentences, text 92s, scoring 3s
+  META: 52 filings, 164 candidate sentences, text 17s, scoring 22s
+  MGM: 54 filings, 97 candidate sentences, text 32s, scoring 10s
+  MHK: 52 filings, 96 candidate sentences, text 24s, scoring 12s
+  MKC: 49 filings, 2 candidate sentences, text 13s, scoring 1s
+  MKTX: 52 filings, 36 candidate sentences, text 19s, scoring 4s
+  MLM: 53 filings, 120 candidate sentences, text 34s, scoring 20s
+  MMM: 63 filings, 42 candidate sentences, text 1s, scoring 3s
+  MNST: 53 filings, 0 candidate sentences, text 25s, scoring 0s
+  MO: 53 filings, 44 candidate sentences, text 31s, scoring 6s
+  MOH: 54 filings, 82 candidate sentences, text 30s, scoring 60s
+  MOS: 75 filings, 228 candidate sentences, text 36s, scoring 23s
+  MPC: 55 filings, 133 candidate sentences, text 31s, scoring 38s
+  MPWR: 52 filings, 16 candidate sentences, text 20s, scoring 3s
+  MRK: 53 filings, 1 candidate sentences, text 24s, scoring 1s
+  MRNA: 41 filings, 39 candidate sentences, text 10s, scoring 6s
+  MRSH: 52 filings, 46 candidate sentences, text 32s, scoring 11s
+  MRVL: 26 filings, 207 candidate sentences, text 10s, scoring 25s
+  MS: 51 filings, 1 candidate sentences, text 48s, scoring 1s
+  MSCI: 53 filings, 346 candidate sentences, text 42s, scoring 48s
+  MSFT: 52 filings, 109 candidate sentences, text 18s, scoring 11s
+375/600 tickers done (19 min)
+  MSI: 56 filings, 151 candidate sentences, text 27s, scoring 21s
+  MTB: 53 filings, 0 candidate sentences, text 43s, scoring 1s
+  MTCH: 53 filings, 197 candidate sentences, text 24s, scoring 18s
+  MTD: 54 filings, 42 candidate sentences, text 20s, scoring 10s
+  MU: 52 filings, 199 candidate sentences, text 15s, scoring 40s
+  MUR: 57 filings, 469 candidate sentences, text 42s, scoring 403s
+  NAVI: 55 filings, 0 candidate sentences, text 45s, scoring 0s
+  NBR: 58 filings, 200 candidate sentences, text 40s, scoring 23s
+SGML fetch failed for 0001171843-17-002897, falling back to homepage: SEC returned HTML or XML content instead of expected SGML filing data. This may indicate an invalid request or temporary SEC server issue.
+  NCLH: 60 filings, 292 candidate sentences, text 35s, scoring 42s
+  NDAQ: 53 filings, 54 candidate sentences, text 29s, scoring 9s
+SGML fetch failed for 0001157523-15-000687, falling back to homepage: SEC returned HTML or XML content instead of expected SGML filing data. This may indicate an invalid request or temporary SEC server issue.
+  NDSN: 51 filings, 3 candidate sentences, text 34s, scoring 2s
+  NEE: 52 filings, 69 candidate sentences, text 40s, scoring 11s
+  NEM: 55 filings, 613 candidate sentences, text 104s, scoring 154s
+  NFLX: 54 filings, 26 candidate sentences, text 48s, scoring 8s
+  NI: 52 filings, 144 candidate sentences, text 17s, scoring 12s
+  NKE: 70 filings, 29 candidate sentences, text 27s, scoring 8s
+  NKTR: 56 filings, 1 candidate sentences, text 44s, scoring 1s
+  NOC: 53 filings, 210 candidate sentences, text 30s, scoring 38s
+SGML fetch failed for 0001193125-17-140026, falling back to homepage: SEC returned HTML or XML content instead of expected SGML filing data. This may indicate an invalid request or temporary SEC server issue.
+  NOV: 58 filings, 55 candidate sentences, text 36s, scoring 12s
+600 tickers, 2014-01-01 to 2026-12-06
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+    out of GPU memory; retrying 27 sentences with batch size 2
+  LVS: 53 filings, 1147 candidate sentences, text 1s, scoring 494s
+    out of GPU memory; retrying 160 sentences with batch size 2
+  LW: 40 filings, 205 candidate sentences, text 0s, scoring 172s
+350/600 tickers done (11 min)
+375/600 tickers done (11 min)
+  NOW: 54 filings, 315 candidate sentences, text 23s, scoring 35s
+  NRG: 53 filings, 336 candidate sentences, text 25s, scoring 63s
+  NSC: 55 filings, 1 candidate sentences, text 9s, scoring 0s
+  NTAP: 53 filings, 254 candidate sentences, text 29s, scoring 22s
+  NTRS: 53 filings, 8 candidate sentences, text 30s, scoring 2s
+  NUE: 51 filings, 9 candidate sentences, text 15s, scoring 2s
+400/600 tickers done (15 min)
+  NVDA: 55 filings, 969 candidate sentences, text 0s, scoring 87s
+  NVR: 52 filings, 0 candidate sentences, text 12s, scoring 0s
+  NWL: 57 filings, 41 candidate sentences, text 35s, scoring 15s
+  NWS: 54 filings, 246 candidate sentences, text 34s, scoring 66s
+  NWSA: 54 filings, 246 candidate sentences, text 24s, scoring 42s
+  NXPI: 26 filings, 61 candidate sentences, text 12s, scoring 41s
+  O: 54 filings, 51 candidate sentences, text 34s, scoring 13s
+  ODFL: 52 filings, 117 candidate sentences, text 21s, scoring 10s
+  OGN: 20 filings, 0 candidate sentences, text 11s, scoring 0s
+  OI: 54 filings, 32 candidate sentences, text 23s, scoring 4s
+  OKE: 51 filings, 474 candidate sentences, text 21s, scoring 277s
+  OKTA: 40 filings, 62 candidate sentences, text 13s, scoring 7s
+  OMC: 52 filings, 12 candidate sentences, text 34s, scoring 7s
+  ON: 53 filings, 68 candidate sentences, text 28s, scoring 10s
+  ORCL: 52 filings, 141 candidate sentences, text 29s, scoring 19s
+  ORLY: 52 filings, 154 candidate sentences, text 14s, scoring 19s
+  OTIS: 27 filings, 65 candidate sentences, text 11s, scoring 7s
+  OXY: 67 filings, 191 candidate sentences, text 62s, scoring 56s
+  P: 48 filings, 94 candidate sentences, text 18s, scoring 18s
+  PANW: 52 filings, 94 candidate sentences, text 14s, scoring 16s
+  PAYC: 51 filings, 28 candidate sentences, text 24s, scoring 11s
+  PAYX: 51 filings, 45 candidate sentences, text 20s, scoring 9s
+  PBI: 54 filings, 95 candidate sentences, text 27s, scoring 12s
+  PCAR: 52 filings, 55 candidate sentences, text 29s, scoring 6s
+SGML fetch failed for 0001140361-16-063169, falling back to homepage: SEC returned HTML or XML content instead of expected SGML filing data. This may indicate an invalid request or temporary SEC server issue.
+  PCG: 55 filings, 176 candidate sentences, text 90s, scoring 19s
+425/600 tickers done (39 min)
+  PEG: 52 filings, 152 candidate sentences, text 27s, scoring 10s
+  PENN: 53 filings, 146 candidate sentences, text 18s, scoring 16s
+  PEP: 52 filings, 195 candidate sentences, text 29s, scoring 15s
+  PFE: 55 filings, 32 candidate sentences, text 47s, scoring 6s
+  PFG: 52 filings, 4 candidate sentences, text 17s, scoring 4s
+  PG: 52 filings, 162 candidate sentences, text 16s, scoring 11s
+  PGR: 52 filings, 0 candidate sentences, text 15s, scoring 0s
+  PH: 51 filings, 12 candidate sentences, text 20s, scoring 4s
+  PHM: 52 filings, 0 candidate sentences, text 16s, scoring 0s
+  PKG: 52 filings, 55 candidate sentences, text 19s, scoring 13s
+600 tickers, 2014-01-01 to 2026-12-06
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+350/600 tickers done (0 min)
+375/600 tickers done (0 min)
+400/600 tickers done (0 min)
+425/600 tickers done (0 min)
+  PLD: 52 filings, 164 candidate sentences, text 2s, scoring 28s
+  PLTR: 26 filings, 46 candidate sentences, text 12s, scoring 9s
+  PM: 52 filings, 52 candidate sentences, text 74s, scoring 13s
+  PNC: 104 filings, 15 candidate sentences, text 89s, scoring 5s
+  PNR: 55 filings, 49 candidate sentences, text 17s, scoring 10s
+  PNW: 52 filings, 112 candidate sentences, text 12s, scoring 8s
+  PODD: 57 filings, 16 candidate sentences, text 13s, scoring 2s
+  POOL: 51 filings, 25 candidate sentences, text 15s, scoring 3s
+  PPG: 63 filings, 43 candidate sentences, text 16s, scoring 6s
+  PPL: 58 filings, 36 candidate sentences, text 24s, scoring 5s
+  PRGO: 66 filings, 20 candidate sentences, text 40s, scoring 5s
+  PRU: 61 filings, 1 candidate sentences, text 29s, scoring 1s
+  PSA: 51 filings, 99 candidate sentences, text 21s, scoring 21s
+  PSX: 53 filings, 97 candidate sentences, text 15s, scoring 12s
+  PTC: 56 filings, 139 candidate sentences, text 18s, scoring 18s
+450/600 tickers done (9 min)
+  PVH: 57 filings, 3 candidate sentences, text 27s, scoring 2s
+  PWR: 54 filings, 266 candidate sentences, text 17s, scoring 24s
+  PYPL: 45 filings, 13 candidate sentences, text 15s, scoring 2s
+  Q: 6 filings, 32 candidate sentences, text 2s, scoring 4s
+  QCOM: 52 filings, 92 candidate sentences, text 17s, scoring 13s
+  R: 53 filings, 370 candidate sentences, text 29s, scoring 29s
+  RCL: 55 filings, 141 candidate sentences, text 20s, scoring 10s
+  RDDT: 11 filings, 22 candidate sentences, text 4s, scoring 2s
+  REG: 56 filings, 24 candidate sentences, text 20s, scoring 2s
+  REGN: 65 filings, 75 candidate sentences, text 22s, scoring 16s
+  RF: 53 filings, 14 candidate sentences, text 21s, scoring 3s
+  RHI: 52 filings, 24 candidate sentences, text 22s, scoring 2s
+  RIG: 52 filings, 65 candidate sentences, text 26s, scoring 6s
+  RJF: 69 filings, 79 candidate sentences, text 33s, scoring 6s
+  RL: 52 filings, 66 candidate sentences, text 20s, scoring 5s
+  RMD: 53 filings, 11 candidate sentences, text 14s, scoring 2s
+  ROK: 53 filings, 69 candidate sentences, text 17s, scoring 6s
+  ROL: 50 filings, 49 candidate sentences, text 14s, scoring 6s
+  ROP: 51 filings, 60 candidate sentences, text 14s, scoring 9s
+  ROST: 52 filings, 16 candidate sentences, text 13s, scoring 1s
+  RRC: 54 filings, 193 candidate sentences, text 31s, scoring 20s
+  RSG: 51 filings, 16 candidate sentences, text 19s, scoring 1s
+  RTX: 51 filings, 148 candidate sentences, text 18s, scoring 14s
+  RVTY: 62 filings, 10 candidate sentences, text 25s, scoring 1s
+  SBAC: 53 filings, 324 candidate sentences, text 22s, scoring 55s
+475/600 tickers done (21 min)
+  SBUX: 54 filings, 55 candidate sentences, text 27s, scoring 8s
+  SCHW: 51 filings, 24 candidate sentences, text 32s, scoring 3s
+  SEDG: 50 filings, 6 candidate sentences, text 21s, scoring 2s
+  SHW: 54 filings, 11 candidate sentences, text 14s, scoring 4s
+  SIG: 61 filings, 96 candidate sentences, text 21s, scoring 8s
+  SJM: 53 filings, 111 candidate sentences, text 18s, scoring 7s
+  SKYD: 5 filings, 28 candidate sentences, text 3s, scoring 2s
+  SLB: 53 filings, 553 candidate sentences, text 23s, scoring 46s
+  SLG: 52 filings, 36 candidate sentences, text 24s, scoring 4s
+  SLM: 54 filings, 0 candidate sentences, text 21s, scoring 1s
+  SMCI: 70 filings, 274 candidate sentences, text 21s, scoring 20s
+  SNA: 52 filings, 52 candidate sentences, text 20s, scoring 3s
+  SNDK: 7 filings, 9 candidate sentences, text 2s, scoring 1s
+  SNPS: 53 filings, 157 candidate sentences, text 15s, scoring 13s
+  SO: 65 filings, 4 candidate sentences, text 15s, scoring 1s
+  SOLS: 5 filings, 51 candidate sentences, text 1s, scoring 3s
+  SOLV: 11 filings, 0 candidate sentences, text 4s, scoring 0s
+  SPG: 51 filings, 227 candidate sentences, text 98s, scoring 95s
+  SPGI: 56 filings, 175 candidate sentences, text 28s, scoring 26s
+  SRE: 52 filings, 88 candidate sentences, text 20s, scoring 33s
+  STE: 32 filings, 73 candidate sentences, text 11s, scoring 5s
+  STLD: 51 filings, 16 candidate sentences, text 17s, scoring 2s
+  STT: 56 filings, 22 candidate sentences, text 24s, scoring 4s
+  STX: 61 filings, 38 candidate sentences, text 12s, scoring 3s
+  STZ: 54 filings, 182 candidate sentences, text 36s, scoring 27s
+500/600 tickers done (35 min)
+  SW: 11 filings, 16 candidate sentences, text 5s, scoring 4s
+  SWK: 53 filings, 8 candidate sentences, text 12s, scoring 1s
+  SWKS: 54 filings, 49 candidate sentences, text 17s, scoring 4s
+  SYF: 50 filings, 3 candidate sentences, text 25s, scoring 2s
+  SYK: 56 filings, 0 candidate sentences, text 28s, scoring 1s
+  SYY: 55 filings, 167 candidate sentences, text 32s, scoring 16s
+  T: 55 filings, 380 candidate sentences, text 11s, scoring 29s
+  TAP: 53 filings, 72 candidate sentences, text 27s, scoring 13s
+  TDC: 53 filings, 248 candidate sentences, text 21s, scoring 43s
+  TDG: 55 filings, 8 candidate sentences, text 16s, scoring 1s
+  TDY: 54 filings, 198 candidate sentences, text 13s, scoring 22s
+  TECH: 49 filings, 11 candidate sentences, text 12s, scoring 2s
+  TEL: 55 filings, 179 candidate sentences, text 30s, scoring 19s
+  TER: 52 filings, 43 candidate sentences, text 25s, scoring 5s
+  TFC: 53 filings, 13 candidate sentences, text 21s, scoring 3s
+  TFX: 53 filings, 6 candidate sentences, text 20s, scoring 1s
+  TGT: 54 filings, 46 candidate sentences, text 15s, scoring 4s
+  THC: 61 filings, 78 candidate sentences, text 33s, scoring 18s
+600 tickers, 2014-01-01 to 2026-12-06
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+350/600 tickers done (0 min)
+375/600 tickers done (0 min)
+400/600 tickers done (0 min)
+425/600 tickers done (0 min)
+450/600 tickers done (0 min)
+475/600 tickers done (0 min)
+500/600 tickers done (0 min)
+  TJX: 52 filings, 11 candidate sentences, text 13s, scoring 2s
+  TKO: 16 filings, 86 candidate sentences, text 7s, scoring 8s
+  TMO: 54 filings, 146 candidate sentences, text 18s, scoring 18s
+  TMUS: 53 filings, 141 candidate sentences, text 35s, scoring 13s
+  TPL: 24 filings, 44 candidate sentences, text 10s, scoring 5s
+  TPR: 57 filings, 36 candidate sentences, text 29s, scoring 3s
+  TRGP: 55 filings, 346 candidate sentences, text 25s, scoring 28s
+525/600 tickers done (4 min)
+  TRIP: 52 filings, 210 candidate sentences, text 24s, scoring 17s
+  TRMB: 57 filings, 12 candidate sentences, text 21s, scoring 2s
+  TROW: 24 filings, 35 candidate sentences, text 10s, scoring 4s
+  TRV: 54 filings, 36 candidate sentences, text 28s, scoring 4s
+  TSCO: 59 filings, 131 candidate sentences, text 17s, scoring 13s
+  TSLA: 103 filings, 340 candidate sentences, text 42s, scoring 43s
+  TSN: 54 filings, 194 candidate sentences, text 20s, scoring 13s
+  TT: 52 filings, 132 candidate sentences, text 19s, scoring 26s
+  TTD: 42 filings, 19 candidate sentences, text 12s, scoring 2s
+  TTWO: 52 filings, 45 candidate sentences, text 29s, scoring 9s
+  TWLO: 46 filings, 22 candidate sentences, text 13s, scoring 3s
+  TXN: 52 filings, 281 candidate sentences, text 12s, scoring 24s
+  TXT: 51 filings, 121 candidate sentences, text 18s, scoring 11s
+  TYL: 54 filings, 67 candidate sentences, text 16s, scoring 6s
+  UAA: 54 filings, 8 candidate sentences, text 14s, scoring 2s
+  UAL: 77 filings, 219 candidate sentences, text 33s, scoring 25s
+  UBER: 34 filings, 102 candidate sentences, text 13s, scoring 7s
+  UDR: 54 filings, 29 candidate sentences, text 58s, scoring 10s
+  UHS: 54 filings, 42 candidate sentences, text 38s, scoring 10s
+  ULTA: 52 filings, 66 candidate sentences, text 13s, scoring 6s
+  UNH: 52 filings, 10 candidate sentences, text 14s, scoring 2s
+  UNM: 52 filings, 0 candidate sentences, text 10s, scoring 1s
+  UNP: 53 filings, 3 candidate sentences, text 17s, scoring 1s
+  UPS: 54 filings, 175 candidate sentences, text 17s, scoring 15s
+  URBN: 18 filings, 0 candidate sentences, text 3s, scoring 0s
+550/600 tickers done (16 min)
+  URI: 52 filings, 180 candidate sentences, text 18s, scoring 15s
+  USB: 52 filings, 23 candidate sentences, text 115s, scoring 14s
+  V: 52 filings, 13 candidate sentences, text 27s, scoring 3s
+  VEEV: 56 filings, 40 candidate sentences, text 20s, scoring 4s
+  VFC: 54 filings, 16 candidate sentences, text 27s, scoring 3s
+  VICI: 37 filings, 73 candidate sentences, text 16s, scoring 14s
+  VLO: 53 filings, 111 candidate sentences, text 31s, scoring 15s
+  VLTO: 13 filings, 34 candidate sentences, text 4s, scoring 3s
+  VMC: 49 filings, 137 candidate sentences, text 27s, scoring 9s
+  VMRK: 51 filings, 405 candidate sentences, text 56s, scoring 44s
+  VNO: 67 filings, 20 candidate sentences, text 25s, scoring 3s
+  VNT: 30 filings, 32 candidate sentences, text 7s, scoring 7s
+  VRSK: 51 filings, 194 candidate sentences, text 19s, scoring 48s
+  VRSN: 52 filings, 16 candidate sentences, text 13s, scoring 1s
+  VRT: 29 filings, 187 candidate sentences, text 11s, scoring 17s
+  VRTX: 57 filings, 0 candidate sentences, text 13s, scoring 1s
+  VST: 38 filings, 50 candidate sentences, text 16s, scoring 10s
+  VTR: 52 filings, 111 candidate sentences, text 30s, scoring 12s
+  VTRS: 24 filings, 79 candidate sentences, text 10s, scoring 27s
+  VYLR: 1 filings, 1 candidate sentences, text 1s, scoring 0s
+  VZ: 52 filings, 194 candidate sentences, text 28s, scoring 18s
+  WAB: 54 filings, 3 candidate sentences, text 20s, scoring 1s
+  WAT: 53 filings, 7 candidate sentences, text 16s, scoring 2s
+  WDAY: 53 filings, 312 candidate sentences, text 17s, scoring 25s
+  WDC: 53 filings, 66 candidate sentences, text 14s, scoring 6s
+575/600 tickers done (31 min)
+  WEC: 53 filings, 17 candidate sentences, text 17s, scoring 6s
+  WELL: 65 filings, 34 candidate sentences, text 49s, scoring 4s
+  WFC: 54 filings, 7 candidate sentences, text 67s, scoring 3s
+  WHR: 53 filings, 209 candidate sentences, text 16s, scoring 15s
+  WM: 52 filings, 240 candidate sentences, text 19s, scoring 32s
+  WMB: 52 filings, 225 candidate sentences, text 38s, scoring 23s
+  WMT: 52 filings, 175 candidate sentences, text 31s, scoring 20s
+  WRB: 51 filings, 1 candidate sentences, text 15s, scoring 1s
+  WSM: 52 filings, 25 candidate sentences, text 21s, scoring 4s
+  WST: 55 filings, 186 candidate sentences, text 19s, scoring 10s
+  WTW: 55 filings, 33 candidate sentences, text 30s, scoring 5s
+  WU: 53 filings, 32 candidate sentences, text 35s, scoring 4s
+  WY: 51 filings, 79 candidate sentences, text 15s, scoring 5s
+  WYNN: 54 filings, 229 candidate sentences, text 19s, scoring 12s
+  XEL: 50 filings, 307 candidate sentences, text 20s, scoring 32s
+  XOM: 61 filings, 165 candidate sentences, text 29s, scoring 48s
+  XRAY: 58 filings, 55 candidate sentences, text 20s, scoring 7s
+  XRX: 30 filings, 121 candidate sentences, text 18s, scoring 7s
+  XYL: 55 filings, 102 candidate sentences, text 23s, scoring 14s
+600 tickers, 2014-01-01 to 2026-12-06
+Model device: mps
+Device set to use mps
+Device set to use mps
+25/600 tickers done (0 min)
+50/600 tickers done (0 min)
+75/600 tickers done (0 min)
+100/600 tickers done (0 min)
+125/600 tickers done (0 min)
+150/600 tickers done (0 min)
+175/600 tickers done (0 min)
+200/600 tickers done (0 min)
+225/600 tickers done (0 min)
+250/600 tickers done (0 min)
+275/600 tickers done (0 min)
+300/600 tickers done (0 min)
+325/600 tickers done (0 min)
+350/600 tickers done (0 min)
+375/600 tickers done (0 min)
+400/600 tickers done (0 min)
+425/600 tickers done (0 min)
+450/600 tickers done (0 min)
+475/600 tickers done (0 min)
+500/600 tickers done (0 min)
+525/600 tickers done (0 min)
+550/600 tickers done (0 min)
+575/600 tickers done (0 min)
+  XYZ: 44 filings, 178 candidate sentences, text 28s, scoring 23s
+  YUM: 53 filings, 9 candidate sentences, text 27s, scoring 4s
+  ZBH: 56 filings, 36 candidate sentences, text 28s, scoring 4s
+  ZBRA: 53 filings, 106 candidate sentences, text 15s, scoring 10s
+  ZION: 54 filings, 13 candidate sentences, text 46s, scoring 2s
+  ZTS: 54 filings, 10 candidate sentences, text 23s, scoring 3s
+600/600 tickers done (4 min)
+Saved 30630 filings for 600 tickers to outputs/v3/data/filing_signals_df.csv in 4 min. 0 failed: []
