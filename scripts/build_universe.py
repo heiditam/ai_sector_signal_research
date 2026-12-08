@@ -26,8 +26,8 @@ CD, CS, EN, FI, HC = 'Consumer Discretionary', 'Consumer Staples', 'Energy', 'Fi
 IN, IT, MA, RE, CO = 'Industrials', 'Information Technology', 'Materials', 'Real Estate', 'Communication Services'
 
 SECTORS = {
-    'AA': MA, 'AAL': IN, 'AAP': CD, 'AIV': RE, 'ALK': IN, 'AMG': FI, 'AMTM': IN, 'AN': CD,
-    'ATI': MA, 'AYI': IN, 'BBWI': CD, 'BHF': FI, 'BIO': HC, 'BLDR': IN, 'BWA': CD, 'CAG': CS,
+    'AAL': IN, 'AAP': CD, 'AIV': RE, 'ALK': IN, 'AMG': FI, 'AMTM': IN, 'AN': CD,
+    'ATI': IN, 'AYI': IN, 'BBWI': CD, 'BHF': FI, 'BIO': HC, 'BLDR': IN, 'BWA': CD, 'CAG': CS,
     'CE': MA, 'CLF': MA, 'CNX': EN, 'COTY': CS, 'CPB': CS, 'CPRI': CD, 'CTVA': MA, 'CZR': CD,
     'DXC': IT, 'EMN': MA, 'ENPH': IT, 'EPAM': IT, 'ETSY': CD, 'FLR': IN, 'FLS': IN, 'FMC': MA,
     'FOSL': CD, 'FTI': EN, 'GHC': CD, 'GME': CD, 'GNW': FI, 'GT': CD, 'HOG': CD, 'HP': EN,
@@ -36,21 +36,21 @@ SECTORS = {
     'MTCH': CO, 'MUR': EN, 'NAVI': FI, 'NBR': EN, 'NKTR': HC, 'NOV': EN, 'NWL': CD, 'OGN': HC,
     'OI': MA, 'PAYC': IN, 'PBI': IN, 'PENN': CD, 'POOL': CD, 'PRGO': HC, 'PVH': CD, 'R': IN,
     'RHI': IN, 'RIG': EN, 'RRC': EN, 'SEDG': IT, 'SIG': CD, 'SLG': RE, 'SLM': FI, 'SOLS': MA,
-    'TAP': CS, 'TDC': IT, 'TFX': HC, 'THC': HC, 'TRIP': CO, 'TTD': IT, 'UAA': CD, 'UNM': FI,
+    'TAP': CS, 'TDC': IT, 'TFX': HC, 'THC': HC, 'TRIP': CO, 'TTD': CO, 'UAA': CD, 'UNM': FI,
     'URBN': CD, 'VFC': CD, 'VNO': RE, 'VNT': IT, 'WHR': CD, 'WU': FI, 'XRAY': HC, 'XRX': IT,
     'ZION': FI,
 }
 
 # Uncertain entries: verify before the rebuild
 CHECK = {
-    'ATI':  'sector: may have moved from Materials to Industrials (aerospace) in a GICS update',
-    'TTD':  'sector: Information Technology or Communication Services',
-    'AMTM': 'sector: Industrials (government services) assumed',
     'GHC':  'sector: Consumer Discretionary (education) assumed',
-    'AA':   'prices: today\'s Alcoa was spun off in 2016; check that 2014-2016 prices are the old Alcoa',
     'MBC':  'identity: confirm the 2022 removal was MasterBrand',
 }
 
+EXCLUDE = {
+    'AA': 'ticker reused: S&P 500 membership to 2016 was Alcoa Inc. (now HWM); '
+          'today\'s AA is the 2016 spin-off, so prices and filings would be the wrong company',
+}
 
 def main():
     mem = pd.read_csv(MEMBERSHIP, index_col=0, parse_dates=True)
@@ -59,6 +59,8 @@ def main():
 
     keep, dropped = [], []
     for t in close.columns[close.notna().any()]:
+        if t in EXCLUDE:
+            continue
         days = mem.index[mem[t]] if t in mem else pd.DatetimeIndex([])
         days = days[days.isin(close.index)]
         cov = close.loc[days, t].notna().mean() if len(days) else 0.0
@@ -90,6 +92,7 @@ def main():
     print(f'{len(dropped)} removed tickers dropped (prices cover < {MIN_COVERAGE:.0%} of membership days): '
           f'{sorted(dropped)}')
     print(f'{len(CHECK)} entries to verify: {sorted(CHECK)}')
+    print(f'{len(EXCLUDE)} excluded by hand: {EXCLUDE}')
 
 
 if __name__ == '__main__':
