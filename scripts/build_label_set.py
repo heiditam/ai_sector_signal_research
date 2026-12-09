@@ -30,7 +30,9 @@ Step 2, after labeling:
                                                overwritten, so settled values are kept.
   Once every disagreement is settled, it also scores the sentences with the NLI model
   (~10 minutes, cached in nli_scores.csv), picks one threshold shared by all six topics on a
-  random half of the sentences, and reports precision, recall and F1 on the other half.
+  random half of the sentences, and reports precision, recall and F1 on the other half. The
+  threshold changes from THRESHOLD only if micro-F1 on the reporting half improves by at
+  least MIN_F1_GAIN.
 
 Run from the repository root. Uses the raw-text cache that score_filings.py already built,
 and the same cleaning, sentence splitting and candidate filter, so the labels match exactly
@@ -53,6 +55,7 @@ UNIVERSE_PATH = 'data/universe_2015.csv'
 DEV_START = '2015-01-01'      # label development-period filings only (2015-2025);
 DEV_END = '2026-01-01'        # the cache also holds 2014 and 2026 filings
 SEED = 2026
+MIN_F1_GAIN = 0.05            # move off THRESHOLD only if out-of-sample micro-F1 gains this much
 
 N_RANDOM = 700                # candidate sentences, spread across sectors and years
 N_RARE = 200                  # candidates that mention rarer topics, so each topic has positives
@@ -292,12 +295,18 @@ def evaluate():
     y = labels[TOPIC_COLS].to_numpy()
     s = scores.loc[labels['id'], TOPIC_COLS].to_numpy()
     best = max(grid, key=lambda t: prf(y[tune], (s[tune] >= t).astype(int))[2])
+    f1_cur = prf(y[~tune], (s[~tune] >= THRESHOLD).astype(int))[2]
+    f1_best = prf(y[~tune], (s[~tune] >= best).astype(int))[2]
+    adopted = best if f1_best - f1_cur >= MIN_F1_GAIN else THRESHOLD
 
     print(f'\nNLI vs. settled labels. One threshold for all topics, chosen by micro-F1 on '
           f'{tune.sum()} sentences, reported on the other {(~tune).sum()}.')
-    print(f'  chosen threshold = {best:.2f} (current THRESHOLD = {THRESHOLD})'
-          + ('  -> differs: rescore all filings before any confirmatory test'
-             if not np.isclose(best, THRESHOLD) else ''))
+    print(f'  best threshold on tuning half = {best:.2f}; out-of-sample micro-F1 '
+          f'{f1_best:.3f} vs. {f1_cur:.3f} at THRESHOLD = {THRESHOLD} '
+          f'(gain {f1_best - f1_cur:+.3f}, needs >= {MIN_F1_GAIN})')
+    print(f'  adopted threshold = {adopted:.2f}'
+          + ('  -> differs from THRESHOLD: rescore all filings before any confirmatory test'
+             if not np.isclose(adopted, THRESHOLD) else '  (unchanged)'))
     print(f'  {"topic":16s} {"positives":>9s} {"P@cur":>6s} {"R@cur":>6s} {"F1@cur":>6s} '
           f'{"P@best":>6s} {"R@best":>6s} {"F1@best":>7s}')
     rows = []
@@ -311,7 +320,7 @@ def evaluate():
               f'{bst[0]:6.2f} {bst[1]:6.2f} {bst[2]:7.2f}')
         rows.append({'topic': k, 'positives': npos, 'threshold_cur': THRESHOLD,
                      'P_cur': cur[0], 'R_cur': cur[1], 'F1_cur': cur[2],
-                     'threshold_best': best, 'P_best': bst[0], 'R_best': bst[1], 'F1_best': bst[2]})
+                     'threshold_best': best, 'threshold_adopted': adopted, 'P_best': bst[0], 'R_best': bst[1], 'F1_best': bst[2]})
     pd.DataFrame(rows).to_csv(f'{LABEL_DIR}/nli_eval.csv', index=False)
 
     nc = labels[labels['stratum'] == 'non_candidate']
