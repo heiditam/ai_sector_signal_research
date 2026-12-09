@@ -252,6 +252,13 @@ def evaluate():
         sys.exit(f'\n{unsettled} of {len(settled)} disagreements not yet settled in {dis_path}.')
     if not settled['settled'].isin([0, 1]).all():
         sys.exit(f'{dis_path}: `settled` must be 0 or 1.')
+    by = settled['decided_by'].fillna('').astype(str).str.strip()
+    ok = (by == 'discussion') | (by.isin(HELPERS) & (by != settled['helper']))
+    if not ok.all():
+        sys.exit(f'{dis_path}: {(~ok).sum()} rows need `decided_by` = "discussion", or the letter '
+                 f'of a different helper who broke the tie (not the helper who labeled it).')
+    print(f'\nSettled: {(by == "discussion").sum()} by discussion, '
+          f'{(by != "discussion").sum()} by a tie-breaking helper.')
 
     final = heidi[TOPIC_COLS].copy()
     for i, t, v in zip(settled['id'], settled['topic'], settled['settled'].astype(int)):
