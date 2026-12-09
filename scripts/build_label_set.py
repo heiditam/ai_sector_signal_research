@@ -1,18 +1,34 @@
 """
 Build, then evaluate, the hand-labeled sentence set for the AI-disclosure dataset.
 
+Design (PREREGISTRATION.md, 2026-12-07): Heidi labels all 1,000 sampled sentences; five
+helpers (A-E) each label a separate 200, assigned at random with a fixed seed, so every
+sentence is labeled twice. All six labelers first do the same ~15 practice sentences, which
+are never scored. Headline agreement is pooled first-pass Cohen's kappa per topic; each
+helper's kappa is reported as a check. Disagreements are settled by discussion, and one
+shared NLI threshold is tuned on the settled labels.
+
 Step 1, sample sentences to label (minutes, no models):
     python3 scripts/build_label_set.py sample
-  writes  outputs/v3/labels/to_label.csv          you fill in the six topic columns (0/1)
-          outputs/v3/labels/agreement_subset.csv  same 200 sentences, for a second labeler
-          outputs/v3/labels/sample_key.csv        how each sentence was chosen (do not open
-                                                  while labeling)
+  writes  outputs/v3/labels/to_label.csv       all 1,000 sentences, for Heidi
+          outputs/v3/labels/helper_A.csv ... helper_E.csv
+                                               200 each, no overlap, together all 1,000
+          outputs/v3/labels/practice.csv       ~15 warm-up sentences, for everyone, never scored
+          outputs/v3/labels/sample_key.csv     how each sentence was chosen and which helper
+                                               has it (do not open while labeling)
+  Each labeler fills in the six topic columns with 0 or 1.
 
-Step 2, after labeling, score the labels against the NLI model (~10 minutes):
+Step 2, after labeling:
     python3 scripts/build_label_set.py evaluate
-  reads   outputs/v3/labels/to_label.csv (filled in) and, if present,
-          outputs/v3/labels/agreement_subset_labeler2.csv
-  writes  outputs/v3/labels/nli_scores.csv and prints agreement, precision, recall and F1
+  reads   to_label.csv and helper_A.csv ... helper_E.csv (filled in)
+  prints  first-pass Cohen's kappa per topic: pooled over all helpers, and per helper
+  writes  outputs/v3/labels/disagreements.csv  one row per (sentence, topic) where Heidi and
+                                               the helper differ; fill in `settled` (0/1)
+                                               after discussion. Written once, never
+                                               overwritten, so settled values are kept.
+  Once every disagreement is settled, it also scores the sentences with the NLI model
+  (~10 minutes, cached in nli_scores.csv), picks one threshold shared by all six topics on a
+  random half of the sentences, and reports precision, recall and F1 on the other half.
 
 Run from the repository root. Uses the raw-text cache that score_filings.py already built,
 and the same cleaning, sentence splitting and candidate filter, so the labels match exactly
@@ -31,26 +47,35 @@ from score_filings import (TEXT_CACHE, TOPICS, THRESHOLD, NLI_MODEL, CANDIDATE_R
                            clean_filing_text, split_sentences)
 
 LABEL_DIR = 'outputs/v3/labels'
-UNIVERSE_PATH = 'outputs/v3/data/sp500_tickers.csv'
+UNIVERSE_PATH = 'data/universe_2015.csv'
 DEV_END = '2026-01-01'        # label development-period filings only
 SEED = 2026
 
 N_RANDOM = 700                # candidate sentences, spread across sectors and years
 N_RARE = 200                  # candidates that mention rarer topics, so each topic has positives
 N_NONCAND = 100               # sentences the candidate filter skips, to measure what it misses
-N_AGREE = 200                 # subset for the second labeler
+HELPERS = list('ABCDE')       # each gets a separate (N_RANDOM + N_RARE + N_NONCAND) / 5 = 200
+N_PRACTICE = 15
+
+TOPIC_COLS = list(TOPICS)
+SHEET_COLS = ['id', 'Ticker', 'Date', 'before', 'sentence', 'after']
 
 RARE_RE = '|'.join(CAPEX_DOWN_KEYWORDS + COMPETITIVE_RISK_KEYWORDS
                    + ['supply constrain', 'capacity constrain', 'shortage', 'allocation',
                       'slowing demand', 'weaker demand', 'softer demand', 'reduce capital'])
 
 
+def helper_path(h):
+    return f'{LABEL_DIR}/helper_{h}.csv'
+
+
 def all_sentences():
-    """Every sentence of every development-period filing, with its metadata."""
+    """Every sentence of every development-period filing in the universe, with its metadata."""
     sectors = pd.read_csv(UNIVERSE_PATH).set_index('Symbol')['GICS Sector']
     rows = []
     for path in sorted(glob.glob(f'{TEXT_CACHE}/*.parquet')):
         texts = pd.read_parquet(path)
+        texts = texts[texts['Ticker'].isin(sectors.index)]           # e.g. AA is cached, not in universe
         texts = texts[pd.to_datetime(texts['Date']) < DEV_END]
         for _, f in texts.iterrows():
             sents = split_sentences(clean_filing_text(f['Text']))
@@ -61,7 +86,7 @@ def all_sentences():
                              'after': sents[i + 1] if i + 1 < len(sents) else '',
                              'candidate': bool(CANDIDATE_RE.search(s))})
     df = pd.DataFrame(rows).drop_duplicates(subset='sentence')        # boilerplate repeats a lot
-    df['sector'] = df['Ticker'].map(sectors).fillna('Unknown')
+    df['sector'] = df['Ticker'].map(sectors)
     df['year'] = pd.to_datetime(df['Date']).dt.year
     return df
 
@@ -82,6 +107,11 @@ def stratified(df, n, rng):
 def sample():
     rng = np.random.default_rng(SEED)
     os.makedirs(LABEL_DIR, exist_ok=True)
+    existing = [p for p in [f'{LABEL_DIR}/to_label.csv'] + [helper_path(h) for h in HELPERS]
+                if os.path.exists(p)]
+    if existing:
+        sys.exit(f'{existing[0]} already exists; move the old label files away before resampling.')
+
     df = all_sentences()
     cand, noncand = df[df['candidate']], df[~df['candidate']]
     print(f'{len(df):,} unique sentences, {len(cand):,} candidates')
@@ -94,25 +124,31 @@ def sample():
              noncand.sample(min(len(noncand), N_NONCAND), random_state=SEED).assign(stratum='non_candidate')]
     out = pd.concat(parts).sample(frac=1, random_state=SEED).reset_index(drop=True)   # shuffle
     out.insert(0, 'id', [f's{i:04d}' for i in range(len(out))])
-    out['agreement'] = False
-    out.loc[out.sample(min(N_AGREE, len(out)), random_state=SEED).index, 'agreement'] = True
 
-    blank = {k: '' for k in TOPICS}
-    sheet = out[['id', 'Ticker', 'Date', 'before', 'sentence', 'after']].assign(**blank, notes='')
+    # Five non-overlapping helper batches: a seeded random permutation cut into equal parts
+    perm = rng.permutation(len(out))
+    out['helper'] = ''
+    for h, idx in zip(HELPERS, np.array_split(perm, len(HELPERS))):
+        out.loc[idx, 'helper'] = h
+
+    blank = {k: '' for k in TOPIC_COLS}
+    sheet = out[SHEET_COLS].assign(**blank, notes='')
     sheet.to_csv(f'{LABEL_DIR}/to_label.csv', index=False)
-    sheet[out['agreement']].to_csv(f'{LABEL_DIR}/agreement_subset.csv', index=False)
-    out[['id', 'stratum', 'sector', 'year', 'candidate', 'agreement']].to_csv(
+    for h in HELPERS:
+        sheet[out['helper'] == h].to_csv(helper_path(h), index=False)
+    out[['id', 'stratum', 'sector', 'year', 'candidate', 'helper']].to_csv(
         f'{LABEL_DIR}/sample_key.csv', index=False)
+
     print(out['stratum'].value_counts().to_string())
-    print(f'Wrote {len(sheet)} sentences to {LABEL_DIR}/to_label.csv '
-          f'({out["agreement"].sum()} also in agreement_subset.csv)')
-    
-    # practice set for the warm-up: separate from the labeled sentences, never scored
+    print(f'Wrote {len(sheet)} sentences to {LABEL_DIR}/to_label.csv')
+    print('Helper batches: ' + ', '.join(f'{h}={n}' for h, n in out['helper'].value_counts()
+                                          .sort_index().items()))
+
+    # Practice set for the warm-up: separate from the labeled sentences, never scored
     unused = cand[~cand['sentence'].isin(out['sentence'])]
-    practice = unused.sample(min(15, len(unused)), random_state=SEED + 1)
+    practice = unused.sample(min(N_PRACTICE, len(unused)), random_state=SEED + 1)
     practice.insert(0, 'id', [f'p{i:02d}' for i in range(len(practice))])
-    practice[['id', 'Ticker', 'Date', 'before', 'sentence', 'after']].assign(**blank, notes='') \
-        .to_csv(f'{LABEL_DIR}/practice.csv', index=False)
+    practice[SHEET_COLS].assign(**blank, notes='').to_csv(f'{LABEL_DIR}/practice.csv', index=False)
     print(f'Wrote {len(practice)} practice sentences to {LABEL_DIR}/practice.csv')
 
 
@@ -124,28 +160,100 @@ def kappa(a, b):
 
 
 def prf(y, pred):
+    """Precision, recall, F1. y and pred may be 2-D (sentences x topics): then micro-averaged."""
     tp = ((pred == 1) & (y == 1)).sum()
     p = tp / max(pred.sum(), 1)
     r = tp / max(y.sum(), 1)
     return p, r, (2 * p * r / (p + r) if p + r else 0.0)
 
 
+def read_labels(path):
+    """A filled-in label sheet, indexed by id; exits if any topic cell is blank or not 0/1."""
+    df = pd.read_csv(path).set_index('id')
+    vals = df[TOPIC_COLS]
+    if vals.isna().any(axis=1).any():
+        sys.exit(f'{path}: {vals.isna().any(axis=1).sum()} sentences still have blank topic '
+                 f'columns; finish labeling first.')
+    if not vals.isin([0, 1]).all().all():
+        sys.exit(f'{path}: topic columns must be 0 or 1.')
+    return df.assign(**{k: df[k].astype(int) for k in TOPIC_COLS})
+
+
 def evaluate():
-    labels = pd.read_csv(f'{LABEL_DIR}/to_label.csv')
-    missing = labels[list(TOPICS)].isna().any(axis=1).sum()
+    key = pd.read_csv(f'{LABEL_DIR}/sample_key.csv').set_index('id')
+    heidi = read_labels(f'{LABEL_DIR}/to_label.csv')
+
+    # ---- First-pass agreement: Heidi vs. each helper, then pooled --------------------------
+    def returned(h):           # the blank sheet written by `sample` counts as not yet returned
+        return (os.path.exists(helper_path(h))
+                and pd.read_csv(helper_path(h))[TOPIC_COLS].notna().any().any())
+    missing = [h for h in HELPERS if not returned(h)]
     if missing:
-        sys.exit(f'{missing} sentences still have blank topic columns; finish labeling first.')
-    key = pd.read_csv(f'{LABEL_DIR}/sample_key.csv')
-    labels = labels.merge(key, on='id')
+        print(f'Not yet returned: helper ' + ', '.join(missing))
+    helpers = {}
+    for h in HELPERS:
+        if h in missing:
+            continue
+        lab = read_labels(helper_path(h))
+        expected = set(key.index[key['helper'] == h])
+        if set(lab.index) != expected:
+            sys.exit(f'{helper_path(h)} does not hold exactly its {len(expected)} assigned sentences.')
+        helpers[h] = lab
+    if not helpers:
+        sys.exit('No helper files to compare against yet.')
 
-    second = f'{LABEL_DIR}/agreement_subset_labeler2.csv'
-    if os.path.exists(second):
-        l2 = pd.read_csv(second).set_index('id')
-        both = labels.set_index('id').loc[l2.index]
-        print('\nInter-labeler agreement (Cohen kappa) on', len(l2), 'sentences')
-        for k in TOPICS:
-            print(f'  {k:16s} kappa = {kappa(both[k], l2[k]):.2f}')
+    second = pd.concat(helpers.values())                       # one helper label per sentence
+    first = heidi.loc[second.index]
+    who = key.loc[second.index, 'helper']
+    print(f'\nFirst-pass agreement (Cohen kappa), Heidi vs. helper, '
+          f'{len(second)} of {len(heidi)} sentences')
+    print(f'  {"topic":16s} {"pooled":>7s} ' + ' '.join(f'{h:>6s}' for h in helpers)
+          + f' {"agree%":>7s} {"pos(H)":>6s} {"pos(2)":>6s}')
+    for k in TOPIC_COLS:
+        per = ' '.join(f'{kappa(first.loc[who == h, k], second.loc[who == h, k]):6.2f}'
+                       for h in helpers)
+        print(f'  {k:16s} {kappa(first[k], second[k]):7.2f} {per} '
+              f'{(first[k] == second[k]).mean():7.0%} {first[k].sum():6d} {second[k].sum():6d}')
 
+    # ---- Disagreements: write once, then read back the settled labels ----------------------
+    diff = (first[TOPIC_COLS] != second[TOPIC_COLS]).stack()
+    diff = diff[diff].index.to_frame(index=False, name=['id', 'topic'])
+    diff['helper'] = diff['id'].map(who)
+    diff['heidi'] = [first.at[i, t] for i, t in zip(diff['id'], diff['topic'])]
+    diff['helper_label'] = [second.at[i, t] for i, t in zip(diff['id'], diff['topic'])]
+    for c in ['Ticker', 'Date', 'before', 'sentence', 'after']:
+        diff[c] = diff['id'].map(heidi[c])
+    diff['settled'] = ''
+    diff['decided_by'] = ''                      # 'discussion', or the tie-breaking helper's letter
+    diff['note'] = ''
+    diff = diff.sort_values(['helper', 'id', 'topic'])
+
+    dis_path = f'{LABEL_DIR}/disagreements.csv'
+    if not os.path.exists(dis_path):
+        diff.to_csv(dis_path, index=False)
+        print(f'\nWrote {len(diff)} disagreements to {dis_path}; fill in `settled` (0/1) '
+              f'after discussion, then rerun.')
+    settled = pd.read_csv(dis_path)
+    if set(zip(settled['id'], settled['topic'])) != set(zip(diff['id'], diff['topic'])):
+        sys.exit(f'{dis_path} does not match the current disagreements (labels changed, or more '
+                 f'helpers returned since it was written). Move it away and rerun to rewrite it; '
+                 f'copy over any settled values.')
+    if len(helpers) < len(HELPERS):
+        sys.exit('\nThreshold is tuned only once all helpers have returned their labels.')
+    unsettled = settled['settled'].isna().sum()
+    if unsettled:
+        sys.exit(f'\n{unsettled} of {len(settled)} disagreements not yet settled in {dis_path}.')
+    if not settled['settled'].isin([0, 1]).all():
+        sys.exit(f'{dis_path}: `settled` must be 0 or 1.')
+
+    final = heidi[TOPIC_COLS].copy()
+    for i, t, v in zip(settled['id'], settled['topic'], settled['settled'].astype(int)):
+        final.at[i, t] = v
+    final.to_csv(f'{LABEL_DIR}/settled_labels.csv')
+    labels = final.join(key)
+    labels = labels.join(heidi['sentence']).reset_index()
+
+    # ---- NLI scores ------------------------------------------------------------------------
     scores_path = f'{LABEL_DIR}/nli_scores.csv'
     if os.path.exists(scores_path):
         scores = pd.read_csv(scores_path).set_index('id')
@@ -162,25 +270,39 @@ def evaluate():
         scores.index.name = 'id'
         scores.to_csv(scores_path)
 
-    # Tune the threshold on one half of the labels, report on the other half
+    # ---- One shared threshold: tune on a random half, report on the other half -------------
+    # "F1" here is micro-F1: pooled over every (sentence, topic) decision in the tuning half.
     rng = np.random.default_rng(SEED)
     tune = rng.random(len(labels)) < 0.5
     grid = np.round(np.arange(0.5, 0.96, 0.05), 2)
-    print(f'\nNLI vs. your labels (current THRESHOLD = {THRESHOLD}); '
-          f'best threshold chosen on {tune.sum()} sentences, reported on {(~tune).sum()}')
+    y = labels[TOPIC_COLS].to_numpy()
+    s = scores.loc[labels['id'], TOPIC_COLS].to_numpy()
+    best = max(grid, key=lambda t: prf(y[tune], (s[tune] >= t).astype(int))[2])
+
+    print(f'\nNLI vs. settled labels. One threshold for all topics, chosen by micro-F1 on '
+          f'{tune.sum()} sentences, reported on the other {(~tune).sum()}.')
+    print(f'  chosen threshold = {best:.2f} (current THRESHOLD = {THRESHOLD})'
+          + ('  -> differs: rescore all filings before any confirmatory test'
+             if not np.isclose(best, THRESHOLD) else ''))
     print(f'  {"topic":16s} {"positives":>9s} {"P@cur":>6s} {"R@cur":>6s} {"F1@cur":>6s} '
-          f'{"best_t":>6s} {"F1@best":>7s}')
-    s = scores.loc[labels['id']].to_numpy()
-    for j, k in enumerate(TOPICS):
-        y = labels[k].astype(int).to_numpy()
-        p, r, f1 = prf(y[~tune], (s[~tune, j] >= THRESHOLD).astype(int))
-        best = max(grid, key=lambda t: prf(y[tune], (s[tune, j] >= t).astype(int))[2])
-        f1b = prf(y[~tune], (s[~tune, j] >= best).astype(int))[2]
-        print(f'  {k:16s} {y.sum():9d} {p:6.2f} {r:6.2f} {f1:6.2f} {best:6.2f} {f1b:7.2f}')
+          f'{"P@best":>6s} {"R@best":>6s} {"F1@best":>7s}')
+    rows = []
+    for j, k in enumerate(TOPIC_COLS + ['ALL (micro)']):
+        yj = y[~tune] if j == len(TOPIC_COLS) else y[~tune, j]
+        sj = s[~tune] if j == len(TOPIC_COLS) else s[~tune, j]
+        cur = prf(yj, (sj >= THRESHOLD).astype(int))
+        bst = prf(yj, (sj >= best).astype(int))
+        npos = (y if j == len(TOPIC_COLS) else y[:, j]).sum()
+        print(f'  {k:16s} {npos:9d} {cur[0]:6.2f} {cur[1]:6.2f} {cur[2]:6.2f} '
+              f'{bst[0]:6.2f} {bst[1]:6.2f} {bst[2]:7.2f}')
+        rows.append({'topic': k, 'positives': npos, 'threshold_cur': THRESHOLD,
+                     'P_cur': cur[0], 'R_cur': cur[1], 'F1_cur': cur[2],
+                     'threshold_best': best, 'P_best': bst[0], 'R_best': bst[1], 'F1_best': bst[2]})
+    pd.DataFrame(rows).to_csv(f'{LABEL_DIR}/nli_eval.csv', index=False)
 
     nc = labels[labels['stratum'] == 'non_candidate']
     if len(nc):
-        hit = nc[list(TOPICS)].astype(int).any(axis=1).mean()
+        hit = nc[TOPIC_COLS].any(axis=1).mean()
         print(f'\nCandidate filter: {hit:.0%} of {len(nc)} skipped sentences had a topic '
               f'(what the filter misses)')
 
