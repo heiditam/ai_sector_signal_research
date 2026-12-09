@@ -16,12 +16,14 @@ Step 1, sample sentences to label (minutes, no models):
           outputs/v3/labels/practice.csv       ~15 warm-up sentences, for everyone, never scored
           outputs/v3/labels/sample_key.csv     how each sentence was chosen and which helper
                                                has it (do not open while labeling)
-  Each labeler fills in the six topic columns with 0 or 1.
+  Each labeler fills in the six topic columns with 0 or 1. Save each returned helper sheet
+  as helper_A_labeled.csv ... helper_E_labeled.csv (the blank helper_X.csv stays as sent).
 
 Step 2, after labeling:
     python3 scripts/build_label_set.py evaluate
-  reads   to_label.csv and helper_A.csv ... helper_E.csv (filled in)
-  prints  first-pass Cohen's kappa per topic: pooled over all helpers, and per helper
+  reads   to_label.csv (filled in) and helper_A_labeled.csv ... helper_E_labeled.csv
+  prints  first-pass Cohen's kappa per topic, Heidi vs. the second label: pooled across all
+          sentences (the headline), and per helper (a check)
   writes  outputs/v3/labels/disagreements.csv  one row per (sentence, topic) where Heidi and
                                                the helper differ; fill in `settled` (0/1)
                                                after discussion. Written once, never
@@ -67,7 +69,13 @@ RARE_RE = '|'.join(CAPEX_DOWN_KEYWORDS + COMPETITIVE_RISK_KEYWORDS
 
 
 def helper_path(h):
+    """The blank sheet `sample` writes for helper h."""
     return f'{LABEL_DIR}/helper_{h}.csv'
+
+
+def labeled_path(h):
+    """Helper h's filled-in sheet, as returned."""
+    return f'{LABEL_DIR}/helper_{h}_labeled.csv'
 
 
 def all_sentences():
@@ -186,20 +194,17 @@ def evaluate():
     heidi = read_labels(f'{LABEL_DIR}/to_label.csv')
 
     # ---- First-pass agreement: Heidi vs. each helper, then pooled --------------------------
-    def returned(h):           # the blank sheet written by `sample` counts as not yet returned
-        return (os.path.exists(helper_path(h))
-                and pd.read_csv(helper_path(h))[TOPIC_COLS].notna().any().any())
-    missing = [h for h in HELPERS if not returned(h)]
+    missing = [h for h in HELPERS if not os.path.exists(labeled_path(h))]
     if missing:
         print(f'Not yet returned: helper ' + ', '.join(missing))
     helpers = {}
     for h in HELPERS:
         if h in missing:
             continue
-        lab = read_labels(helper_path(h))
+        lab = read_labels(labeled_path(h))
         expected = set(key.index[key['helper'] == h])
         if set(lab.index) != expected:
-            sys.exit(f'{helper_path(h)} does not hold exactly its {len(expected)} assigned sentences.')
+            sys.exit(f'{labeled_path(h)} does not hold exactly its {len(expected)} assigned sentences.')
         helpers[h] = lab
     if not helpers:
         sys.exit('No helper files to compare against yet.')
@@ -207,8 +212,8 @@ def evaluate():
     second = pd.concat(helpers.values())                       # one helper label per sentence
     first = heidi.loc[second.index]
     who = key.loc[second.index, 'helper']
-    print(f'\nFirst-pass agreement (Cohen kappa), Heidi vs. helper, '
-          f'{len(second)} of {len(heidi)} sentences')
+    print(f'\nFirst-pass agreement (Cohen kappa), Heidi vs. second label, '
+          f'{len(second)} of {len(heidi)} sentences. Headline: pooled; per helper: check')
     print(f'  {"topic":16s} {"pooled":>7s} ' + ' '.join(f'{h:>6s}' for h in helpers)
           + f' {"agree%":>7s} {"pos(H)":>6s} {"pos(2)":>6s}')
     for k in TOPIC_COLS:
