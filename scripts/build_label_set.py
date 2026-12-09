@@ -48,7 +48,8 @@ from score_filings import (TEXT_CACHE, TOPICS, THRESHOLD, NLI_MODEL, CANDIDATE_R
 
 LABEL_DIR = 'outputs/v3/labels'
 UNIVERSE_PATH = 'data/universe_2015.csv'
-DEV_END = '2026-01-01'        # label development-period filings only
+DEV_START = '2015-01-01'      # label development-period filings only (2015-2025);
+DEV_END = '2026-01-01'        # the cache also holds 2014 and 2026 filings
 SEED = 2026
 
 N_RANDOM = 700                # candidate sentences, spread across sectors and years
@@ -76,7 +77,8 @@ def all_sentences():
     for path in sorted(glob.glob(f'{TEXT_CACHE}/*.parquet')):
         texts = pd.read_parquet(path)
         texts = texts[texts['Ticker'].isin(sectors.index)]           # e.g. AA is cached, not in universe
-        texts = texts[pd.to_datetime(texts['Date']) < DEV_END]
+        dates = pd.to_datetime(texts['Date'])
+        texts = texts[(dates >= DEV_START) & (dates < DEV_END)]
         for _, f in texts.iterrows():
             sents = split_sentences(clean_filing_text(f['Text']))
             for i, s in enumerate(sents):
