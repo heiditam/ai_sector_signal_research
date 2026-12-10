@@ -8,6 +8,11 @@ are never scored. Headline agreement is pooled first-pass Cohen's kappa per topi
 helper's kappa is reported as a check. Disagreements are settled by discussion, and one
 shared NLI threshold is tuned on the settled labels.
 
+Sampling (revised 2026-12-10, before any labeling): every sentence falls into one keyword
+pool (AI demand, supply, competition, capex with a direction, other AI, the rest, and
+non-candidates); each pool is sampled at random and each sentence carries a weight =
+pool size / number sampled. See ALLOC.
+
 Step 1, sample sentences to label (minutes, no models):
     python3 scripts/build_label_set.py sample
   writes  outputs/v3/labels/to_label.csv       all 1,000 sentences, for Heidi
@@ -30,7 +35,8 @@ Step 2, after labeling:
                                                overwritten, so settled values are kept.
   Once every disagreement is settled, it also scores the sentences with the NLI model
   (~10 minutes, cached in nli_scores.csv), picks one threshold shared by all six topics on a
-  random half of the sentences, and reports precision, recall and F1 on the other half. The
+  random half of the sentences, and reports precision, recall and F1 on the other half, both
+  weighted to all filings and unweighted on the sample. The
   threshold changes from THRESHOLD only if micro-F1 on the reporting half improves by at
   least MIN_F1_GAIN.
 
@@ -40,6 +46,7 @@ what the model sees.
 """
 import glob
 import os
+import re
 import sys
 
 import numpy as np
@@ -47,8 +54,7 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(__file__))
 from score_filings import (TEXT_CACHE, TOPICS, THRESHOLD, NLI_MODEL, CANDIDATE_RE,      # noqa: E402
-                           CAPEX_DOWN_KEYWORDS, COMPETITIVE_RISK_KEYWORDS,
-                           clean_filing_text, split_sentences)
+                           COMPETITIVE_RISK_KEYWORDS, clean_filing_text, split_sentences)
 
 LABEL_DIR = 'outputs/v3/labels'
 UNIVERSE_PATH = 'data/universe_2015.csv'
@@ -57,18 +63,57 @@ DEV_END = '2026-01-01'        # the cache also holds 2014 and 2026 filings
 SEED = 2026
 MIN_F1_GAIN = 0.05            # move off THRESHOLD only if out-of-sample micro-F1 gains this much
 
-N_RANDOM = 700                # candidate sentences, spread across sectors and years
-N_RARE = 200                  # candidates that mention rarer topics, so each topic has positives
-N_NONCAND = 100               # sentences the candidate filter skips, to measure what it misses
-HELPERS = list('ABCDE')       # each gets a separate (N_RANDOM + N_RARE + N_NONCAND) / 5 = 200
+# Stratified sample (revised 2026-12-10, before any labeling). Under the first design only
+# ~1% of sampled sentences looked like AI-demand claims, too few for agreement or F1. Every
+# sentence now falls into exactly one pool by keyword (first match in POOL_ORDER wins); each
+# pool is sampled at random, and each sentence's weight = pool size / number sampled, so
+# precision and recall can be reported both on the sample and on the full population.
+ALLOC = {                     # sentences per pool; together N_TOTAL
+    'ai_demand':   120,       # AI term and a demand/orders/adoption term
+    'supply':       80,       # supply-shortage or capacity-constraint language
+    'competition':  80,       # rival chips, custom silicon, competitive pressure
+    'capex_dir':   120,       # capex term with a direction word
+    'ai_other':    100,       # any other AI mention (product news, near misses)
+    'rest':        400,       # every other candidate, tables included: the realistic bulk
+    'non_candidate': 100,     # sentences the candidate filter skips, to measure what it misses
+}
+POOL_ORDER = ['ai_demand', 'supply', 'competition', 'capex_dir', 'ai_other']
+N_TOTAL = sum(ALLOC.values())                     # 1,000
+HELPERS = list('ABCDE')       # each gets a separate N_TOTAL / 5 = 200
 N_PRACTICE = 15
 
 TOPIC_COLS = list(TOPICS)
 SHEET_COLS = ['id', 'Ticker', 'Date', 'before', 'sentence', 'after']
 
-RARE_RE = '|'.join(CAPEX_DOWN_KEYWORDS + COMPETITIVE_RISK_KEYWORDS
-                   + ['supply constrain', 'capacity constrain', 'shortage', 'allocation',
-                      'slowing demand', 'weaker demand', 'softer demand', 'reduce capital'])
+_AI = r'(?:artificial intelligence|\bai\b|generative|machine learning|\bgpus?\b|accelerat\w*|large language model|\bllms?\b)'
+_DEMAND = r'(?:\bdemand\b|\borders?\b|\bbacklog\b|\bbookings?\b|\badoption\b)'
+_CAPEX = r'(?:capital expenditures?|\bcapex\b|capital spending|capital investments?)'
+_DIRECTION = (r'\b(?:increas\w*|rais\w*|expand\w*|higher|grow\w*|accelerat\w*|rose|reduc\w*|lower\w*'
+              r'|moderat\w*|delay\w*|decreas\w*|cut\w*|defer\w*|paus\w*|fell|declin\w*)\b')
+POOL_RE = {
+    'ai_demand':   [_AI, _DEMAND],                                     # all patterns must match
+    'supply':      [r'supply (?:constrain|tight|limit|shortage)|capacity constrain|shortages?\b'
+                    r'|supply chain (?:constrain|disruption)'],
+    'competition': ['|'.join(map(re.escape, COMPETITIVE_RISK_KEYWORDS))
+                    + r'|custom (?:silicon|chips?)|in-house (?:chips?|silicon)|competit\w*'],
+    'capex_dir':   [_CAPEX, _DIRECTION],
+    'ai_other':    [_AI],
+}
+
+
+def is_table(s):
+    """Table rows and number runs: mostly digits, or very long run-on text."""
+    return sum(c.isdigit() for c in s) / max(len(s), 1) > 0.08 or len(s) > 400
+
+
+def assign_pool(s):
+    """The one keyword pool a candidate sentence belongs to; tables always go to 'rest'."""
+    if is_table(s):
+        return 'rest'
+    for pool in POOL_ORDER:
+        if all(re.search(p, s, re.I) for p in POOL_RE[pool]):
+            return pool
+    return 'rest'
 
 
 def helper_path(h):
@@ -104,19 +149,6 @@ def all_sentences():
     return df
 
 
-def stratified(df, n, rng):
-    """About n rows, spread evenly over sector x year cells (small cells give what they have)."""
-    cells = df.groupby(['sector', 'year'])
-    per_cell = max(1, n // max(cells.ngroups, 1))
-    picked = cells.apply(lambda g: g.sample(min(len(g), per_cell), random_state=rng.integers(1e9)))
-    picked = picked.reset_index(drop=True)
-    if len(picked) < n:                                               # top up from what is left
-        rest = df[~df['sentence'].isin(picked['sentence'])]
-        picked = pd.concat([picked, rest.sample(min(len(rest), n - len(picked)),
-                                                random_state=rng.integers(1e9))])
-    return picked.head(n)
-
-
 def sample():
     rng = np.random.default_rng(SEED)
     os.makedirs(LABEL_DIR, exist_ok=True)
@@ -126,15 +158,32 @@ def sample():
         sys.exit(f'{existing[0]} already exists; move the old label files away before resampling.')
 
     df = all_sentences()
-    cand, noncand = df[df['candidate']], df[~df['candidate']]
+    practice_path = f'{LABEL_DIR}/practice.csv'
+    practice_sents = set(pd.read_csv(practice_path)['sentence']) if os.path.exists(practice_path) else set()
+    df = df[~df['sentence'].isin(practice_sents)]                     # practice never overlaps
+
+    cand, noncand = df[df['candidate']].copy(), df[~df['candidate']].copy()
+    cand['stratum'] = cand['sentence'].map(assign_pool)
+    noncand['stratum'] = 'non_candidate'
+    pop = pd.concat([cand, noncand])
     print(f'{len(df):,} unique sentences, {len(cand):,} candidates')
 
-    rare_pool = cand[cand['sentence'].str.contains(RARE_RE, case=False, regex=True)]
-    rare = rare_pool.sample(min(len(rare_pool), N_RARE), random_state=SEED)
-    rest = cand[~cand['sentence'].isin(rare['sentence'])]
-    parts = [stratified(rest, N_RANDOM, rng).assign(stratum='random_candidate'),
-             rare.assign(stratum='rare_topic_candidate'),
-             noncand.sample(min(len(noncand), N_NONCAND), random_state=SEED).assign(stratum='non_candidate')]
+    # Sample each pool at random; a pool smaller than its allocation gives everything it has,
+    # and the shortfall goes to 'rest' so the total stays N_TOTAL.
+    alloc = dict(ALLOC)
+    sizes = pop['stratum'].value_counts()
+    for pool in POOL_ORDER:
+        short = alloc[pool] - min(alloc[pool], sizes.get(pool, 0))
+        alloc[pool] -= short
+        alloc['rest'] += short
+    parts = []
+    for i, (pool, n) in enumerate(alloc.items()):
+        g = pop[pop['stratum'] == pool]
+        if n == 0 or g.empty:
+            print(f'  pool {pool!r} is empty; nothing sampled from it')
+            continue
+        take = g.sample(n, random_state=SEED + i) if n < len(g) else g
+        parts.append(take.assign(pool_size=len(g), n_sampled=len(take), weight=len(g) / len(take)))
     out = pd.concat(parts).sample(frac=1, random_state=SEED).reset_index(drop=True)   # shuffle
     out.insert(0, 'id', [f's{i:04d}' for i in range(len(out))])
 
@@ -149,20 +198,28 @@ def sample():
     sheet.to_csv(f'{LABEL_DIR}/to_label.csv', index=False)
     for h in HELPERS:
         sheet[out['helper'] == h].to_csv(helper_path(h), index=False)
-    out[['id', 'stratum', 'sector', 'year', 'candidate', 'helper']].to_csv(
-        f'{LABEL_DIR}/sample_key.csv', index=False)
+    out[['id', 'stratum', 'pool_size', 'n_sampled', 'weight', 'sector', 'year', 'candidate',
+         'helper']].to_csv(f'{LABEL_DIR}/sample_key.csv', index=False)
 
-    print(out['stratum'].value_counts().to_string())
-    print(f'Wrote {len(sheet)} sentences to {LABEL_DIR}/to_label.csv')
+    print('\nPool sizes and sample counts:')
+    summary = out.groupby('stratum').agg(pool_size=('pool_size', 'first'), sampled=('id', 'size'),
+                                         weight=('weight', 'first'))
+    print(summary.reindex([p for p in alloc if p in summary.index]).to_string())
+    if len(out) != N_TOTAL:
+        print(f'WARNING: sampled {len(out)} sentences, not {N_TOTAL}: some pools were too small.')
+    print(f'\nWrote {len(sheet)} sentences to {LABEL_DIR}/to_label.csv')
     print('Helper batches: ' + ', '.join(f'{h}={n}' for h, n in out['helper'].value_counts()
                                           .sort_index().items()))
 
-    # Practice set for the warm-up: separate from the labeled sentences, never scored
-    unused = cand[~cand['sentence'].isin(out['sentence'])]
-    practice = unused.sample(min(N_PRACTICE, len(unused)), random_state=SEED + 1)
-    practice.insert(0, 'id', [f'p{i:02d}' for i in range(len(practice))])
-    practice[SHEET_COLS].assign(**blank, notes='').to_csv(f'{LABEL_DIR}/practice.csv', index=False)
-    print(f'Wrote {len(practice)} practice sentences to {LABEL_DIR}/practice.csv')
+    # Practice set: kept if it already exists (it is hand-edited); drawn only on a first run
+    if not os.path.exists(practice_path):
+        unused = cand[~cand['sentence'].isin(out['sentence'])]
+        practice = unused.sample(min(N_PRACTICE, len(unused)), random_state=SEED + 1)
+        practice.insert(0, 'id', [f'p{i:02d}' for i in range(len(practice))])
+        practice[SHEET_COLS].assign(**blank, notes='').to_csv(practice_path, index=False)
+        print(f'Wrote {len(practice)} practice sentences to {practice_path}')
+    else:
+        print(f'Kept the existing {practice_path} ({len(practice_sents)} sentences, none in the sample)')
 
 
 def kappa(a, b):
@@ -172,11 +229,16 @@ def kappa(a, b):
     return np.nan if pe == 1 else (po - pe) / (1 - pe)
 
 
-def prf(y, pred):
-    """Precision, recall, F1. y and pred may be 2-D (sentences x topics): then micro-averaged."""
-    tp = ((pred == 1) & (y == 1)).sum()
-    p = tp / max(pred.sum(), 1)
-    r = tp / max(y.sum(), 1)
+def prf(y, pred, w=None):
+    """Precision, recall, F1. y and pred may be 2-D (sentences x topics): then micro-averaged.
+    w (one weight per sentence) gives population estimates: each sentence counts as w copies."""
+    y, pred = np.asarray(y), np.asarray(pred)
+    w = np.ones(len(y)) if w is None else np.asarray(w, float)
+    if y.ndim == 2:
+        w = w[:, None]
+    tp = (((pred == 1) & (y == 1)) * w).sum()
+    p = tp / max((pred * w).sum(), 1e-12) if pred.sum() else 0.0
+    r = tp / max((y * w).sum(), 1e-12) if y.sum() else 0.0
     return p, r, (2 * p * r / (p + r) if p + r else 0.0)
 
 
@@ -288,39 +350,48 @@ def evaluate():
         scores.to_csv(scores_path)
 
     # ---- One shared threshold: tune on a random half, report on the other half -------------
-    # "F1" here is micro-F1: pooled over every (sentence, topic) decision in the tuning half.
+    # "F1" is micro-F1, pooled over every (sentence, topic) decision, and weighted by each
+    # sentence's sampling weight so it estimates performance on all filings, not just on the
+    # keyword-enriched sample. Unweighted (sample) figures are reported alongside.
+    # Non-candidates are never scored by the pipeline, so they count as predicted 0.
     rng = np.random.default_rng(SEED)
     tune = rng.random(len(labels)) < 0.5
     grid = np.round(np.arange(0.5, 0.96, 0.05), 2)
     y = labels[TOPIC_COLS].to_numpy()
-    s = scores.loc[labels['id'], TOPIC_COLS].to_numpy()
-    best = max(grid, key=lambda t: prf(y[tune], (s[tune] >= t).astype(int))[2])
-    f1_cur = prf(y[~tune], (s[~tune] >= THRESHOLD).astype(int))[2]
-    f1_best = prf(y[~tune], (s[~tune] >= best).astype(int))[2]
+    s = scores.loc[labels['id'], TOPIC_COLS].to_numpy().copy()
+    s[~labels['candidate'].astype(bool).to_numpy()] = 0.0
+    w = labels['weight'].to_numpy(float)
+    best = max(grid, key=lambda t: prf(y[tune], (s[tune] >= t).astype(int), w[tune])[2])
+    f1_cur = prf(y[~tune], (s[~tune] >= THRESHOLD).astype(int), w[~tune])[2]
+    f1_best = prf(y[~tune], (s[~tune] >= best).astype(int), w[~tune])[2]
     adopted = best if f1_best - f1_cur >= MIN_F1_GAIN else THRESHOLD
 
-    print(f'\nNLI vs. settled labels. One threshold for all topics, chosen by micro-F1 on '
-          f'{tune.sum()} sentences, reported on the other {(~tune).sum()}.')
-    print(f'  best threshold on tuning half = {best:.2f}; out-of-sample micro-F1 '
+    print(f'\nNLI vs. settled labels. One threshold for all topics, chosen by weighted micro-F1 '
+          f'on {tune.sum()} sentences, reported on the other {(~tune).sum()}.')
+    print(f'  best threshold on tuning half = {best:.2f}; out-of-sample weighted micro-F1 '
           f'{f1_best:.3f} vs. {f1_cur:.3f} at THRESHOLD = {THRESHOLD} '
           f'(gain {f1_best - f1_cur:+.3f}, needs >= {MIN_F1_GAIN})')
     print(f'  adopted threshold = {adopted:.2f}'
           + ('  -> differs from THRESHOLD: rescore all filings before any confirmatory test'
              if not np.isclose(adopted, THRESHOLD) else '  (unchanged)'))
-    print(f'  {"topic":16s} {"positives":>9s} {"P@cur":>6s} {"R@cur":>6s} {"F1@cur":>6s} '
-          f'{"P@best":>6s} {"R@best":>6s} {"F1@best":>7s}')
+    print('  Reporting half, at the adopted threshold. pop = weighted to all filings; '
+          'sample = unweighted')
+    print(f'  {"topic":16s} {"positives":>9s} {"P pop":>6s} {"R pop":>6s} {"F1 pop":>6s} '
+          f'{"P smp":>6s} {"R smp":>6s} {"F1 smp":>6s}')
     rows = []
     for j, k in enumerate(TOPIC_COLS + ['ALL (micro)']):
-        yj = y[~tune] if j == len(TOPIC_COLS) else y[~tune, j]
-        sj = s[~tune] if j == len(TOPIC_COLS) else s[~tune, j]
-        cur = prf(yj, (sj >= THRESHOLD).astype(int))
-        bst = prf(yj, (sj >= best).astype(int))
-        npos = (y if j == len(TOPIC_COLS) else y[:, j]).sum()
-        print(f'  {k:16s} {npos:9d} {cur[0]:6.2f} {cur[1]:6.2f} {cur[2]:6.2f} '
-              f'{bst[0]:6.2f} {bst[1]:6.2f} {bst[2]:7.2f}')
+        allj = j == len(TOPIC_COLS)
+        yj = y[~tune] if allj else y[~tune, j]
+        pj = ((s[~tune] if allj else s[~tune, j]) >= adopted).astype(int)
+        pop = prf(yj, pj, w[~tune])
+        smp = prf(yj, pj)
+        npos = int((y if allj else y[:, j]).sum())
+        print(f'  {k:16s} {npos:9d} {pop[0]:6.2f} {pop[1]:6.2f} {pop[2]:6.2f} '
+              f'{smp[0]:6.2f} {smp[1]:6.2f} {smp[2]:6.2f}')
         rows.append({'topic': k, 'positives': npos, 'threshold_cur': THRESHOLD,
-                     'P_cur': cur[0], 'R_cur': cur[1], 'F1_cur': cur[2],
-                     'threshold_best': best, 'threshold_adopted': adopted, 'P_best': bst[0], 'R_best': bst[1], 'F1_best': bst[2]})
+                     'threshold_best': best, 'threshold_adopted': adopted,
+                     'P_pop': pop[0], 'R_pop': pop[1], 'F1_pop': pop[2],
+                     'P_sample': smp[0], 'R_sample': smp[1], 'F1_sample': smp[2]})
     pd.DataFrame(rows).to_csv(f'{LABEL_DIR}/nli_eval.csv', index=False)
 
     nc = labels[labels['stratum'] == 'non_candidate']
