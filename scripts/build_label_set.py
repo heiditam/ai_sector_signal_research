@@ -361,6 +361,12 @@ def evaluate():
     s = scores.loc[labels['id'], TOPIC_COLS].to_numpy().copy()
     s[~labels['candidate'].astype(bool).to_numpy()] = 0.0
     w = labels['weight'].to_numpy(float)
+    # NLI metrics cover only sentences the pipeline scores; non-candidates are reported
+    # separately as what the filter misses (one non-candidate weighs ~20,000 sentences)
+
+    # Filtering out 100 non-candidate sentences
+    keep = labels['candidate'].astype(bool).to_numpy()
+    y, s, w, tune = y[keep], s[keep], w[keep], tune[keep]
     best = max(grid, key=lambda t: prf(y[tune], (s[tune] >= t).astype(int), w[tune])[2])
     f1_cur = prf(y[~tune], (s[~tune] >= THRESHOLD).astype(int), w[~tune])[2]
     f1_best = prf(y[~tune], (s[~tune] >= best).astype(int), w[~tune])[2]

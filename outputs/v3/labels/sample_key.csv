@@ -1,1001 +1,1001 @@
-id,stratum,sector,year,candidate,helper
-s0000,random_candidate,Financials,2020,True,E
-s0001,random_candidate,Consumer Staples,2019,True,E
-s0002,random_candidate,Utilities,2024,True,B
-s0003,random_candidate,Consumer Staples,2019,True,B
-s0004,random_candidate,Financials,2018,True,B
-s0005,random_candidate,Consumer Staples,2022,True,E
-s0006,random_candidate,Consumer Discretionary,2022,True,D
-s0007,random_candidate,Utilities,2020,True,E
-s0008,non_candidate,Real Estate,2017,False,C
-s0009,random_candidate,Materials,2021,True,D
-s0010,non_candidate,Information Technology,2015,False,B
-s0011,non_candidate,Materials,2020,False,D
-s0012,random_candidate,Consumer Discretionary,2024,True,C
-s0013,non_candidate,Utilities,2021,False,A
-s0014,random_candidate,Communication Services,2015,True,E
-s0015,random_candidate,Information Technology,2024,True,D
-s0016,random_candidate,Real Estate,2018,True,C
-s0017,random_candidate,Utilities,2023,True,D
-s0018,rare_topic_candidate,Information Technology,2025,True,E
-s0019,rare_topic_candidate,Consumer Discretionary,2017,True,D
-s0020,rare_topic_candidate,Information Technology,2025,True,E
-s0021,random_candidate,Energy,2016,True,E
-s0022,non_candidate,Financials,2015,False,A
-s0023,random_candidate,Materials,2017,True,D
-s0024,rare_topic_candidate,Materials,2020,True,C
-s0025,non_candidate,Consumer Staples,2016,False,C
-s0026,random_candidate,Consumer Discretionary,2015,True,B
-s0027,random_candidate,Utilities,2020,True,D
-s0028,random_candidate,Industrials,2018,True,D
-s0029,random_candidate,Financials,2023,True,C
-s0030,random_candidate,Consumer Discretionary,2020,True,D
-s0031,non_candidate,Consumer Discretionary,2022,False,D
-s0032,random_candidate,Consumer Staples,2017,True,C
-s0033,rare_topic_candidate,Industrials,2022,True,B
-s0034,random_candidate,Health Care,2018,True,C
-s0035,rare_topic_candidate,Information Technology,2025,True,D
-s0036,random_candidate,Utilities,2015,True,D
-s0037,rare_topic_candidate,Materials,2016,True,C
-s0038,non_candidate,Real Estate,2021,False,C
-s0039,non_candidate,Communication Services,2016,False,E
-s0040,random_candidate,Financials,2021,True,A
-s0041,random_candidate,Utilities,2024,True,A
-s0042,random_candidate,Communication Services,2020,True,A
-s0043,random_candidate,Health Care,2015,True,A
-s0044,random_candidate,Consumer Staples,2024,True,D
-s0045,rare_topic_candidate,Information Technology,2024,True,B
-s0046,random_candidate,Real Estate,2025,True,D
-s0047,random_candidate,Financials,2025,True,D
-s0048,rare_topic_candidate,Industrials,2022,True,C
-s0049,random_candidate,Information Technology,2025,True,B
-s0050,random_candidate,Real Estate,2024,True,C
-s0051,rare_topic_candidate,Energy,2022,True,B
-s0052,random_candidate,Utilities,2022,True,C
-s0053,rare_topic_candidate,Energy,2018,True,B
-s0054,rare_topic_candidate,Information Technology,2024,True,C
-s0055,rare_topic_candidate,Financials,2024,True,B
-s0056,random_candidate,Materials,2020,True,A
-s0057,random_candidate,Financials,2021,True,C
-s0058,random_candidate,Real Estate,2022,True,C
-s0059,rare_topic_candidate,Information Technology,2018,True,E
-s0060,random_candidate,Health Care,2022,True,B
-s0061,random_candidate,Consumer Staples,2025,True,B
-s0062,random_candidate,Industrials,2021,True,A
-s0063,random_candidate,Financials,2015,True,A
-s0064,random_candidate,Information Technology,2017,True,A
-s0065,random_candidate,Materials,2020,True,B
-s0066,random_candidate,Real Estate,2015,True,B
-s0067,random_candidate,Health Care,2022,True,A
-s0068,random_candidate,Communication Services,2018,True,A
-s0069,non_candidate,Financials,2019,False,B
-s0070,rare_topic_candidate,Energy,2017,True,A
-s0071,random_candidate,Real Estate,2016,True,E
-s0072,rare_topic_candidate,Energy,2017,True,E
-s0073,random_candidate,Industrials,2022,True,B
-s0074,random_candidate,Health Care,2016,True,B
-s0075,rare_topic_candidate,Consumer Staples,2024,True,D
-s0076,random_candidate,Health Care,2023,True,A
-s0077,random_candidate,Consumer Staples,2016,True,E
-s0078,random_candidate,Consumer Discretionary,2024,True,A
-s0079,random_candidate,Materials,2017,True,C
-s0080,rare_topic_candidate,Consumer Staples,2020,True,B
-s0081,random_candidate,Financials,2017,True,E
-s0082,rare_topic_candidate,Energy,2016,True,D
-s0083,random_candidate,Information Technology,2019,True,C
-s0084,random_candidate,Real Estate,2020,True,C
-s0085,random_candidate,Energy,2024,True,A
-s0086,random_candidate,Communication Services,2015,True,B
-s0087,random_candidate,Financials,2018,True,D
-s0088,random_candidate,Utilities,2015,True,A
-s0089,random_candidate,Financials,2016,True,B
-s0090,random_candidate,Utilities,2019,True,D
-s0091,random_candidate,Energy,2016,True,D
-s0092,random_candidate,Industrials,2024,True,E
-s0093,random_candidate,Financials,2022,True,E
-s0094,random_candidate,Energy,2015,True,A
-s0095,random_candidate,Energy,2022,True,A
-s0096,random_candidate,Materials,2017,True,D
-s0097,random_candidate,Consumer Staples,2023,True,B
-s0098,rare_topic_candidate,Consumer Staples,2019,True,A
-s0099,random_candidate,Utilities,2022,True,A
-s0100,random_candidate,Financials,2018,True,A
-s0101,random_candidate,Energy,2019,True,E
-s0102,rare_topic_candidate,Utilities,2019,True,B
-s0103,random_candidate,Financials,2024,True,A
-s0104,random_candidate,Health Care,2021,True,C
-s0105,non_candidate,Health Care,2021,False,C
-s0106,random_candidate,Consumer Discretionary,2022,True,A
-s0107,random_candidate,Information Technology,2025,True,E
-s0108,random_candidate,Information Technology,2023,True,A
-s0109,random_candidate,Consumer Discretionary,2016,True,B
-s0110,random_candidate,Consumer Staples,2022,True,E
-s0111,random_candidate,Consumer Discretionary,2018,True,D
-s0112,rare_topic_candidate,Consumer Discretionary,2020,True,D
-s0113,rare_topic_candidate,Energy,2022,True,A
-s0114,random_candidate,Industrials,2025,True,E
-s0115,random_candidate,Materials,2021,True,E
-s0116,random_candidate,Energy,2024,True,C
-s0117,rare_topic_candidate,Utilities,2025,True,A
-s0118,random_candidate,Communication Services,2018,True,A
-s0119,non_candidate,Financials,2018,False,D
-s0120,rare_topic_candidate,Energy,2021,True,D
-s0121,random_candidate,Energy,2025,True,D
-s0122,random_candidate,Real Estate,2025,True,D
-s0123,random_candidate,Financials,2021,True,E
-s0124,random_candidate,Information Technology,2019,True,E
-s0125,random_candidate,Health Care,2020,True,E
-s0126,random_candidate,Utilities,2022,True,C
-s0127,random_candidate,Real Estate,2017,True,B
-s0128,rare_topic_candidate,Information Technology,2025,True,B
-s0129,random_candidate,Utilities,2017,True,E
-s0130,random_candidate,Utilities,2023,True,D
-s0131,rare_topic_candidate,Energy,2018,True,B
-s0132,random_candidate,Real Estate,2015,True,D
-s0133,rare_topic_candidate,Energy,2020,True,E
-s0134,random_candidate,Consumer Staples,2025,True,A
-s0135,random_candidate,Industrials,2016,True,A
-s0136,random_candidate,Real Estate,2024,True,B
-s0137,rare_topic_candidate,Materials,2016,True,D
-s0138,random_candidate,Communication Services,2025,True,A
-s0139,random_candidate,Communication Services,2018,True,E
-s0140,non_candidate,Communication Services,2025,False,C
-s0141,non_candidate,Real Estate,2019,False,D
-s0142,rare_topic_candidate,Consumer Discretionary,2023,True,B
-s0143,rare_topic_candidate,Consumer Discretionary,2025,True,E
-s0144,random_candidate,Communication Services,2023,True,B
-s0145,random_candidate,Energy,2016,True,C
-s0146,random_candidate,Communication Services,2016,True,E
-s0147,random_candidate,Real Estate,2021,True,C
-s0148,random_candidate,Industrials,2023,True,B
-s0149,random_candidate,Health Care,2025,True,E
-s0150,random_candidate,Health Care,2023,True,C
-s0151,random_candidate,Consumer Staples,2021,True,B
-s0152,random_candidate,Health Care,2020,True,E
-s0153,non_candidate,Information Technology,2023,False,E
-s0154,random_candidate,Energy,2021,True,B
-s0155,non_candidate,Financials,2018,False,C
-s0156,random_candidate,Materials,2019,True,C
-s0157,random_candidate,Utilities,2025,True,E
-s0158,random_candidate,Communication Services,2022,True,B
-s0159,non_candidate,Real Estate,2017,False,E
-s0160,random_candidate,Utilities,2024,True,A
-s0161,random_candidate,Real Estate,2017,True,A
-s0162,random_candidate,Energy,2021,True,A
-s0163,random_candidate,Consumer Discretionary,2021,True,A
-s0164,random_candidate,Energy,2018,True,D
-s0165,random_candidate,Materials,2015,True,E
-s0166,random_candidate,Communication Services,2016,True,C
-s0167,random_candidate,Industrials,2022,True,C
-s0168,rare_topic_candidate,Energy,2019,True,E
-s0169,random_candidate,Real Estate,2024,True,E
-s0170,rare_topic_candidate,Real Estate,2019,True,B
-s0171,random_candidate,Financials,2017,True,B
-s0172,random_candidate,Consumer Discretionary,2025,True,B
-s0173,random_candidate,Information Technology,2017,True,A
-s0174,random_candidate,Communication Services,2025,True,D
-s0175,rare_topic_candidate,Utilities,2025,True,B
-s0176,rare_topic_candidate,Information Technology,2025,True,B
-s0177,non_candidate,Health Care,2017,False,B
-s0178,rare_topic_candidate,Financials,2018,True,D
-s0179,rare_topic_candidate,Utilities,2023,True,B
-s0180,random_candidate,Energy,2017,True,C
-s0181,random_candidate,Real Estate,2016,True,C
-s0182,rare_topic_candidate,Energy,2022,True,A
-s0183,non_candidate,Information Technology,2025,False,A
-s0184,random_candidate,Consumer Staples,2017,True,E
-s0185,random_candidate,Industrials,2015,True,B
-s0186,random_candidate,Consumer Staples,2015,True,D
-s0187,rare_topic_candidate,Information Technology,2022,True,E
-s0188,random_candidate,Financials,2019,True,E
-s0189,random_candidate,Financials,2025,True,B
-s0190,random_candidate,Consumer Staples,2018,True,E
-s0191,random_candidate,Consumer Discretionary,2015,True,E
-s0192,random_candidate,Materials,2022,True,A
-s0193,random_candidate,Real Estate,2019,True,C
-s0194,random_candidate,Consumer Discretionary,2021,True,E
-s0195,rare_topic_candidate,Consumer Discretionary,2025,True,E
-s0196,random_candidate,Industrials,2019,True,B
-s0197,random_candidate,Communication Services,2019,True,B
-s0198,random_candidate,Health Care,2016,True,C
-s0199,random_candidate,Materials,2023,True,B
-s0200,random_candidate,Consumer Discretionary,2016,True,A
-s0201,random_candidate,Information Technology,2022,True,B
-s0202,random_candidate,Industrials,2018,True,A
-s0203,random_candidate,Industrials,2025,True,A
-s0204,rare_topic_candidate,Consumer Discretionary,2023,True,E
-s0205,non_candidate,Consumer Discretionary,2024,False,E
-s0206,random_candidate,Health Care,2018,True,A
-s0207,rare_topic_candidate,Energy,2019,True,D
-s0208,rare_topic_candidate,Information Technology,2025,True,B
-s0209,random_candidate,Consumer Staples,2022,True,D
-s0210,rare_topic_candidate,Energy,2024,True,B
-s0211,rare_topic_candidate,Consumer Staples,2019,True,B
-s0212,random_candidate,Consumer Discretionary,2025,True,A
-s0213,random_candidate,Financials,2019,True,C
-s0214,rare_topic_candidate,Consumer Discretionary,2020,True,E
-s0215,random_candidate,Materials,2025,True,D
-s0216,random_candidate,Communication Services,2023,True,D
-s0217,random_candidate,Energy,2015,True,C
-s0218,random_candidate,Materials,2017,True,B
-s0219,random_candidate,Health Care,2018,True,B
-s0220,random_candidate,Information Technology,2020,True,E
-s0221,non_candidate,Consumer Staples,2017,False,A
-s0222,random_candidate,Materials,2015,True,C
-s0223,rare_topic_candidate,Consumer Staples,2017,True,D
-s0224,random_candidate,Financials,2025,True,D
-s0225,random_candidate,Materials,2025,True,D
-s0226,non_candidate,Consumer Discretionary,2023,False,A
-s0227,non_candidate,Health Care,2023,False,A
-s0228,random_candidate,Utilities,2023,True,C
-s0229,random_candidate,Communication Services,2015,True,C
-s0230,random_candidate,Communication Services,2021,True,C
-s0231,rare_topic_candidate,Information Technology,2025,True,D
-s0232,rare_topic_candidate,Materials,2024,True,E
-s0233,random_candidate,Information Technology,2023,True,E
-s0234,rare_topic_candidate,Information Technology,2023,True,E
-s0235,random_candidate,Health Care,2016,True,C
-s0236,random_candidate,Health Care,2019,True,D
-s0237,random_candidate,Health Care,2023,True,A
-s0238,rare_topic_candidate,Industrials,2019,True,D
-s0239,random_candidate,Information Technology,2016,True,D
-s0240,non_candidate,Consumer Discretionary,2016,False,B
-s0241,non_candidate,Financials,2022,False,E
-s0242,rare_topic_candidate,Industrials,2024,True,D
-s0243,rare_topic_candidate,Energy,2024,True,D
-s0244,random_candidate,Information Technology,2022,True,C
-s0245,random_candidate,Information Technology,2025,True,D
-s0246,non_candidate,Information Technology,2025,False,A
-s0247,random_candidate,Materials,2025,True,A
-s0248,random_candidate,Utilities,2022,True,C
-s0249,random_candidate,Communication Services,2020,True,D
-s0250,random_candidate,Consumer Discretionary,2024,True,C
-s0251,random_candidate,Consumer Discretionary,2015,True,B
-s0252,rare_topic_candidate,Energy,2016,True,C
-s0253,random_candidate,Industrials,2016,True,B
-s0254,random_candidate,Energy,2021,True,D
-s0255,random_candidate,Information Technology,2015,True,D
-s0256,rare_topic_candidate,Utilities,2024,True,E
-s0257,random_candidate,Energy,2025,True,D
-s0258,random_candidate,Real Estate,2023,True,B
-s0259,random_candidate,Consumer Discretionary,2018,True,E
-s0260,rare_topic_candidate,Information Technology,2025,True,B
-s0261,random_candidate,Consumer Discretionary,2016,True,E
-s0262,random_candidate,Industrials,2016,True,B
-s0263,non_candidate,Consumer Staples,2019,False,A
-s0264,random_candidate,Real Estate,2023,True,A
-s0265,rare_topic_candidate,Materials,2025,True,E
-s0266,random_candidate,Energy,2023,True,D
-s0267,random_candidate,Consumer Staples,2015,True,E
-s0268,random_candidate,Consumer Discretionary,2019,True,D
-s0269,random_candidate,Health Care,2024,True,E
-s0270,non_candidate,Health Care,2023,False,D
-s0271,random_candidate,Consumer Discretionary,2020,True,A
-s0272,non_candidate,Industrials,2016,False,C
-s0273,random_candidate,Information Technology,2024,True,D
-s0274,random_candidate,Energy,2019,True,C
-s0275,random_candidate,Financials,2023,True,A
-s0276,non_candidate,Information Technology,2015,False,C
-s0277,rare_topic_candidate,Information Technology,2021,True,A
-s0278,random_candidate,Information Technology,2015,True,C
-s0279,random_candidate,Information Technology,2018,True,C
-s0280,random_candidate,Materials,2024,True,A
-s0281,random_candidate,Materials,2015,True,A
-s0282,random_candidate,Health Care,2015,True,C
-s0283,rare_topic_candidate,Materials,2017,True,E
-s0284,random_candidate,Industrials,2023,True,C
-s0285,non_candidate,Industrials,2022,False,A
-s0286,random_candidate,Financials,2025,True,B
-s0287,random_candidate,Utilities,2018,True,D
-s0288,random_candidate,Real Estate,2021,True,E
-s0289,random_candidate,Information Technology,2021,True,C
-s0290,random_candidate,Information Technology,2019,True,A
-s0291,random_candidate,Information Technology,2023,True,E
-s0292,non_candidate,Energy,2025,False,B
-s0293,non_candidate,Utilities,2016,False,D
-s0294,rare_topic_candidate,Information Technology,2024,True,E
-s0295,random_candidate,Industrials,2020,True,B
-s0296,random_candidate,Health Care,2024,True,D
-s0297,random_candidate,Industrials,2019,True,A
-s0298,random_candidate,Energy,2018,True,E
-s0299,random_candidate,Industrials,2025,True,A
-s0300,random_candidate,Financials,2016,True,C
-s0301,rare_topic_candidate,Information Technology,2024,True,A
-s0302,non_candidate,Financials,2022,False,B
-s0303,rare_topic_candidate,Energy,2016,True,B
-s0304,random_candidate,Utilities,2018,True,A
-s0305,random_candidate,Financials,2023,True,B
-s0306,random_candidate,Consumer Staples,2022,True,D
-s0307,random_candidate,Industrials,2024,True,B
-s0308,non_candidate,Financials,2024,False,B
-s0309,random_candidate,Health Care,2017,True,A
-s0310,random_candidate,Energy,2020,True,D
-s0311,random_candidate,Energy,2015,True,B
-s0312,rare_topic_candidate,Energy,2025,True,C
-s0313,random_candidate,Industrials,2020,True,B
-s0314,random_candidate,Consumer Staples,2021,True,C
-s0315,random_candidate,Consumer Discretionary,2022,True,C
-s0316,random_candidate,Health Care,2021,True,A
-s0317,non_candidate,Communication Services,2024,False,D
-s0318,rare_topic_candidate,Industrials,2018,True,A
-s0319,random_candidate,Communication Services,2022,True,A
-s0320,random_candidate,Industrials,2015,True,C
-s0321,random_candidate,Communication Services,2017,True,C
-s0322,random_candidate,Utilities,2018,True,B
-s0323,random_candidate,Energy,2020,True,C
-s0324,random_candidate,Information Technology,2024,True,A
-s0325,rare_topic_candidate,Information Technology,2025,True,D
-s0326,random_candidate,Energy,2018,True,B
-s0327,rare_topic_candidate,Information Technology,2025,True,C
-s0328,random_candidate,Consumer Staples,2025,True,E
-s0329,non_candidate,Financials,2020,False,B
-s0330,random_candidate,Consumer Discretionary,2021,True,A
-s0331,rare_topic_candidate,Energy,2019,True,B
-s0332,random_candidate,Health Care,2016,True,A
-s0333,random_candidate,Communication Services,2016,True,C
-s0334,random_candidate,Energy,2018,True,C
-s0335,random_candidate,Financials,2015,True,A
-s0336,rare_topic_candidate,Information Technology,2024,True,A
-s0337,rare_topic_candidate,Utilities,2023,True,B
-s0338,rare_topic_candidate,Energy,2022,True,D
-s0339,random_candidate,Materials,2018,True,E
-s0340,random_candidate,Real Estate,2022,True,A
-s0341,rare_topic_candidate,Energy,2025,True,A
-s0342,random_candidate,Financials,2015,True,D
-s0343,random_candidate,Utilities,2021,True,C
-s0344,random_candidate,Consumer Staples,2023,True,D
-s0345,rare_topic_candidate,Real Estate,2018,True,B
-s0346,random_candidate,Utilities,2021,True,A
-s0347,random_candidate,Consumer Discretionary,2024,True,A
-s0348,random_candidate,Real Estate,2024,True,A
-s0349,rare_topic_candidate,Utilities,2024,True,A
-s0350,random_candidate,Health Care,2021,True,B
-s0351,non_candidate,Information Technology,2019,False,C
-s0352,random_candidate,Real Estate,2017,True,B
-s0353,non_candidate,Consumer Discretionary,2023,False,C
-s0354,rare_topic_candidate,Information Technology,2020,True,A
-s0355,random_candidate,Consumer Staples,2021,True,A
-s0356,random_candidate,Health Care,2020,True,A
-s0357,random_candidate,Consumer Staples,2025,True,C
-s0358,rare_topic_candidate,Consumer Discretionary,2024,True,C
-s0359,random_candidate,Industrials,2015,True,C
-s0360,non_candidate,Real Estate,2018,False,B
-s0361,random_candidate,Information Technology,2020,True,A
-s0362,random_candidate,Consumer Staples,2017,True,D
-s0363,random_candidate,Financials,2020,True,C
-s0364,random_candidate,Financials,2022,True,E
-s0365,rare_topic_candidate,Information Technology,2024,True,B
-s0366,random_candidate,Energy,2021,True,E
-s0367,random_candidate,Industrials,2022,True,E
-s0368,random_candidate,Information Technology,2024,True,B
-s0369,random_candidate,Information Technology,2023,True,E
-s0370,rare_topic_candidate,Utilities,2022,True,E
-s0371,random_candidate,Information Technology,2022,True,A
-s0372,random_candidate,Industrials,2025,True,A
-s0373,random_candidate,Financials,2017,True,C
-s0374,rare_topic_candidate,Utilities,2022,True,E
-s0375,non_candidate,Real Estate,2018,False,E
-s0376,random_candidate,Energy,2017,True,C
-s0377,random_candidate,Energy,2023,True,E
-s0378,random_candidate,Materials,2025,True,E
-s0379,random_candidate,Consumer Discretionary,2016,True,B
-s0380,random_candidate,Information Technology,2020,True,A
-s0381,random_candidate,Energy,2023,True,D
-s0382,random_candidate,Consumer Discretionary,2015,True,A
-s0383,random_candidate,Financials,2021,True,D
-s0384,random_candidate,Energy,2022,True,A
-s0385,random_candidate,Consumer Staples,2015,True,C
-s0386,random_candidate,Real Estate,2019,True,C
-s0387,random_candidate,Information Technology,2022,True,B
-s0388,non_candidate,Industrials,2018,False,C
-s0389,rare_topic_candidate,Energy,2015,True,A
-s0390,random_candidate,Utilities,2021,True,C
-s0391,random_candidate,Utilities,2015,True,C
-s0392,random_candidate,Communication Services,2019,True,B
-s0393,rare_topic_candidate,Consumer Discretionary,2019,True,B
-s0394,rare_topic_candidate,Information Technology,2025,True,A
-s0395,rare_topic_candidate,Energy,2022,True,B
-s0396,non_candidate,Financials,2024,False,B
-s0397,rare_topic_candidate,Energy,2018,True,A
-s0398,random_candidate,Utilities,2019,True,E
-s0399,random_candidate,Financials,2021,True,A
-s0400,random_candidate,Real Estate,2019,True,D
-s0401,random_candidate,Real Estate,2015,True,A
-s0402,random_candidate,Energy,2015,True,C
-s0403,rare_topic_candidate,Energy,2024,True,B
-s0404,random_candidate,Real Estate,2015,True,A
-s0405,random_candidate,Financials,2015,True,D
-s0406,random_candidate,Consumer Staples,2016,True,B
-s0407,random_candidate,Materials,2024,True,B
-s0408,rare_topic_candidate,Consumer Discretionary,2021,True,E
-s0409,random_candidate,Real Estate,2021,True,A
-s0410,random_candidate,Health Care,2020,True,E
-s0411,random_candidate,Real Estate,2020,True,E
-s0412,non_candidate,Real Estate,2023,False,E
-s0413,random_candidate,Utilities,2024,True,A
-s0414,random_candidate,Consumer Staples,2023,True,C
-s0415,random_candidate,Energy,2023,True,E
-s0416,random_candidate,Consumer Staples,2024,True,E
-s0417,non_candidate,Consumer Discretionary,2016,False,B
-s0418,random_candidate,Consumer Discretionary,2019,True,B
-s0419,random_candidate,Consumer Staples,2018,True,A
-s0420,random_candidate,Health Care,2025,True,B
-s0421,random_candidate,Materials,2023,True,E
-s0422,random_candidate,Industrials,2023,True,D
-s0423,rare_topic_candidate,Energy,2022,True,B
-s0424,random_candidate,Consumer Staples,2019,True,E
-s0425,random_candidate,Information Technology,2025,True,E
-s0426,non_candidate,Energy,2015,False,C
-s0427,random_candidate,Communication Services,2022,True,C
-s0428,random_candidate,Energy,2022,True,C
-s0429,rare_topic_candidate,Information Technology,2022,True,C
-s0430,random_candidate,Consumer Staples,2024,True,C
-s0431,rare_topic_candidate,Utilities,2021,True,A
-s0432,random_candidate,Materials,2015,True,B
-s0433,non_candidate,Industrials,2021,False,A
-s0434,random_candidate,Consumer Discretionary,2019,True,A
-s0435,random_candidate,Energy,2020,True,C
-s0436,rare_topic_candidate,Consumer Discretionary,2019,True,C
-s0437,random_candidate,Materials,2021,True,C
-s0438,random_candidate,Industrials,2023,True,E
-s0439,random_candidate,Information Technology,2018,True,D
-s0440,random_candidate,Energy,2021,True,C
-s0441,random_candidate,Information Technology,2015,True,C
-s0442,random_candidate,Information Technology,2019,True,D
-s0443,rare_topic_candidate,Information Technology,2025,True,B
-s0444,random_candidate,Energy,2017,True,B
-s0445,random_candidate,Industrials,2024,True,E
-s0446,non_candidate,Financials,2022,False,E
-s0447,random_candidate,Communication Services,2021,True,E
-s0448,random_candidate,Consumer Discretionary,2015,True,D
-s0449,random_candidate,Consumer Staples,2018,True,D
-s0450,rare_topic_candidate,Energy,2016,True,C
-s0451,rare_topic_candidate,Consumer Staples,2025,True,B
-s0452,non_candidate,Financials,2020,False,D
-s0453,random_candidate,Communication Services,2019,True,D
-s0454,random_candidate,Real Estate,2021,True,A
-s0455,random_candidate,Information Technology,2018,True,A
-s0456,non_candidate,Real Estate,2022,False,B
-s0457,random_candidate,Financials,2016,True,A
-s0458,non_candidate,Information Technology,2015,False,B
-s0459,random_candidate,Consumer Discretionary,2023,True,E
-s0460,random_candidate,Information Technology,2019,True,D
-s0461,random_candidate,Materials,2016,True,B
-s0462,non_candidate,Energy,2016,False,B
-s0463,rare_topic_candidate,Utilities,2022,True,C
-s0464,random_candidate,Real Estate,2020,True,D
-s0465,random_candidate,Real Estate,2022,True,E
-s0466,random_candidate,Information Technology,2023,True,E
-s0467,random_candidate,Information Technology,2018,True,E
-s0468,random_candidate,Energy,2020,True,B
-s0469,non_candidate,Consumer Discretionary,2018,False,E
-s0470,rare_topic_candidate,Energy,2020,True,E
-s0471,random_candidate,Materials,2022,True,D
-s0472,random_candidate,Financials,2016,True,C
-s0473,non_candidate,Health Care,2023,False,C
-s0474,random_candidate,Utilities,2021,True,E
-s0475,random_candidate,Consumer Discretionary,2020,True,C
-s0476,non_candidate,Financials,2017,False,C
-s0477,random_candidate,Communication Services,2025,True,B
-s0478,random_candidate,Consumer Staples,2025,True,D
-s0479,random_candidate,Real Estate,2015,True,A
-s0480,random_candidate,Consumer Discretionary,2018,True,D
-s0481,rare_topic_candidate,Consumer Staples,2017,True,E
-s0482,rare_topic_candidate,Real Estate,2025,True,A
-s0483,rare_topic_candidate,Materials,2021,True,D
-s0484,random_candidate,Health Care,2025,True,D
-s0485,random_candidate,Industrials,2025,True,E
-s0486,random_candidate,Utilities,2019,True,D
-s0487,random_candidate,Consumer Staples,2016,True,A
-s0488,random_candidate,Materials,2023,True,B
-s0489,random_candidate,Financials,2022,True,A
-s0490,random_candidate,Consumer Staples,2018,True,C
-s0491,random_candidate,Consumer Discretionary,2021,True,B
-s0492,random_candidate,Utilities,2024,True,B
-s0493,rare_topic_candidate,Industrials,2023,True,C
-s0494,random_candidate,Health Care,2024,True,C
-s0495,rare_topic_candidate,Utilities,2021,True,E
-s0496,rare_topic_candidate,Energy,2019,True,E
-s0497,random_candidate,Consumer Staples,2017,True,E
-s0498,random_candidate,Health Care,2016,True,C
-s0499,non_candidate,Consumer Discretionary,2023,False,C
-s0500,rare_topic_candidate,Information Technology,2025,True,D
-s0501,random_candidate,Consumer Discretionary,2021,True,E
-s0502,random_candidate,Communication Services,2025,True,D
-s0503,random_candidate,Information Technology,2020,True,D
-s0504,non_candidate,Communication Services,2017,False,E
-s0505,random_candidate,Consumer Staples,2019,True,B
-s0506,random_candidate,Materials,2016,True,E
-s0507,random_candidate,Energy,2020,True,E
-s0508,random_candidate,Utilities,2017,True,E
-s0509,random_candidate,Utilities,2018,True,A
-s0510,random_candidate,Industrials,2025,True,D
-s0511,rare_topic_candidate,Utilities,2022,True,B
-s0512,random_candidate,Consumer Discretionary,2018,True,E
-s0513,rare_topic_candidate,Information Technology,2025,True,D
-s0514,random_candidate,Materials,2024,True,B
-s0515,random_candidate,Materials,2024,True,A
-s0516,random_candidate,Information Technology,2015,True,B
-s0517,random_candidate,Real Estate,2025,True,C
-s0518,rare_topic_candidate,Industrials,2021,True,E
-s0519,random_candidate,Consumer Discretionary,2018,True,A
-s0520,random_candidate,Energy,2024,True,A
-s0521,random_candidate,Real Estate,2018,True,A
-s0522,random_candidate,Industrials,2025,True,D
-s0523,rare_topic_candidate,Information Technology,2021,True,A
-s0524,random_candidate,Materials,2018,True,E
-s0525,random_candidate,Communication Services,2025,True,C
-s0526,random_candidate,Industrials,2015,True,B
-s0527,random_candidate,Consumer Discretionary,2017,True,A
-s0528,random_candidate,Materials,2020,True,E
-s0529,random_candidate,Health Care,2015,True,D
-s0530,random_candidate,Consumer Discretionary,2020,True,E
-s0531,random_candidate,Utilities,2015,True,A
-s0532,random_candidate,Utilities,2016,True,C
-s0533,random_candidate,Industrials,2021,True,B
-s0534,random_candidate,Real Estate,2021,True,B
-s0535,random_candidate,Financials,2015,True,D
-s0536,random_candidate,Energy,2019,True,E
-s0537,random_candidate,Health Care,2022,True,B
-s0538,random_candidate,Materials,2016,True,B
-s0539,rare_topic_candidate,Energy,2017,True,D
-s0540,random_candidate,Consumer Staples,2020,True,A
-s0541,random_candidate,Consumer Discretionary,2023,True,A
-s0542,rare_topic_candidate,Consumer Discretionary,2022,True,A
-s0543,random_candidate,Energy,2015,True,D
-s0544,random_candidate,Information Technology,2022,True,C
-s0545,rare_topic_candidate,Consumer Discretionary,2022,True,A
-s0546,random_candidate,Health Care,2017,True,B
-s0547,random_candidate,Energy,2024,True,C
-s0548,random_candidate,Financials,2023,True,A
-s0549,random_candidate,Consumer Staples,2020,True,C
-s0550,non_candidate,Financials,2023,False,C
-s0551,random_candidate,Communication Services,2019,True,A
-s0552,random_candidate,Financials,2019,True,C
-s0553,random_candidate,Financials,2019,True,C
-s0554,random_candidate,Industrials,2020,True,B
-s0555,random_candidate,Communication Services,2023,True,B
-s0556,random_candidate,Communication Services,2015,True,C
-s0557,random_candidate,Communication Services,2021,True,A
-s0558,random_candidate,Financials,2018,True,A
-s0559,random_candidate,Consumer Discretionary,2025,True,B
-s0560,random_candidate,Utilities,2017,True,D
-s0561,random_candidate,Industrials,2018,True,E
-s0562,rare_topic_candidate,Industrials,2018,True,C
-s0563,random_candidate,Health Care,2017,True,C
-s0564,rare_topic_candidate,Information Technology,2023,True,E
-s0565,rare_topic_candidate,Consumer Discretionary,2023,True,A
-s0566,random_candidate,Financials,2021,True,B
-s0567,random_candidate,Financials,2025,True,E
-s0568,random_candidate,Information Technology,2019,True,E
-s0569,rare_topic_candidate,Real Estate,2025,True,B
-s0570,rare_topic_candidate,Consumer Discretionary,2025,True,B
-s0571,random_candidate,Information Technology,2015,True,B
-s0572,random_candidate,Real Estate,2023,True,D
-s0573,rare_topic_candidate,Consumer Discretionary,2022,True,C
-s0574,non_candidate,Industrials,2024,False,A
-s0575,random_candidate,Real Estate,2021,True,C
-s0576,random_candidate,Industrials,2021,True,A
-s0577,rare_topic_candidate,Energy,2020,True,B
-s0578,random_candidate,Communication Services,2016,True,B
-s0579,random_candidate,Financials,2025,True,A
-s0580,rare_topic_candidate,Consumer Discretionary,2024,True,A
-s0581,random_candidate,Financials,2024,True,C
-s0582,rare_topic_candidate,Materials,2025,True,B
-s0583,random_candidate,Real Estate,2016,True,B
-s0584,rare_topic_candidate,Consumer Staples,2017,True,D
-s0585,random_candidate,Information Technology,2022,True,E
-s0586,rare_topic_candidate,Materials,2022,True,D
-s0587,non_candidate,Consumer Discretionary,2024,False,D
-s0588,random_candidate,Real Estate,2017,True,E
-s0589,random_candidate,Energy,2020,True,A
-s0590,random_candidate,Consumer Staples,2022,True,D
-s0591,random_candidate,Consumer Staples,2021,True,E
-s0592,rare_topic_candidate,Utilities,2021,True,B
-s0593,non_candidate,Communication Services,2021,False,D
-s0594,random_candidate,Consumer Discretionary,2016,True,D
-s0595,rare_topic_candidate,Energy,2024,True,D
-s0596,rare_topic_candidate,Consumer Discretionary,2019,True,C
-s0597,random_candidate,Materials,2016,True,D
-s0598,rare_topic_candidate,Energy,2020,True,D
-s0599,random_candidate,Industrials,2025,True,B
-s0600,random_candidate,Consumer Staples,2024,True,C
-s0601,non_candidate,Consumer Staples,2017,False,D
-s0602,random_candidate,Utilities,2016,True,A
-s0603,random_candidate,Information Technology,2017,True,A
-s0604,random_candidate,Communication Services,2017,True,E
-s0605,random_candidate,Communication Services,2017,True,B
-s0606,random_candidate,Communication Services,2024,True,D
-s0607,rare_topic_candidate,Financials,2023,True,C
-s0608,random_candidate,Industrials,2025,True,C
-s0609,random_candidate,Real Estate,2025,True,E
-s0610,random_candidate,Industrials,2020,True,D
-s0611,random_candidate,Communication Services,2023,True,E
-s0612,rare_topic_candidate,Consumer Discretionary,2024,True,B
-s0613,rare_topic_candidate,Industrials,2022,True,D
-s0614,random_candidate,Real Estate,2020,True,E
-s0615,random_candidate,Industrials,2017,True,B
-s0616,rare_topic_candidate,Information Technology,2024,True,D
-s0617,random_candidate,Health Care,2017,True,D
-s0618,random_candidate,Materials,2019,True,D
-s0619,random_candidate,Financials,2017,True,A
-s0620,random_candidate,Consumer Discretionary,2025,True,B
-s0621,non_candidate,Communication Services,2017,False,E
-s0622,random_candidate,Health Care,2023,True,B
-s0623,non_candidate,Consumer Discretionary,2022,False,A
-s0624,rare_topic_candidate,Industrials,2024,True,B
-s0625,random_candidate,Industrials,2017,True,C
-s0626,random_candidate,Communication Services,2022,True,C
-s0627,rare_topic_candidate,Energy,2021,True,C
-s0628,random_candidate,Health Care,2021,True,E
-s0629,non_candidate,Energy,2019,False,E
-s0630,random_candidate,Industrials,2025,True,B
-s0631,random_candidate,Consumer Staples,2024,True,E
-s0632,random_candidate,Consumer Staples,2023,True,D
-s0633,random_candidate,Consumer Staples,2019,True,D
-s0634,random_candidate,Utilities,2024,True,D
-s0635,rare_topic_candidate,Financials,2025,True,E
-s0636,rare_topic_candidate,Information Technology,2024,True,E
-s0637,random_candidate,Health Care,2024,True,B
-s0638,random_candidate,Energy,2024,True,A
-s0639,random_candidate,Communication Services,2017,True,A
-s0640,random_candidate,Health Care,2015,True,A
-s0641,non_candidate,Financials,2023,False,C
-s0642,rare_topic_candidate,Materials,2018,True,C
-s0643,non_candidate,Consumer Staples,2021,False,E
-s0644,random_candidate,Consumer Discretionary,2025,True,B
-s0645,random_candidate,Financials,2016,True,D
-s0646,random_candidate,Health Care,2022,True,A
-s0647,non_candidate,Health Care,2017,False,E
-s0648,non_candidate,Consumer Staples,2023,False,E
-s0649,rare_topic_candidate,Materials,2016,True,A
-s0650,rare_topic_candidate,Consumer Staples,2016,True,E
-s0651,random_candidate,Industrials,2018,True,B
-s0652,random_candidate,Industrials,2018,True,C
-s0653,random_candidate,Materials,2017,True,A
-s0654,random_candidate,Consumer Discretionary,2022,True,E
-s0655,rare_topic_candidate,Information Technology,2020,True,D
-s0656,random_candidate,Consumer Discretionary,2020,True,B
-s0657,rare_topic_candidate,Industrials,2016,True,B
-s0658,random_candidate,Materials,2022,True,E
-s0659,non_candidate,Health Care,2020,False,C
-s0660,random_candidate,Industrials,2021,True,A
-s0661,rare_topic_candidate,Financials,2025,True,B
-s0662,rare_topic_candidate,Consumer Discretionary,2025,True,E
-s0663,random_candidate,Real Estate,2023,True,D
-s0664,random_candidate,Consumer Staples,2016,True,D
-s0665,random_candidate,Information Technology,2019,True,A
-s0666,random_candidate,Information Technology,2025,True,C
-s0667,random_candidate,Utilities,2025,True,A
-s0668,random_candidate,Information Technology,2025,True,E
-s0669,random_candidate,Information Technology,2018,True,B
-s0670,rare_topic_candidate,Energy,2016,True,B
-s0671,random_candidate,Consumer Discretionary,2016,True,E
-s0672,random_candidate,Consumer Discretionary,2020,True,A
-s0673,random_candidate,Health Care,2023,True,B
-s0674,rare_topic_candidate,Consumer Discretionary,2021,True,D
-s0675,random_candidate,Utilities,2019,True,D
-s0676,random_candidate,Industrials,2019,True,A
-s0677,random_candidate,Energy,2016,True,B
-s0678,random_candidate,Health Care,2015,True,C
-s0679,random_candidate,Utilities,2020,True,C
-s0680,random_candidate,Utilities,2015,True,C
-s0681,random_candidate,Industrials,2023,True,E
-s0682,rare_topic_candidate,Energy,2021,True,E
-s0683,non_candidate,Health Care,2018,False,C
-s0684,random_candidate,Utilities,2022,True,E
-s0685,random_candidate,Utilities,2025,True,E
-s0686,random_candidate,Financials,2020,True,D
-s0687,random_candidate,Health Care,2019,True,D
-s0688,random_candidate,Health Care,2020,True,B
-s0689,non_candidate,Industrials,2022,False,A
-s0690,random_candidate,Utilities,2016,True,D
-s0691,random_candidate,Materials,2025,True,A
-s0692,random_candidate,Communication Services,2015,True,D
-s0693,random_candidate,Health Care,2015,True,C
-s0694,random_candidate,Utilities,2025,True,D
-s0695,random_candidate,Utilities,2017,True,C
-s0696,random_candidate,Materials,2024,True,E
-s0697,random_candidate,Real Estate,2018,True,D
-s0698,rare_topic_candidate,Industrials,2015,True,A
-s0699,random_candidate,Real Estate,2024,True,E
-s0700,random_candidate,Energy,2019,True,C
-s0701,rare_topic_candidate,Energy,2025,True,B
-s0702,random_candidate,Energy,2025,True,E
-s0703,random_candidate,Consumer Staples,2020,True,C
-s0704,rare_topic_candidate,Financials,2017,True,B
-s0705,non_candidate,Industrials,2022,False,B
-s0706,random_candidate,Communication Services,2024,True,D
-s0707,rare_topic_candidate,Energy,2019,True,A
-s0708,random_candidate,Real Estate,2015,True,D
-s0709,random_candidate,Industrials,2019,True,C
-s0710,random_candidate,Utilities,2016,True,D
-s0711,random_candidate,Information Technology,2016,True,D
-s0712,random_candidate,Information Technology,2025,True,D
-s0713,random_candidate,Utilities,2018,True,D
-s0714,random_candidate,Materials,2019,True,E
-s0715,random_candidate,Materials,2018,True,C
-s0716,random_candidate,Industrials,2024,True,E
-s0717,random_candidate,Industrials,2017,True,B
-s0718,random_candidate,Energy,2018,True,C
-s0719,random_candidate,Real Estate,2019,True,A
-s0720,non_candidate,Consumer Staples,2017,False,C
-s0721,rare_topic_candidate,Consumer Discretionary,2022,True,E
-s0722,random_candidate,Health Care,2025,True,C
-s0723,random_candidate,Consumer Discretionary,2017,True,C
-s0724,rare_topic_candidate,Consumer Staples,2019,True,E
-s0725,random_candidate,Energy,2015,True,A
-s0726,rare_topic_candidate,Industrials,2022,True,B
-s0727,random_candidate,Industrials,2023,True,D
-s0728,random_candidate,Communication Services,2016,True,A
-s0729,rare_topic_candidate,Information Technology,2025,True,B
-s0730,random_candidate,Real Estate,2023,True,A
-s0731,random_candidate,Energy,2017,True,B
-s0732,non_candidate,Industrials,2021,False,A
-s0733,non_candidate,Consumer Discretionary,2024,False,E
-s0734,random_candidate,Consumer Staples,2025,True,C
-s0735,random_candidate,Utilities,2022,True,A
-s0736,non_candidate,Consumer Staples,2015,False,A
-s0737,random_candidate,Real Estate,2022,True,E
-s0738,random_candidate,Energy,2025,True,D
-s0739,rare_topic_candidate,Information Technology,2021,True,D
-s0740,random_candidate,Utilities,2023,True,C
-s0741,non_candidate,Energy,2015,False,A
-s0742,rare_topic_candidate,Industrials,2018,True,D
-s0743,random_candidate,Industrials,2025,True,A
-s0744,random_candidate,Consumer Discretionary,2022,True,C
-s0745,random_candidate,Health Care,2021,True,D
-s0746,non_candidate,Materials,2024,False,C
-s0747,random_candidate,Real Estate,2025,True,E
-s0748,rare_topic_candidate,Utilities,2017,True,B
-s0749,random_candidate,Consumer Staples,2015,True,C
-s0750,non_candidate,Materials,2017,False,B
-s0751,rare_topic_candidate,Real Estate,2024,True,D
-s0752,rare_topic_candidate,Consumer Discretionary,2025,True,E
-s0753,rare_topic_candidate,Information Technology,2025,True,A
-s0754,random_candidate,Consumer Staples,2017,True,D
-s0755,random_candidate,Consumer Discretionary,2025,True,D
-s0756,random_candidate,Consumer Staples,2021,True,C
-s0757,random_candidate,Information Technology,2017,True,D
-s0758,random_candidate,Health Care,2019,True,D
-s0759,random_candidate,Industrials,2024,True,E
-s0760,rare_topic_candidate,Consumer Discretionary,2015,True,A
-s0761,random_candidate,Real Estate,2018,True,E
-s0762,random_candidate,Industrials,2016,True,B
-s0763,rare_topic_candidate,Financials,2024,True,B
-s0764,random_candidate,Materials,2018,True,B
-s0765,random_candidate,Real Estate,2025,True,B
-s0766,non_candidate,Financials,2016,False,C
-s0767,random_candidate,Energy,2017,True,D
-s0768,random_candidate,Financials,2017,True,A
-s0769,random_candidate,Health Care,2020,True,B
-s0770,rare_topic_candidate,Industrials,2018,True,D
-s0771,rare_topic_candidate,Energy,2020,True,C
-s0772,rare_topic_candidate,Consumer Discretionary,2025,True,D
-s0773,random_candidate,Consumer Staples,2021,True,D
-s0774,rare_topic_candidate,Energy,2020,True,B
-s0775,random_candidate,Materials,2017,True,C
-s0776,rare_topic_candidate,Energy,2019,True,C
-s0777,random_candidate,Energy,2019,True,D
-s0778,rare_topic_candidate,Consumer Discretionary,2024,True,A
-s0779,random_candidate,Consumer Staples,2022,True,D
-s0780,random_candidate,Materials,2018,True,D
-s0781,random_candidate,Materials,2021,True,A
-s0782,random_candidate,Industrials,2017,True,E
-s0783,random_candidate,Consumer Discretionary,2017,True,A
-s0784,random_candidate,Industrials,2017,True,D
-s0785,rare_topic_candidate,Energy,2015,True,C
-s0786,random_candidate,Consumer Discretionary,2024,True,B
-s0787,random_candidate,Real Estate,2020,True,B
-s0788,rare_topic_candidate,Energy,2020,True,E
-s0789,rare_topic_candidate,Real Estate,2022,True,D
-s0790,random_candidate,Energy,2015,True,D
-s0791,random_candidate,Health Care,2024,True,E
-s0792,rare_topic_candidate,Energy,2018,True,C
-s0793,random_candidate,Communication Services,2017,True,A
-s0794,rare_topic_candidate,Consumer Staples,2017,True,C
-s0795,random_candidate,Information Technology,2025,True,E
-s0796,rare_topic_candidate,Materials,2022,True,A
-s0797,random_candidate,Financials,2015,True,E
-s0798,rare_topic_candidate,Consumer Discretionary,2018,True,B
-s0799,random_candidate,Financials,2018,True,B
-s0800,rare_topic_candidate,Financials,2017,True,A
-s0801,random_candidate,Real Estate,2025,True,D
-s0802,random_candidate,Financials,2016,True,D
-s0803,random_candidate,Utilities,2021,True,D
-s0804,rare_topic_candidate,Consumer Staples,2017,True,A
-s0805,random_candidate,Financials,2024,True,D
-s0806,random_candidate,Industrials,2019,True,A
-s0807,random_candidate,Materials,2015,True,B
-s0808,rare_topic_candidate,Health Care,2025,True,C
-s0809,random_candidate,Consumer Staples,2024,True,C
-s0810,random_candidate,Consumer Staples,2018,True,D
-s0811,random_candidate,Utilities,2023,True,C
-s0812,random_candidate,Energy,2023,True,A
-s0813,non_candidate,Real Estate,2025,False,B
-s0814,random_candidate,Information Technology,2017,True,C
-s0815,random_candidate,Consumer Discretionary,2017,True,A
-s0816,non_candidate,Health Care,2023,False,B
-s0817,random_candidate,Materials,2019,True,E
-s0818,random_candidate,Utilities,2016,True,C
-s0819,rare_topic_candidate,Real Estate,2015,True,C
-s0820,random_candidate,Health Care,2019,True,D
-s0821,random_candidate,Information Technology,2019,True,C
-s0822,random_candidate,Financials,2019,True,D
-s0823,non_candidate,Financials,2015,False,C
-s0824,rare_topic_candidate,Consumer Staples,2019,True,E
-s0825,rare_topic_candidate,Energy,2019,True,D
-s0826,random_candidate,Materials,2022,True,A
-s0827,random_candidate,Information Technology,2022,True,E
-s0828,rare_topic_candidate,Financials,2025,True,A
-s0829,random_candidate,Consumer Staples,2015,True,E
-s0830,random_candidate,Materials,2017,True,C
-s0831,random_candidate,Information Technology,2024,True,E
-s0832,random_candidate,Industrials,2024,True,A
-s0833,random_candidate,Consumer Discretionary,2022,True,C
-s0834,random_candidate,Real Estate,2024,True,C
-s0835,random_candidate,Utilities,2019,True,E
-s0836,random_candidate,Communication Services,2024,True,E
-s0837,rare_topic_candidate,Information Technology,2025,True,D
-s0838,random_candidate,Information Technology,2021,True,B
-s0839,random_candidate,Information Technology,2016,True,A
-s0840,random_candidate,Energy,2022,True,E
-s0841,rare_topic_candidate,Energy,2019,True,A
-s0842,random_candidate,Utilities,2017,True,C
-s0843,random_candidate,Consumer Staples,2016,True,C
-s0844,random_candidate,Materials,2016,True,E
-s0845,random_candidate,Health Care,2023,True,D
-s0846,random_candidate,Consumer Discretionary,2018,True,A
-s0847,random_candidate,Health Care,2023,True,A
-s0848,random_candidate,Industrials,2024,True,E
-s0849,random_candidate,Communication Services,2019,True,A
-s0850,random_candidate,Materials,2020,True,E
-s0851,random_candidate,Energy,2023,True,C
-s0852,random_candidate,Financials,2024,True,D
-s0853,random_candidate,Utilities,2020,True,E
-s0854,rare_topic_candidate,Energy,2017,True,B
-s0855,random_candidate,Consumer Discretionary,2023,True,D
-s0856,random_candidate,Consumer Discretionary,2021,True,C
-s0857,random_candidate,Energy,2016,True,C
-s0858,random_candidate,Materials,2021,True,C
-s0859,random_candidate,Materials,2021,True,B
-s0860,random_candidate,Financials,2025,True,D
-s0861,random_candidate,Health Care,2025,True,B
-s0862,random_candidate,Information Technology,2025,True,B
-s0863,random_candidate,Communication Services,2021,True,E
-s0864,random_candidate,Financials,2021,True,B
-s0865,random_candidate,Real Estate,2016,True,B
-s0866,random_candidate,Energy,2018,True,A
-s0867,rare_topic_candidate,Industrials,2017,True,E
-s0868,random_candidate,Consumer Discretionary,2023,True,E
-s0869,random_candidate,Real Estate,2017,True,E
-s0870,random_candidate,Communication Services,2019,True,E
-s0871,random_candidate,Utilities,2025,True,D
-s0872,random_candidate,Communication Services,2022,True,B
-s0873,random_candidate,Industrials,2020,True,A
-s0874,random_candidate,Consumer Discretionary,2023,True,B
-s0875,random_candidate,Industrials,2019,True,D
-s0876,random_candidate,Real Estate,2025,True,A
-s0877,random_candidate,Financials,2023,True,A
-s0878,random_candidate,Industrials,2016,True,E
-s0879,random_candidate,Information Technology,2021,True,C
-s0880,random_candidate,Consumer Discretionary,2021,True,C
-s0881,random_candidate,Industrials,2022,True,A
-s0882,rare_topic_candidate,Energy,2017,True,B
-s0883,random_candidate,Financials,2024,True,E
-s0884,random_candidate,Information Technology,2021,True,B
-s0885,random_candidate,Information Technology,2018,True,C
-s0886,rare_topic_candidate,Information Technology,2025,True,D
-s0887,random_candidate,Financials,2016,True,A
-s0888,random_candidate,Communication Services,2021,True,C
-s0889,rare_topic_candidate,Information Technology,2021,True,D
-s0890,rare_topic_candidate,Real Estate,2024,True,C
-s0891,random_candidate,Information Technology,2024,True,D
-s0892,random_candidate,Energy,2025,True,E
-s0893,non_candidate,Financials,2018,False,B
-s0894,random_candidate,Industrials,2021,True,D
-s0895,random_candidate,Industrials,2020,True,C
-s0896,random_candidate,Financials,2025,True,C
-s0897,non_candidate,Consumer Discretionary,2020,False,A
-s0898,random_candidate,Consumer Discretionary,2017,True,B
-s0899,random_candidate,Utilities,2025,True,D
-s0900,random_candidate,Real Estate,2018,True,C
-s0901,random_candidate,Communication Services,2018,True,B
-s0902,random_candidate,Utilities,2020,True,E
-s0903,random_candidate,Real Estate,2016,True,A
-s0904,random_candidate,Energy,2019,True,C
-s0905,random_candidate,Consumer Staples,2015,True,A
-s0906,random_candidate,Health Care,2021,True,B
-s0907,random_candidate,Materials,2022,True,D
-s0908,random_candidate,Financials,2021,True,C
-s0909,random_candidate,Industrials,2015,True,A
-s0910,non_candidate,Information Technology,2016,False,D
-s0911,random_candidate,Communication Services,2023,True,E
-s0912,non_candidate,Information Technology,2022,False,B
-s0913,rare_topic_candidate,Energy,2024,True,A
-s0914,non_candidate,Consumer Staples,2015,False,C
-s0915,random_candidate,Consumer Discretionary,2017,True,B
-s0916,random_candidate,Consumer Staples,2025,True,D
-s0917,rare_topic_candidate,Industrials,2020,True,D
-s0918,non_candidate,Utilities,2025,False,A
-s0919,random_candidate,Health Care,2024,True,C
-s0920,rare_topic_candidate,Information Technology,2022,True,E
-s0921,rare_topic_candidate,Materials,2017,True,D
-s0922,rare_topic_candidate,Industrials,2017,True,E
-s0923,non_candidate,Utilities,2019,False,E
-s0924,rare_topic_candidate,Consumer Staples,2023,True,C
-s0925,random_candidate,Information Technology,2016,True,D
-s0926,random_candidate,Real Estate,2021,True,E
-s0927,rare_topic_candidate,Energy,2020,True,E
-s0928,non_candidate,Communication Services,2023,False,B
-s0929,non_candidate,Financials,2018,False,A
-s0930,random_candidate,Consumer Staples,2020,True,E
-s0931,random_candidate,Consumer Discretionary,2019,True,E
-s0932,random_candidate,Consumer Discretionary,2019,True,E
-s0933,random_candidate,Real Estate,2022,True,D
-s0934,random_candidate,Consumer Discretionary,2015,True,B
-s0935,random_candidate,Financials,2025,True,E
-s0936,random_candidate,Industrials,2022,True,C
-s0937,random_candidate,Health Care,2017,True,C
-s0938,non_candidate,Consumer Discretionary,2020,False,D
-s0939,random_candidate,Consumer Discretionary,2018,True,C
-s0940,random_candidate,Financials,2022,True,C
-s0941,random_candidate,Health Care,2022,True,E
-s0942,random_candidate,Health Care,2019,True,E
-s0943,random_candidate,Energy,2025,True,A
-s0944,random_candidate,Health Care,2018,True,E
-s0945,random_candidate,Financials,2016,True,D
-s0946,random_candidate,Materials,2020,True,B
-s0947,random_candidate,Communication Services,2024,True,E
-s0948,random_candidate,Consumer Staples,2023,True,D
-s0949,random_candidate,Materials,2015,True,D
-s0950,non_candidate,Communication Services,2024,False,B
-s0951,random_candidate,Materials,2023,True,C
-s0952,random_candidate,Health Care,2018,True,D
-s0953,random_candidate,Real Estate,2019,True,B
-s0954,random_candidate,Financials,2020,True,E
-s0955,random_candidate,Health Care,2019,True,E
-s0956,random_candidate,Financials,2020,True,D
-s0957,non_candidate,Energy,2015,False,D
-s0958,rare_topic_candidate,Consumer Discretionary,2023,True,B
-s0959,random_candidate,Industrials,2019,True,E
-s0960,random_candidate,Industrials,2021,True,C
-s0961,random_candidate,Consumer Discretionary,2022,True,B
-s0962,random_candidate,Information Technology,2020,True,B
-s0963,random_candidate,Materials,2019,True,D
-s0964,random_candidate,Communication Services,2024,True,A
-s0965,random_candidate,Consumer Staples,2016,True,D
-s0966,random_candidate,Energy,2022,True,C
-s0967,rare_topic_candidate,Consumer Discretionary,2016,True,B
-s0968,random_candidate,Communication Services,2018,True,D
-s0969,rare_topic_candidate,Materials,2021,True,D
-s0970,random_candidate,Communication Services,2017,True,A
-s0971,random_candidate,Health Care,2024,True,A
-s0972,random_candidate,Communication Services,2020,True,A
-s0973,random_candidate,Health Care,2018,True,B
-s0974,rare_topic_candidate,Industrials,2022,True,A
-s0975,random_candidate,Information Technology,2021,True,A
-s0976,non_candidate,Information Technology,2018,False,B
-s0977,random_candidate,Consumer Discretionary,2016,True,A
-s0978,random_candidate,Consumer Staples,2020,True,B
-s0979,random_candidate,Information Technology,2024,True,E
-s0980,rare_topic_candidate,Information Technology,2024,True,D
-s0981,rare_topic_candidate,Consumer Discretionary,2022,True,B
-s0982,random_candidate,Materials,2023,True,E
-s0983,random_candidate,Communication Services,2020,True,E
-s0984,rare_topic_candidate,Energy,2015,True,D
-s0985,random_candidate,Information Technology,2025,True,A
-s0986,random_candidate,Consumer Discretionary,2020,True,C
-s0987,random_candidate,Communication Services,2020,True,C
-s0988,non_candidate,Energy,2025,False,C
-s0989,non_candidate,Energy,2022,False,C
-s0990,random_candidate,Information Technology,2025,True,B
-s0991,random_candidate,Information Technology,2020,True,D
-s0992,random_candidate,Utilities,2025,True,C
-s0993,random_candidate,Real Estate,2024,True,C
-s0994,random_candidate,Industrials,2015,True,D
-s0995,random_candidate,Consumer Discretionary,2019,True,B
-s0996,non_candidate,Energy,2018,False,D
-s0997,rare_topic_candidate,Information Technology,2023,True,C
-s0998,random_candidate,Information Technology,2016,True,C
-s0999,random_candidate,Financials,2022,True,A
+id,stratum,pool_size,n_sampled,weight,sector,year,candidate,helper
+s0000,capex_dir,4002,120,33.35,Communication Services,2018,True,D
+s0001,supply,42,42,1.0,Information Technology,2022,True,E
+s0002,rest,25120,438,57.35159817351598,Health Care,2023,True,A
+s0003,supply,42,42,1.0,Information Technology,2022,True,B
+s0004,competition,233,80,2.9125,Information Technology,2025,True,E
+s0005,supply,42,42,1.0,Materials,2021,True,D
+s0006,ai_demand,453,120,3.775,Information Technology,2025,True,E
+s0007,rest,25120,438,57.35159817351598,Consumer Discretionary,2020,True,E
+s0008,non_candidate,1979968,100,19799.68,Real Estate,2017,False,C
+s0009,rest,25120,438,57.35159817351598,Real Estate,2021,True,C
+s0010,non_candidate,1979968,100,19799.68,Financials,2017,False,B
+s0011,non_candidate,1979968,100,19799.68,Industrials,2021,False,C
+s0012,ai_demand,453,120,3.775,Industrials,2023,True,C
+s0013,non_candidate,1979968,100,19799.68,Health Care,2020,False,B
+s0014,ai_demand,453,120,3.775,Information Technology,2020,True,D
+s0015,ai_other,4586,100,45.86,Information Technology,2024,True,C
+s0016,rest,25120,438,57.35159817351598,Financials,2021,True,B
+s0017,rest,25120,438,57.35159817351598,Information Technology,2016,True,D
+s0018,rest,25120,438,57.35159817351598,Industrials,2021,True,D
+s0019,rest,25120,438,57.35159817351598,Industrials,2020,True,D
+s0020,rest,25120,438,57.35159817351598,Health Care,2018,True,D
+s0021,competition,233,80,2.9125,Real Estate,2015,True,E
+s0022,non_candidate,1979968,100,19799.68,Financials,2017,False,A
+s0023,rest,25120,438,57.35159817351598,Health Care,2020,True,E
+s0024,rest,25120,438,57.35159817351598,Energy,2020,True,B
+s0025,non_candidate,1979968,100,19799.68,Communication Services,2019,False,B
+s0026,ai_demand,453,120,3.775,Industrials,2024,True,B
+s0027,rest,25120,438,57.35159817351598,Consumer Discretionary,2022,True,D
+s0028,capex_dir,4002,120,33.35,Energy,2019,True,D
+s0029,capex_dir,4002,120,33.35,Industrials,2016,True,B
+s0030,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0031,non_candidate,1979968,100,19799.68,Financials,2021,False,D
+s0032,supply,42,42,1.0,Energy,2021,True,B
+s0033,rest,25120,438,57.35159817351598,Information Technology,2018,True,A
+s0034,capex_dir,4002,120,33.35,Industrials,2025,True,B
+s0035,rest,25120,438,57.35159817351598,Industrials,2024,True,C
+s0036,rest,25120,438,57.35159817351598,Energy,2025,True,D
+s0037,rest,25120,438,57.35159817351598,Consumer Discretionary,2018,True,E
+s0038,non_candidate,1979968,100,19799.68,Information Technology,2015,False,B
+s0039,non_candidate,1979968,100,19799.68,Real Estate,2023,False,E
+s0040,capex_dir,4002,120,33.35,Consumer Discretionary,2015,True,B
+s0041,rest,25120,438,57.35159817351598,Utilities,2018,True,A
+s0042,ai_demand,453,120,3.775,Information Technology,2025,True,A
+s0043,capex_dir,4002,120,33.35,Energy,2021,True,A
+s0044,supply,42,42,1.0,Industrials,2022,True,D
+s0045,rest,25120,438,57.35159817351598,Industrials,2021,True,A
+s0046,rest,25120,438,57.35159817351598,Real Estate,2022,True,D
+s0047,rest,25120,438,57.35159817351598,Real Estate,2017,True,D
+s0048,rest,25120,438,57.35159817351598,Real Estate,2017,True,C
+s0049,ai_other,4586,100,45.86,Information Technology,2022,True,E
+s0050,rest,25120,438,57.35159817351598,Energy,2022,True,B
+s0051,rest,25120,438,57.35159817351598,Materials,2019,True,B
+s0052,rest,25120,438,57.35159817351598,Industrials,2023,True,C
+s0053,rest,25120,438,57.35159817351598,Communication Services,2023,True,C
+s0054,rest,25120,438,57.35159817351598,Information Technology,2017,True,C
+s0055,rest,25120,438,57.35159817351598,Real Estate,2017,True,B
+s0056,rest,25120,438,57.35159817351598,Real Estate,2025,True,A
+s0057,capex_dir,4002,120,33.35,Consumer Staples,2016,True,B
+s0058,rest,25120,438,57.35159817351598,Information Technology,2020,True,C
+s0059,rest,25120,438,57.35159817351598,Communication Services,2016,True,E
+s0060,capex_dir,4002,120,33.35,Materials,2021,True,B
+s0061,competition,233,80,2.9125,Information Technology,2024,True,A
+s0062,capex_dir,4002,120,33.35,Energy,2017,True,A
+s0063,competition,233,80,2.9125,Consumer Discretionary,2024,True,A
+s0064,ai_other,4586,100,45.86,Information Technology,2024,True,A
+s0065,rest,25120,438,57.35159817351598,Information Technology,2019,True,A
+s0066,rest,25120,438,57.35159817351598,Energy,2017,True,A
+s0067,capex_dir,4002,120,33.35,Communication Services,2019,True,A
+s0068,ai_demand,453,120,3.775,Energy,2025,True,A
+s0069,non_candidate,1979968,100,19799.68,Industrials,2023,False,E
+s0070,rest,25120,438,57.35159817351598,Industrials,2023,True,A
+s0071,rest,25120,438,57.35159817351598,Utilities,2022,True,E
+s0072,rest,25120,438,57.35159817351598,Energy,2019,True,E
+s0073,ai_other,4586,100,45.86,Information Technology,2020,True,B
+s0074,capex_dir,4002,120,33.35,Communication Services,2017,True,A
+s0075,rest,25120,438,57.35159817351598,Information Technology,2024,True,C
+s0076,rest,25120,438,57.35159817351598,Consumer Staples,2018,True,A
+s0077,ai_demand,453,120,3.775,Industrials,2025,True,D
+s0078,ai_demand,453,120,3.775,Energy,2024,True,A
+s0079,ai_other,4586,100,45.86,Consumer Discretionary,2023,True,C
+s0080,rest,25120,438,57.35159817351598,Information Technology,2019,True,B
+s0081,competition,233,80,2.9125,Consumer Discretionary,2024,True,D
+s0082,rest,25120,438,57.35159817351598,Utilities,2016,True,D
+s0083,rest,25120,438,57.35159817351598,Real Estate,2016,True,B
+s0084,rest,25120,438,57.35159817351598,Energy,2021,True,B
+s0085,competition,233,80,2.9125,Consumer Staples,2020,True,C
+s0086,ai_demand,453,120,3.775,Real Estate,2023,True,A
+s0087,competition,233,80,2.9125,Consumer Staples,2016,True,D
+s0088,rest,25120,438,57.35159817351598,Energy,2018,True,A
+s0089,rest,25120,438,57.35159817351598,Real Estate,2025,True,B
+s0090,rest,25120,438,57.35159817351598,Information Technology,2017,True,D
+s0091,competition,233,80,2.9125,Information Technology,2025,True,C
+s0092,ai_other,4586,100,45.86,Information Technology,2024,True,D
+s0093,capex_dir,4002,120,33.35,Industrials,2021,True,D
+s0094,rest,25120,438,57.35159817351598,Consumer Discretionary,2020,True,C
+s0095,competition,233,80,2.9125,Information Technology,2024,True,C
+s0096,rest,25120,438,57.35159817351598,Consumer Staples,2025,True,D
+s0097,supply,42,42,1.0,Materials,2021,True,E
+s0098,rest,25120,438,57.35159817351598,Consumer Discretionary,2021,True,A
+s0099,rest,25120,438,57.35159817351598,Financials,2024,True,E
+s0100,competition,233,80,2.9125,Communication Services,2018,True,A
+s0101,competition,233,80,2.9125,Consumer Staples,2018,True,D
+s0102,rest,25120,438,57.35159817351598,Industrials,2025,True,C
+s0103,capex_dir,4002,120,33.35,Consumer Staples,2020,True,A
+s0104,capex_dir,4002,120,33.35,Industrials,2023,True,C
+s0105,non_candidate,1979968,100,19799.68,Financials,2019,False,B
+s0106,ai_demand,453,120,3.775,Information Technology,2025,True,A
+s0107,ai_other,4586,100,45.86,Information Technology,2023,True,E
+s0108,ai_other,4586,100,45.86,Financials,2018,True,A
+s0109,rest,25120,438,57.35159817351598,Industrials,2018,True,A
+s0110,supply,42,42,1.0,Materials,2021,True,D
+s0111,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0112,rest,25120,438,57.35159817351598,Information Technology,2019,True,C
+s0113,rest,25120,438,57.35159817351598,Consumer Discretionary,2018,True,A
+s0114,ai_other,4586,100,45.86,Consumer Discretionary,2022,True,D
+s0115,rest,25120,438,57.35159817351598,Health Care,2025,True,E
+s0116,competition,233,80,2.9125,Consumer Discretionary,2025,True,C
+s0117,rest,25120,438,57.35159817351598,Energy,2022,True,C
+s0118,ai_demand,453,120,3.775,Information Technology,2024,True,A
+s0119,non_candidate,1979968,100,19799.68,Real Estate,2018,False,D
+s0120,rest,25120,438,57.35159817351598,Industrials,2025,True,E
+s0121,rest,25120,438,57.35159817351598,Industrials,2024,True,D
+s0122,rest,25120,438,57.35159817351598,Utilities,2020,True,D
+s0123,capex_dir,4002,120,33.35,Consumer Staples,2020,True,E
+s0124,ai_other,4586,100,45.86,Information Technology,2025,True,D
+s0125,capex_dir,4002,120,33.35,Industrials,2020,True,D
+s0126,rest,25120,438,57.35159817351598,Health Care,2024,True,C
+s0127,rest,25120,438,57.35159817351598,Energy,2015,True,C
+s0128,rest,25120,438,57.35159817351598,Financials,2021,True,A
+s0129,rest,25120,438,57.35159817351598,Energy,2022,True,E
+s0130,rest,25120,438,57.35159817351598,Real Estate,2023,True,C
+s0131,rest,25120,438,57.35159817351598,Materials,2020,True,A
+s0132,rest,25120,438,57.35159817351598,Utilities,2018,True,E
+s0133,rest,25120,438,57.35159817351598,Health Care,2023,True,D
+s0134,competition,233,80,2.9125,Information Technology,2024,True,A
+s0135,capex_dir,4002,120,33.35,Information Technology,2025,True,E
+s0136,rest,25120,438,57.35159817351598,Utilities,2017,True,B
+s0137,rest,25120,438,57.35159817351598,Industrials,2015,True,D
+s0138,ai_demand,453,120,3.775,Energy,2025,True,C
+s0139,ai_demand,453,120,3.775,Information Technology,2025,True,E
+s0140,non_candidate,1979968,100,19799.68,Health Care,2020,False,C
+s0141,non_candidate,1979968,100,19799.68,Consumer Staples,2019,False,D
+s0142,rest,25120,438,57.35159817351598,Utilities,2021,True,A
+s0143,rest,25120,438,57.35159817351598,Information Technology,2016,True,D
+s0144,ai_demand,453,120,3.775,Information Technology,2024,True,B
+s0145,competition,233,80,2.9125,Information Technology,2024,True,B
+s0146,ai_demand,453,120,3.775,Information Technology,2023,True,E
+s0147,rest,25120,438,57.35159817351598,Materials,2015,True,C
+s0148,ai_other,4586,100,45.86,Information Technology,2025,True,A
+s0149,capex_dir,4002,120,33.35,Utilities,2021,True,D
+s0150,capex_dir,4002,120,33.35,Materials,2020,True,B
+s0151,supply,42,42,1.0,Communication Services,2023,True,B
+s0152,rest,25120,438,57.35159817351598,Industrials,2019,True,D
+s0153,non_candidate,1979968,100,19799.68,Consumer Staples,2019,False,E
+s0154,competition,233,80,2.9125,Information Technology,2022,True,E
+s0155,non_candidate,1979968,100,19799.68,Energy,2024,False,C
+s0156,ai_other,4586,100,45.86,Communication Services,2023,True,B
+s0157,rest,25120,438,57.35159817351598,Consumer Discretionary,2015,True,E
+s0158,ai_demand,453,120,3.775,Information Technology,2024,True,A
+s0159,non_candidate,1979968,100,19799.68,Energy,2023,False,D
+s0160,rest,25120,438,57.35159817351598,Industrials,2023,True,A
+s0161,rest,25120,438,57.35159817351598,Consumer Staples,2025,True,A
+s0162,competition,233,80,2.9125,Information Technology,2021,True,C
+s0163,rest,25120,438,57.35159817351598,Utilities,2025,True,B
+s0164,competition,233,80,2.9125,Real Estate,2021,True,D
+s0165,ai_other,4586,100,45.86,Information Technology,2021,True,E
+s0166,ai_demand,453,120,3.775,Utilities,2025,True,B
+s0167,ai_other,4586,100,45.86,Consumer Discretionary,2021,True,B
+s0168,rest,25120,438,57.35159817351598,Consumer Discretionary,2022,True,D
+s0169,rest,25120,438,57.35159817351598,Real Estate,2015,True,D
+s0170,rest,25120,438,57.35159817351598,Health Care,2017,True,B
+s0171,competition,233,80,2.9125,Information Technology,2024,True,C
+s0172,ai_demand,453,120,3.775,Information Technology,2024,True,B
+s0173,ai_other,4586,100,45.86,Information Technology,2017,True,A
+s0174,ai_demand,453,120,3.775,Information Technology,2024,True,D
+s0175,rest,25120,438,57.35159817351598,Information Technology,2025,True,B
+s0176,rest,25120,438,57.35159817351598,Energy,2022,True,B
+s0177,non_candidate,1979968,100,19799.68,Financials,2020,False,B
+s0178,rest,25120,438,57.35159817351598,Industrials,2021,True,D
+s0179,rest,25120,438,57.35159817351598,Energy,2016,True,B
+s0180,competition,233,80,2.9125,Communication Services,2020,True,C
+s0181,rest,25120,438,57.35159817351598,Industrials,2017,True,C
+s0182,rest,25120,438,57.35159817351598,Real Estate,2019,True,A
+s0183,non_candidate,1979968,100,19799.68,Communication Services,2025,False,A
+s0184,supply,42,42,1.0,Industrials,2022,True,E
+s0185,capex_dir,4002,120,33.35,Energy,2022,True,E
+s0186,ai_demand,453,120,3.775,Information Technology,2016,True,C
+s0187,rest,25120,438,57.35159817351598,Information Technology,2024,True,E
+s0188,capex_dir,4002,120,33.35,Industrials,2015,True,D
+s0189,capex_dir,4002,120,33.35,Health Care,2021,True,A
+s0190,supply,42,42,1.0,Industrials,2022,True,D
+s0191,ai_demand,453,120,3.775,Information Technology,2023,True,E
+s0192,rest,25120,438,57.35159817351598,Information Technology,2022,True,A
+s0193,rest,25120,438,57.35159817351598,Energy,2019,True,B
+s0194,ai_demand,453,120,3.775,Information Technology,2025,True,D
+s0195,rest,25120,438,57.35159817351598,Financials,2016,True,E
+s0196,capex_dir,4002,120,33.35,Consumer Discretionary,2016,True,B
+s0197,ai_demand,453,120,3.775,Information Technology,2024,True,B
+s0198,capex_dir,4002,120,33.35,Information Technology,2021,True,B
+s0199,rest,25120,438,57.35159817351598,Communication Services,2025,True,E
+s0200,ai_demand,453,120,3.775,Energy,2024,True,A
+s0201,ai_other,4586,100,45.86,Energy,2025,True,B
+s0202,capex_dir,4002,120,33.35,Industrials,2020,True,A
+s0203,rest,25120,438,57.35159817351598,Materials,2018,True,A
+s0204,rest,25120,438,57.35159817351598,Communication Services,2016,True,E
+s0205,non_candidate,1979968,100,19799.68,Health Care,2022,False,E
+s0206,rest,25120,438,57.35159817351598,Industrials,2020,True,E
+s0207,rest,25120,438,57.35159817351598,Energy,2020,True,D
+s0208,rest,25120,438,57.35159817351598,Consumer Staples,2024,True,B
+s0209,supply,42,42,1.0,Materials,2021,True,C
+s0210,rest,25120,438,57.35159817351598,Consumer Discretionary,2020,True,B
+s0211,rest,25120,438,57.35159817351598,Real Estate,2023,True,C
+s0212,ai_demand,453,120,3.775,Information Technology,2017,True,E
+s0213,capex_dir,4002,120,33.35,Consumer Discretionary,2022,True,B
+s0214,rest,25120,438,57.35159817351598,Real Estate,2022,True,E
+s0215,rest,25120,438,57.35159817351598,Consumer Discretionary,2022,True,D
+s0216,ai_demand,453,120,3.775,Information Technology,2025,True,C
+s0217,competition,233,80,2.9125,Information Technology,2024,True,B
+s0218,ai_other,4586,100,45.86,Consumer Discretionary,2022,True,B
+s0219,capex_dir,4002,120,33.35,Utilities,2021,True,B
+s0220,ai_other,4586,100,45.86,Information Technology,2018,True,D
+s0221,non_candidate,1979968,100,19799.68,Consumer Discretionary,2020,False,A
+s0222,ai_other,4586,100,45.86,Health Care,2024,True,B
+s0223,rest,25120,438,57.35159817351598,Real Estate,2016,True,C
+s0224,capex_dir,4002,120,33.35,Materials,2022,True,D
+s0225,rest,25120,438,57.35159817351598,Communication Services,2019,True,D
+s0226,non_candidate,1979968,100,19799.68,Financials,2025,False,A
+s0227,non_candidate,1979968,100,19799.68,Materials,2018,False,A
+s0228,rest,25120,438,57.35159817351598,Industrials,2018,True,B
+s0229,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0230,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0231,rest,25120,438,57.35159817351598,Consumer Discretionary,2018,True,D
+s0232,rest,25120,438,57.35159817351598,Energy,2021,True,D
+s0233,ai_other,4586,100,45.86,Information Technology,2022,True,D
+s0234,rest,25120,438,57.35159817351598,Real Estate,2025,True,E
+s0235,capex_dir,4002,120,33.35,Consumer Staples,2019,True,C
+s0236,capex_dir,4002,120,33.35,Industrials,2023,True,C
+s0237,capex_dir,4002,120,33.35,Materials,2023,True,B
+s0238,rest,25120,438,57.35159817351598,Communication Services,2025,True,D
+s0239,ai_other,4586,100,45.86,Information Technology,2024,True,D
+s0240,non_candidate,1979968,100,19799.68,Health Care,2022,False,C
+s0241,non_candidate,1979968,100,19799.68,Financials,2016,False,D
+s0242,rest,25120,438,57.35159817351598,Financials,2016,True,D
+s0243,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,C
+s0244,ai_other,4586,100,45.86,Consumer Discretionary,2023,True,E
+s0245,rest,25120,438,57.35159817351598,Real Estate,2025,True,D
+s0246,non_candidate,1979968,100,19799.68,Industrials,2020,False,A
+s0247,rest,25120,438,57.35159817351598,Information Technology,2021,True,B
+s0248,rest,25120,438,57.35159817351598,Materials,2019,True,B
+s0249,ai_demand,453,120,3.775,Utilities,2025,True,C
+s0250,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0251,rest,25120,438,57.35159817351598,Information Technology,2023,True,E
+s0252,rest,25120,438,57.35159817351598,Real Estate,2016,True,B
+s0253,capex_dir,4002,120,33.35,Health Care,2021,True,C
+s0254,competition,233,80,2.9125,Information Technology,2016,True,C
+s0255,ai_other,4586,100,45.86,Information Technology,2025,True,D
+s0256,rest,25120,438,57.35159817351598,Industrials,2020,True,E
+s0257,competition,233,80,2.9125,Information Technology,2025,True,D
+s0258,rest,25120,438,57.35159817351598,Consumer Staples,2023,True,B
+s0259,ai_demand,453,120,3.775,Information Technology,2025,True,E
+s0260,rest,25120,438,57.35159817351598,Real Estate,2018,True,A
+s0261,ai_demand,453,120,3.775,Information Technology,2024,True,E
+s0262,capex_dir,4002,120,33.35,Energy,2024,True,A
+s0263,non_candidate,1979968,100,19799.68,Consumer Discretionary,2015,False,A
+s0264,rest,25120,438,57.35159817351598,Materials,2025,True,A
+s0265,rest,25120,438,57.35159817351598,Industrials,2016,True,D
+s0266,competition,233,80,2.9125,Information Technology,2024,True,C
+s0267,ai_demand,453,120,3.775,Communication Services,2024,True,D
+s0268,ai_demand,453,120,3.775,Information Technology,2022,True,D
+s0269,capex_dir,4002,120,33.35,Industrials,2024,True,E
+s0270,non_candidate,1979968,100,19799.68,Financials,2019,False,C
+s0271,ai_demand,453,120,3.775,Information Technology,2020,True,A
+s0272,non_candidate,1979968,100,19799.68,Consumer Discretionary,2020,False,C
+s0273,ai_other,4586,100,45.86,Consumer Staples,2024,True,C
+s0274,competition,233,80,2.9125,Information Technology,2025,True,C
+s0275,capex_dir,4002,120,33.35,Communication Services,2022,True,C
+s0276,non_candidate,1979968,100,19799.68,Industrials,2022,False,E
+s0277,rest,25120,438,57.35159817351598,Energy,2023,True,E
+s0278,ai_other,4586,100,45.86,Information Technology,2020,True,C
+s0279,ai_other,4586,100,45.86,Financials,2021,True,B
+s0280,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,E
+s0281,ai_other,4586,100,45.86,Consumer Discretionary,2024,True,B
+s0282,capex_dir,4002,120,33.35,Communication Services,2025,True,C
+s0283,rest,25120,438,57.35159817351598,Real Estate,2016,True,E
+s0284,rest,25120,438,57.35159817351598,Industrials,2020,True,C
+s0285,non_candidate,1979968,100,19799.68,Information Technology,2021,False,A
+s0286,rest,25120,438,57.35159817351598,Financials,2018,True,B
+s0287,rest,25120,438,57.35159817351598,Consumer Discretionary,2018,True,C
+s0288,rest,25120,438,57.35159817351598,Information Technology,2016,True,E
+s0289,ai_other,4586,100,45.86,Information Technology,2025,True,C
+s0290,ai_other,4586,100,45.86,Consumer Discretionary,2025,True,A
+s0291,ai_other,4586,100,45.86,Information Technology,2018,True,E
+s0292,non_candidate,1979968,100,19799.68,Communication Services,2022,False,B
+s0293,non_candidate,1979968,100,19799.68,Information Technology,2017,False,D
+s0294,rest,25120,438,57.35159817351598,Energy,2022,True,D
+s0295,capex_dir,4002,120,33.35,Communication Services,2024,True,A
+s0296,capex_dir,4002,120,33.35,Information Technology,2025,True,C
+s0297,rest,25120,438,57.35159817351598,Industrials,2025,True,A
+s0298,competition,233,80,2.9125,Information Technology,2024,True,E
+s0299,rest,25120,438,57.35159817351598,Real Estate,2015,True,C
+s0300,competition,233,80,2.9125,Information Technology,2025,True,B
+s0301,rest,25120,438,57.35159817351598,Information Technology,2016,True,E
+s0302,non_candidate,1979968,100,19799.68,Industrials,2017,False,E
+s0303,rest,25120,438,57.35159817351598,Consumer Staples,2023,True,B
+s0304,rest,25120,438,57.35159817351598,Information Technology,2016,True,A
+s0305,capex_dir,4002,120,33.35,Materials,2015,True,A
+s0306,supply,42,42,1.0,Materials,2021,True,C
+s0307,ai_other,4586,100,45.86,Information Technology,2023,True,A
+s0308,non_candidate,1979968,100,19799.68,Energy,2025,False,A
+s0309,capex_dir,4002,120,33.35,Consumer Staples,2021,True,E
+s0310,competition,233,80,2.9125,Consumer Discretionary,2021,True,D
+s0311,competition,233,80,2.9125,Information Technology,2023,True,B
+s0312,rest,25120,438,57.35159817351598,Communication Services,2016,True,B
+s0313,capex_dir,4002,120,33.35,Materials,2019,True,A
+s0314,supply,42,42,1.0,Information Technology,2022,True,B
+s0315,ai_demand,453,120,3.775,Information Technology,2025,True,B
+s0316,capex_dir,4002,120,33.35,Utilities,2022,True,C
+s0317,non_candidate,1979968,100,19799.68,Energy,2017,False,C
+s0318,rest,25120,438,57.35159817351598,Information Technology,2025,True,C
+s0319,ai_demand,453,120,3.775,Industrials,2025,True,A
+s0320,capex_dir,4002,120,33.35,Consumer Staples,2017,True,B
+s0321,ai_demand,453,120,3.775,Information Technology,2016,True,C
+s0322,rest,25120,438,57.35159817351598,Consumer Discretionary,2018,True,E
+s0323,competition,233,80,2.9125,Information Technology,2025,True,E
+s0324,rest,25120,438,57.35159817351598,Real Estate,2024,True,B
+s0325,rest,25120,438,57.35159817351598,Real Estate,2023,True,C
+s0326,rest,25120,438,57.35159817351598,Information Technology,2022,True,B
+s0327,rest,25120,438,57.35159817351598,Industrials,2016,True,B
+s0328,supply,42,42,1.0,Industrials,2021,True,D
+s0329,non_candidate,1979968,100,19799.68,Materials,2016,False,A
+s0330,rest,25120,438,57.35159817351598,Information Technology,2016,True,B
+s0331,rest,25120,438,57.35159817351598,Health Care,2019,True,C
+s0332,capex_dir,4002,120,33.35,Real Estate,2022,True,B
+s0333,ai_demand,453,120,3.775,Information Technology,2025,True,B
+s0334,competition,233,80,2.9125,Consumer Discretionary,2022,True,C
+s0335,competition,233,80,2.9125,Information Technology,2025,True,A
+s0336,rest,25120,438,57.35159817351598,Information Technology,2023,True,A
+s0337,rest,25120,438,57.35159817351598,Financials,2017,True,A
+s0338,rest,25120,438,57.35159817351598,Real Estate,2018,True,D
+s0339,ai_other,4586,100,45.86,Information Technology,2025,True,E
+s0340,rest,25120,438,57.35159817351598,Utilities,2020,True,B
+s0341,rest,25120,438,57.35159817351598,Financials,2020,True,A
+s0342,rest,25120,438,57.35159817351598,Financials,2017,True,C
+s0343,rest,25120,438,57.35159817351598,Energy,2025,True,A
+s0344,supply,42,42,1.0,Industrials,2021,True,C
+s0345,rest,25120,438,57.35159817351598,Utilities,2024,True,A
+s0346,rest,25120,438,57.35159817351598,Consumer Discretionary,2023,True,A
+s0347,ai_demand,453,120,3.775,Information Technology,2025,True,B
+s0348,rest,25120,438,57.35159817351598,Information Technology,2023,True,A
+s0349,rest,25120,438,57.35159817351598,Industrials,2019,True,A
+s0350,capex_dir,4002,120,33.35,Utilities,2022,True,A
+s0351,non_candidate,1979968,100,19799.68,Financials,2015,False,B
+s0352,rest,25120,438,57.35159817351598,Energy,2018,True,B
+s0353,non_candidate,1979968,100,19799.68,Financials,2024,False,B
+s0354,rest,25120,438,57.35159817351598,Consumer Discretionary,2019,True,A
+s0355,supply,42,42,1.0,Materials,2022,True,E
+s0356,capex_dir,4002,120,33.35,Consumer Staples,2015,True,E
+s0357,rest,25120,438,57.35159817351598,Utilities,2015,True,C
+s0358,rest,25120,438,57.35159817351598,Communication Services,2018,True,E
+s0359,capex_dir,4002,120,33.35,Consumer Discretionary,2025,True,E
+s0360,non_candidate,1979968,100,19799.68,Financials,2025,False,B
+s0361,ai_other,4586,100,45.86,Industrials,2024,True,A
+s0362,supply,42,42,1.0,Materials,2021,True,D
+s0363,capex_dir,4002,120,33.35,Communication Services,2017,True,E
+s0364,capex_dir,4002,120,33.35,Consumer Discretionary,2025,True,D
+s0365,rest,25120,438,57.35159817351598,Consumer Staples,2023,True,B
+s0366,competition,233,80,2.9125,Information Technology,2023,True,E
+s0367,ai_other,4586,100,45.86,Real Estate,2025,True,D
+s0368,ai_other,4586,100,45.86,Information Technology,2016,True,A
+s0369,ai_other,4586,100,45.86,Information Technology,2024,True,D
+s0370,rest,25120,438,57.35159817351598,Materials,2016,True,D
+s0371,ai_other,4586,100,45.86,Consumer Discretionary,2021,True,A
+s0372,ai_other,4586,100,45.86,Information Technology,2024,True,B
+s0373,competition,233,80,2.9125,Real Estate,2022,True,A
+s0374,rest,25120,438,57.35159817351598,Materials,2025,True,E
+s0375,non_candidate,1979968,100,19799.68,Health Care,2020,False,E
+s0376,competition,233,80,2.9125,Information Technology,2024,True,C
+s0377,competition,233,80,2.9125,Real Estate,2025,True,D
+s0378,rest,25120,438,57.35159817351598,Communication Services,2022,True,D
+s0379,ai_demand,453,120,3.775,Information Technology,2018,True,E
+s0380,ai_other,4586,100,45.86,Information Technology,2025,True,B
+s0381,competition,233,80,2.9125,Consumer Staples,2016,True,D
+s0382,ai_demand,453,120,3.775,Health Care,2023,True,A
+s0383,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,C
+s0384,competition,233,80,2.9125,Information Technology,2024,True,B
+s0385,ai_demand,453,120,3.775,Information Technology,2024,True,B
+s0386,rest,25120,438,57.35159817351598,Consumer Discretionary,2020,True,C
+s0387,rest,25120,438,57.35159817351598,Energy,2018,True,B
+s0388,non_candidate,1979968,100,19799.68,Industrials,2020,False,E
+s0389,rest,25120,438,57.35159817351598,Real Estate,2021,True,A
+s0390,rest,25120,438,57.35159817351598,Financials,2021,True,C
+s0391,rest,25120,438,57.35159817351598,Consumer Discretionary,2025,True,A
+s0392,ai_demand,453,120,3.775,Information Technology,2023,True,B
+s0393,rest,25120,438,57.35159817351598,Consumer Staples,2018,True,A
+s0394,rest,25120,438,57.35159817351598,Health Care,2023,True,A
+s0395,rest,25120,438,57.35159817351598,Communication Services,2020,True,A
+s0396,non_candidate,1979968,100,19799.68,Communication Services,2021,False,A
+s0397,rest,25120,438,57.35159817351598,Consumer Staples,2022,True,A
+s0398,rest,25120,438,57.35159817351598,Information Technology,2025,True,D
+s0399,rest,25120,438,57.35159817351598,Utilities,2018,True,B
+s0400,rest,25120,438,57.35159817351598,Health Care,2023,True,D
+s0401,rest,25120,438,57.35159817351598,Consumer Discretionary,2016,True,B
+s0402,rest,25120,438,57.35159817351598,Energy,2017,True,C
+s0403,rest,25120,438,57.35159817351598,Consumer Staples,2022,True,B
+s0404,rest,25120,438,57.35159817351598,Real Estate,2021,True,B
+s0405,competition,233,80,2.9125,Information Technology,2024,True,D
+s0406,ai_demand,453,120,3.775,Industrials,2025,True,E
+s0407,rest,25120,438,57.35159817351598,Real Estate,2019,True,B
+s0408,rest,25120,438,57.35159817351598,Materials,2024,True,D
+s0409,rest,25120,438,57.35159817351598,Consumer Staples,2025,True,B
+s0410,capex_dir,4002,120,33.35,Materials,2023,True,E
+s0411,rest,25120,438,57.35159817351598,Consumer Staples,2022,True,D
+s0412,non_candidate,1979968,100,19799.68,Consumer Discretionary,2024,False,E
+s0413,rest,25120,438,57.35159817351598,Consumer Discretionary,2021,True,B
+s0414,supply,42,42,1.0,Industrials,2023,True,C
+s0415,competition,233,80,2.9125,Information Technology,2025,True,D
+s0416,supply,42,42,1.0,Industrials,2022,True,E
+s0417,non_candidate,1979968,100,19799.68,Financials,2016,False,C
+s0418,rest,25120,438,57.35159817351598,Consumer Staples,2017,True,A
+s0419,supply,42,42,1.0,Information Technology,2021,True,A
+s0420,capex_dir,4002,120,33.35,Financials,2016,True,A
+s0421,rest,25120,438,57.35159817351598,Materials,2016,True,E
+s0422,ai_other,4586,100,45.86,Information Technology,2018,True,C
+s0423,rest,25120,438,57.35159817351598,Health Care,2024,True,B
+s0424,supply,42,42,1.0,Consumer Staples,2025,True,E
+s0425,rest,25120,438,57.35159817351598,Information Technology,2023,True,E
+s0426,non_candidate,1979968,100,19799.68,Energy,2018,False,E
+s0427,ai_demand,453,120,3.775,Financials,2023,True,B
+s0428,competition,233,80,2.9125,Information Technology,2024,True,A
+s0429,rest,25120,438,57.35159817351598,Industrials,2025,True,C
+s0430,supply,42,42,1.0,Industrials,2022,True,A
+s0431,rest,25120,438,57.35159817351598,Information Technology,2021,True,B
+s0432,ai_other,4586,100,45.86,Financials,2025,True,B
+s0433,non_candidate,1979968,100,19799.68,Materials,2024,False,B
+s0434,ai_demand,453,120,3.775,Real Estate,2024,True,E
+s0435,competition,233,80,2.9125,Information Technology,2022,True,C
+s0436,rest,25120,438,57.35159817351598,Materials,2023,True,A
+s0437,rest,25120,438,57.35159817351598,Energy,2015,True,A
+s0438,ai_other,4586,100,45.86,Information Technology,2025,True,E
+s0439,ai_other,4586,100,45.86,Information Technology,2020,True,C
+s0440,competition,233,80,2.9125,Information Technology,2025,True,C
+s0441,ai_other,4586,100,45.86,Industrials,2022,True,B
+s0442,ai_other,4586,100,45.86,Health Care,2024,True,D
+s0443,rest,25120,438,57.35159817351598,Industrials,2020,True,B
+s0444,competition,233,80,2.9125,Communication Services,2025,True,B
+s0445,ai_other,4586,100,45.86,Information Technology,2019,True,E
+s0446,non_candidate,1979968,100,19799.68,Utilities,2021,False,E
+s0447,ai_demand,453,120,3.775,Information Technology,2025,True,E
+s0448,ai_demand,453,120,3.775,Communication Services,2024,True,C
+s0449,supply,42,42,1.0,Industrials,2021,True,C
+s0450,rest,25120,438,57.35159817351598,Real Estate,2015,True,B
+s0451,rest,25120,438,57.35159817351598,Industrials,2023,True,B
+s0452,non_candidate,1979968,100,19799.68,Real Estate,2017,False,D
+s0453,ai_demand,453,120,3.775,Consumer Discretionary,2025,True,D
+s0454,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,A
+s0455,ai_other,4586,100,45.86,Financials,2024,True,C
+s0456,non_candidate,1979968,100,19799.68,Consumer Discretionary,2021,False,E
+s0457,competition,233,80,2.9125,Information Technology,2017,True,C
+s0458,non_candidate,1979968,100,19799.68,Real Estate,2017,False,B
+s0459,ai_demand,453,120,3.775,Information Technology,2025,True,E
+s0460,rest,25120,438,57.35159817351598,Industrials,2021,True,D
+s0461,ai_other,4586,100,45.86,Information Technology,2022,True,C
+s0462,non_candidate,1979968,100,19799.68,Consumer Staples,2018,False,A
+s0463,rest,25120,438,57.35159817351598,Utilities,2023,True,B
+s0464,rest,25120,438,57.35159817351598,Industrials,2023,True,C
+s0465,rest,25120,438,57.35159817351598,Real Estate,2019,True,E
+s0466,ai_other,4586,100,45.86,Information Technology,2018,True,D
+s0467,rest,25120,438,57.35159817351598,Materials,2016,True,D
+s0468,rest,25120,438,57.35159817351598,Materials,2017,True,E
+s0469,non_candidate,1979968,100,19799.68,Financials,2020,False,D
+s0470,rest,25120,438,57.35159817351598,Industrials,2022,True,E
+s0471,rest,25120,438,57.35159817351598,Industrials,2020,True,C
+s0472,rest,25120,438,57.35159817351598,Energy,2016,True,C
+s0473,non_candidate,1979968,100,19799.68,Information Technology,2021,False,C
+s0474,rest,25120,438,57.35159817351598,Materials,2021,True,E
+s0475,ai_demand,453,120,3.775,Materials,2020,True,B
+s0476,non_candidate,1979968,100,19799.68,Consumer Discretionary,2016,False,E
+s0477,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0478,rest,25120,438,57.35159817351598,Energy,2019,True,D
+s0479,rest,25120,438,57.35159817351598,Health Care,2015,True,B
+s0480,rest,25120,438,57.35159817351598,Information Technology,2021,True,D
+s0481,rest,25120,438,57.35159817351598,Energy,2022,True,D
+s0482,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,B
+s0483,rest,25120,438,57.35159817351598,Health Care,2024,True,C
+s0484,capex_dir,4002,120,33.35,Real Estate,2023,True,D
+s0485,ai_other,4586,100,45.86,Real Estate,2025,True,E
+s0486,rest,25120,438,57.35159817351598,Utilities,2022,True,D
+s0487,ai_demand,453,120,3.775,Industrials,2024,True,C
+s0488,rest,25120,438,57.35159817351598,Utilities,2024,True,C
+s0489,capex_dir,4002,120,33.35,Energy,2016,True,E
+s0490,supply,42,42,1.0,Industrials,2022,True,E
+s0491,ai_demand,453,120,3.775,Consumer Discretionary,2025,True,B
+s0492,rest,25120,438,57.35159817351598,Real Estate,2022,True,A
+s0493,rest,25120,438,57.35159817351598,Energy,2021,True,B
+s0494,capex_dir,4002,120,33.35,Consumer Staples,2020,True,B
+s0495,rest,25120,438,57.35159817351598,Consumer Staples,2018,True,D
+s0496,rest,25120,438,57.35159817351598,Communication Services,2021,True,D
+s0497,supply,42,42,1.0,Industrials,2021,True,E
+s0498,capex_dir,4002,120,33.35,Utilities,2016,True,B
+s0499,non_candidate,1979968,100,19799.68,Materials,2024,False,A
+s0500,rest,25120,438,57.35159817351598,Health Care,2025,True,C
+s0501,ai_demand,453,120,3.775,Information Technology,2022,True,E
+s0502,ai_demand,453,120,3.775,Real Estate,2024,True,E
+s0503,rest,25120,438,57.35159817351598,Materials,2023,True,C
+s0504,non_candidate,1979968,100,19799.68,Materials,2025,False,E
+s0505,supply,42,42,1.0,Information Technology,2022,True,B
+s0506,ai_other,4586,100,45.86,Information Technology,2025,True,E
+s0507,competition,233,80,2.9125,Information Technology,2015,True,E
+s0508,rest,25120,438,57.35159817351598,Industrials,2023,True,D
+s0509,rest,25120,438,57.35159817351598,Real Estate,2021,True,C
+s0510,rest,25120,438,57.35159817351598,Real Estate,2016,True,C
+s0511,rest,25120,438,57.35159817351598,Energy,2024,True,A
+s0512,rest,25120,438,57.35159817351598,Real Estate,2024,True,E
+s0513,rest,25120,438,57.35159817351598,Energy,2022,True,D
+s0514,rest,25120,438,57.35159817351598,Utilities,2015,True,B
+s0515,rest,25120,438,57.35159817351598,Information Technology,2019,True,B
+s0516,ai_other,4586,100,45.86,Consumer Discretionary,2022,True,A
+s0517,rest,25120,438,57.35159817351598,Industrials,2020,True,C
+s0518,rest,25120,438,57.35159817351598,Health Care,2024,True,E
+s0519,ai_demand,453,120,3.775,Information Technology,2025,True,C
+s0520,competition,233,80,2.9125,Financials,2025,True,C
+s0521,rest,25120,438,57.35159817351598,Information Technology,2016,True,B
+s0522,rest,25120,438,57.35159817351598,Energy,2019,True,D
+s0523,rest,25120,438,57.35159817351598,Industrials,2017,True,C
+s0524,ai_other,4586,100,45.86,Information Technology,2019,True,E
+s0525,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0526,rest,25120,438,57.35159817351598,Energy,2024,True,A
+s0527,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,C
+s0528,rest,25120,438,57.35159817351598,Real Estate,2023,True,D
+s0529,capex_dir,4002,120,33.35,Energy,2015,True,D
+s0530,ai_demand,453,120,3.775,Information Technology,2024,True,D
+s0531,rest,25120,438,57.35159817351598,Energy,2020,True,C
+s0532,rest,25120,438,57.35159817351598,Information Technology,2024,True,A
+s0533,ai_other,4586,100,45.86,Information Technology,2025,True,A
+s0534,rest,25120,438,57.35159817351598,Industrials,2025,True,A
+s0535,competition,233,80,2.9125,Financials,2025,True,D
+s0536,competition,233,80,2.9125,Consumer Staples,2015,True,E
+s0537,capex_dir,4002,120,33.35,Materials,2025,True,C
+s0538,ai_other,4586,100,45.86,Industrials,2019,True,E
+s0539,rest,25120,438,57.35159817351598,Real Estate,2021,True,E
+s0540,supply,42,42,1.0,Information Technology,2021,True,B
+s0541,ai_demand,453,120,3.775,Information Technology,2023,True,A
+s0542,rest,25120,438,57.35159817351598,Health Care,2017,True,C
+s0543,competition,233,80,2.9125,Information Technology,2023,True,D
+s0544,ai_other,4586,100,45.86,Consumer Discretionary,2024,True,A
+s0545,rest,25120,438,57.35159817351598,Real Estate,2018,True,A
+s0546,capex_dir,4002,120,33.35,Industrials,2025,True,B
+s0547,competition,233,80,2.9125,Communication Services,2022,True,B
+s0548,capex_dir,4002,120,33.35,Health Care,2023,True,C
+s0549,supply,42,42,1.0,Consumer Staples,2022,True,C
+s0550,non_candidate,1979968,100,19799.68,Energy,2019,False,C
+s0551,rest,25120,438,57.35159817351598,Materials,2016,True,A
+s0552,competition,233,80,2.9125,Information Technology,2025,True,C
+s0553,capex_dir,4002,120,33.35,Consumer Staples,2015,True,B
+s0554,capex_dir,4002,120,33.35,Consumer Discretionary,2017,True,A
+s0555,ai_demand,453,120,3.775,Information Technology,2021,True,E
+s0556,ai_demand,453,120,3.775,Real Estate,2024,True,C
+s0557,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0558,competition,233,80,2.9125,Consumer Discretionary,2018,True,A
+s0559,ai_demand,453,120,3.775,Information Technology,2023,True,A
+s0560,rest,25120,438,57.35159817351598,Real Estate,2021,True,A
+s0561,capex_dir,4002,120,33.35,Utilities,2023,True,E
+s0562,rest,25120,438,57.35159817351598,Information Technology,2019,True,C
+s0563,capex_dir,4002,120,33.35,Communication Services,2023,True,A
+s0564,rest,25120,438,57.35159817351598,Energy,2024,True,D
+s0565,rest,25120,438,57.35159817351598,Consumer Discretionary,2021,True,C
+s0566,capex_dir,4002,120,33.35,Utilities,2017,True,B
+s0567,capex_dir,4002,120,33.35,Consumer Discretionary,2023,True,D
+s0568,rest,25120,438,57.35159817351598,Communication Services,2020,True,D
+s0569,rest,25120,438,57.35159817351598,Consumer Discretionary,2023,True,A
+s0570,rest,25120,438,57.35159817351598,Information Technology,2019,True,B
+s0571,ai_other,4586,100,45.86,Consumer Discretionary,2021,True,C
+s0572,rest,25120,438,57.35159817351598,Energy,2020,True,D
+s0573,rest,25120,438,57.35159817351598,Materials,2020,True,A
+s0574,non_candidate,1979968,100,19799.68,Energy,2022,False,A
+s0575,rest,25120,438,57.35159817351598,Health Care,2024,True,E
+s0576,ai_other,4586,100,45.86,Information Technology,2019,True,E
+s0577,rest,25120,438,57.35159817351598,Materials,2020,True,E
+s0578,ai_demand,453,120,3.775,Consumer Discretionary,2021,True,A
+s0579,rest,25120,438,57.35159817351598,Industrials,2025,True,A
+s0580,rest,25120,438,57.35159817351598,Industrials,2025,True,B
+s0581,capex_dir,4002,120,33.35,Information Technology,2022,True,B
+s0582,rest,25120,438,57.35159817351598,Consumer Discretionary,2016,True,A
+s0583,rest,25120,438,57.35159817351598,Real Estate,2025,True,B
+s0584,rest,25120,438,57.35159817351598,Utilities,2015,True,C
+s0585,ai_other,4586,100,45.86,Information Technology,2024,True,D
+s0586,rest,25120,438,57.35159817351598,Real Estate,2018,True,D
+s0587,non_candidate,1979968,100,19799.68,Real Estate,2016,False,C
+s0588,rest,25120,438,57.35159817351598,Financials,2019,True,D
+s0589,competition,233,80,2.9125,Consumer Staples,2023,True,B
+s0590,supply,42,42,1.0,Information Technology,2023,True,C
+s0591,supply,42,42,1.0,Consumer Staples,2022,True,E
+s0592,rest,25120,438,57.35159817351598,Communication Services,2016,True,B
+s0593,non_candidate,1979968,100,19799.68,Financials,2024,False,A
+s0594,ai_demand,453,120,3.775,Communication Services,2024,True,D
+s0595,rest,25120,438,57.35159817351598,Industrials,2016,True,B
+s0596,rest,25120,438,57.35159817351598,Industrials,2025,True,C
+s0597,ai_other,4586,100,45.86,Information Technology,2022,True,D
+s0598,rest,25120,438,57.35159817351598,Real Estate,2019,True,A
+s0599,ai_other,4586,100,45.86,Information Technology,2025,True,B
+s0600,supply,42,42,1.0,Industrials,2022,True,B
+s0601,non_candidate,1979968,100,19799.68,Consumer Staples,2020,False,D
+s0602,rest,25120,438,57.35159817351598,Information Technology,2021,True,A
+s0603,ai_other,4586,100,45.86,Information Technology,2018,True,E
+s0604,ai_demand,453,120,3.775,Information Technology,2018,True,E
+s0605,ai_demand,453,120,3.775,Information Technology,2018,True,C
+s0606,ai_demand,453,120,3.775,Information Technology,2020,True,B
+s0607,rest,25120,438,57.35159817351598,Financials,2019,True,C
+s0608,rest,25120,438,57.35159817351598,Financials,2022,True,A
+s0609,rest,25120,438,57.35159817351598,Energy,2023,True,E
+s0610,capex_dir,4002,120,33.35,Industrials,2020,True,D
+s0611,ai_demand,453,120,3.775,Information Technology,2025,True,E
+s0612,rest,25120,438,57.35159817351598,Information Technology,2025,True,C
+s0613,rest,25120,438,57.35159817351598,Information Technology,2021,True,D
+s0614,rest,25120,438,57.35159817351598,Communication Services,2025,True,E
+s0615,capex_dir,4002,120,33.35,Industrials,2024,True,A
+s0616,rest,25120,438,57.35159817351598,Health Care,2019,True,C
+s0617,capex_dir,4002,120,33.35,Consumer Discretionary,2016,True,A
+s0618,ai_other,4586,100,45.86,Information Technology,2022,True,D
+s0619,competition,233,80,2.9125,Industrials,2017,True,B
+s0620,ai_demand,453,120,3.775,Information Technology,2020,True,E
+s0621,non_candidate,1979968,100,19799.68,Health Care,2025,False,E
+s0622,rest,25120,438,57.35159817351598,Real Estate,2023,True,E
+s0623,non_candidate,1979968,100,19799.68,Industrials,2023,False,C
+s0624,rest,25120,438,57.35159817351598,Communication Services,2016,True,B
+s0625,capex_dir,4002,120,33.35,Communication Services,2019,True,E
+s0626,ai_demand,453,120,3.775,Materials,2025,True,B
+s0627,rest,25120,438,57.35159817351598,Consumer Discretionary,2023,True,C
+s0628,rest,25120,438,57.35159817351598,Energy,2024,True,E
+s0629,non_candidate,1979968,100,19799.68,Consumer Staples,2020,False,E
+s0630,ai_other,4586,100,45.86,Information Technology,2025,True,E
+s0631,supply,42,42,1.0,Industrials,2022,True,D
+s0632,supply,42,42,1.0,Materials,2021,True,A
+s0633,supply,42,42,1.0,Utilities,2025,True,E
+s0634,rest,25120,438,57.35159817351598,Energy,2024,True,B
+s0635,rest,25120,438,57.35159817351598,Utilities,2020,True,D
+s0636,rest,25120,438,57.35159817351598,Utilities,2025,True,D
+s0637,capex_dir,4002,120,33.35,Consumer Discretionary,2023,True,E
+s0638,competition,233,80,2.9125,Information Technology,2024,True,B
+s0639,ai_demand,453,120,3.775,Energy,2024,True,E
+s0640,capex_dir,4002,120,33.35,Communication Services,2020,True,A
+s0641,non_candidate,1979968,100,19799.68,Health Care,2015,False,C
+s0642,rest,25120,438,57.35159817351598,Energy,2022,True,A
+s0643,non_candidate,1979968,100,19799.68,Energy,2016,False,D
+s0644,ai_demand,453,120,3.775,Information Technology,2023,True,B
+s0645,rest,25120,438,57.35159817351598,Energy,2021,True,C
+s0646,capex_dir,4002,120,33.35,Real Estate,2021,True,C
+s0647,non_candidate,1979968,100,19799.68,Financials,2021,False,E
+s0648,non_candidate,1979968,100,19799.68,Consumer Staples,2022,False,E
+s0649,rest,25120,438,57.35159817351598,Health Care,2025,True,C
+s0650,rest,25120,438,57.35159817351598,Communication Services,2018,True,D
+s0651,capex_dir,4002,120,33.35,Industrials,2024,True,B
+s0652,capex_dir,4002,120,33.35,Consumer Discretionary,2020,True,B
+s0653,ai_other,4586,100,45.86,Information Technology,2024,True,C
+s0654,ai_demand,453,120,3.775,Energy,2025,True,D
+s0655,rest,25120,438,57.35159817351598,Real Estate,2025,True,D
+s0656,rest,25120,438,57.35159817351598,Information Technology,2020,True,B
+s0657,rest,25120,438,57.35159817351598,Real Estate,2021,True,C
+s0658,rest,25120,438,57.35159817351598,Industrials,2015,True,D
+s0659,non_candidate,1979968,100,19799.68,Financials,2021,False,C
+s0660,rest,25120,438,57.35159817351598,Real Estate,2025,True,E
+s0661,rest,25120,438,57.35159817351598,Industrials,2015,True,E
+s0662,rest,25120,438,57.35159817351598,Industrials,2018,True,E
+s0663,rest,25120,438,57.35159817351598,Health Care,2018,True,A
+s0664,rest,25120,438,57.35159817351598,Communication Services,2016,True,D
+s0665,ai_other,4586,100,45.86,Information Technology,2021,True,A
+s0666,rest,25120,438,57.35159817351598,Materials,2025,True,B
+s0667,rest,25120,438,57.35159817351598,Information Technology,2024,True,B
+s0668,rest,25120,438,57.35159817351598,Materials,2016,True,E
+s0669,ai_other,4586,100,45.86,Consumer Discretionary,2023,True,B
+s0670,rest,25120,438,57.35159817351598,Industrials,2020,True,E
+s0671,ai_demand,453,120,3.775,Energy,2025,True,D
+s0672,ai_demand,453,120,3.775,Information Technology,2023,True,A
+s0673,capex_dir,4002,120,33.35,Financials,2020,True,B
+s0674,rest,25120,438,57.35159817351598,Information Technology,2025,True,E
+s0675,rest,25120,438,57.35159817351598,Information Technology,2021,True,D
+s0676,rest,25120,438,57.35159817351598,Consumer Discretionary,2025,True,E
+s0677,competition,233,80,2.9125,Information Technology,2019,True,B
+s0678,capex_dir,4002,120,33.35,Communication Services,2024,True,A
+s0679,rest,25120,438,57.35159817351598,Communication Services,2020,True,B
+s0680,rest,25120,438,57.35159817351598,Materials,2016,True,D
+s0681,ai_other,4586,100,45.86,Information Technology,2025,True,E
+s0682,rest,25120,438,57.35159817351598,Financials,2023,True,E
+s0683,non_candidate,1979968,100,19799.68,Materials,2017,False,D
+s0684,rest,25120,438,57.35159817351598,Consumer Discretionary,2017,True,D
+s0685,rest,25120,438,57.35159817351598,Energy,2024,True,E
+s0686,capex_dir,4002,120,33.35,Consumer Discretionary,2024,True,B
+s0687,capex_dir,4002,120,33.35,Consumer Discretionary,2018,True,C
+s0688,capex_dir,4002,120,33.35,Utilities,2020,True,C
+s0689,non_candidate,1979968,100,19799.68,Financials,2017,False,A
+s0690,rest,25120,438,57.35159817351598,Information Technology,2019,True,D
+s0691,rest,25120,438,57.35159817351598,Consumer Discretionary,2019,True,D
+s0692,ai_demand,453,120,3.775,Real Estate,2024,True,C
+s0693,rest,25120,438,57.35159817351598,Real Estate,2018,True,A
+s0694,rest,25120,438,57.35159817351598,Industrials,2024,True,B
+s0695,rest,25120,438,57.35159817351598,Industrials,2024,True,D
+s0696,rest,25120,438,57.35159817351598,Health Care,2023,True,E
+s0697,rest,25120,438,57.35159817351598,Energy,2015,True,D
+s0698,rest,25120,438,57.35159817351598,Health Care,2015,True,E
+s0699,rest,25120,438,57.35159817351598,Information Technology,2025,True,E
+s0700,rest,25120,438,57.35159817351598,Information Technology,2016,True,C
+s0701,rest,25120,438,57.35159817351598,Information Technology,2025,True,D
+s0702,competition,233,80,2.9125,Information Technology,2025,True,D
+s0703,supply,42,42,1.0,Information Technology,2021,True,A
+s0704,rest,25120,438,57.35159817351598,Materials,2020,True,D
+s0705,non_candidate,1979968,100,19799.68,Consumer Discretionary,2020,False,E
+s0706,ai_demand,453,120,3.775,Information Technology,2025,True,C
+s0707,rest,25120,438,57.35159817351598,Consumer Discretionary,2015,True,B
+s0708,rest,25120,438,57.35159817351598,Industrials,2025,True,B
+s0709,capex_dir,4002,120,33.35,Industrials,2020,True,D
+s0710,rest,25120,438,57.35159817351598,Consumer Discretionary,2021,True,C
+s0711,ai_other,4586,100,45.86,Consumer Discretionary,2021,True,C
+s0712,ai_other,4586,100,45.86,Financials,2025,True,E
+s0713,rest,25120,438,57.35159817351598,Consumer Staples,2024,True,C
+s0714,rest,25120,438,57.35159817351598,Information Technology,2024,True,D
+s0715,ai_other,4586,100,45.86,Information Technology,2023,True,B
+s0716,rest,25120,438,57.35159817351598,Industrials,2017,True,D
+s0717,capex_dir,4002,120,33.35,Materials,2017,True,B
+s0718,competition,233,80,2.9125,Financials,2025,True,B
+s0719,rest,25120,438,57.35159817351598,Health Care,2023,True,C
+s0720,non_candidate,1979968,100,19799.68,Industrials,2023,False,C
+s0721,rest,25120,438,57.35159817351598,Communication Services,2021,True,E
+s0722,capex_dir,4002,120,33.35,Industrials,2019,True,E
+s0723,ai_demand,453,120,3.775,Information Technology,2025,True,C
+s0724,rest,25120,438,57.35159817351598,Financials,2025,True,D
+s0725,competition,233,80,2.9125,Information Technology,2025,True,C
+s0726,rest,25120,438,57.35159817351598,Financials,2024,True,A
+s0727,ai_other,4586,100,45.86,Consumer Discretionary,2020,True,B
+s0728,ai_demand,453,120,3.775,Information Technology,2024,True,E
+s0729,rest,25120,438,57.35159817351598,Consumer Staples,2022,True,C
+s0730,rest,25120,438,57.35159817351598,Industrials,2020,True,A
+s0731,competition,233,80,2.9125,Information Technology,2025,True,C
+s0732,non_candidate,1979968,100,19799.68,Consumer Discretionary,2015,False,B
+s0733,non_candidate,1979968,100,19799.68,Information Technology,2015,False,D
+s0734,competition,233,80,2.9125,Information Technology,2025,True,D
+s0735,rest,25120,438,57.35159817351598,Consumer Staples,2022,True,A
+s0736,non_candidate,1979968,100,19799.68,Health Care,2024,False,A
+s0737,rest,25120,438,57.35159817351598,Information Technology,2022,True,E
+s0738,competition,233,80,2.9125,Information Technology,2025,True,E
+s0739,rest,25120,438,57.35159817351598,Real Estate,2024,True,B
+s0740,rest,25120,438,57.35159817351598,Information Technology,2017,True,D
+s0741,non_candidate,1979968,100,19799.68,Industrials,2022,False,E
+s0742,rest,25120,438,57.35159817351598,Information Technology,2018,True,A
+s0743,rest,25120,438,57.35159817351598,Information Technology,2024,True,C
+s0744,ai_demand,453,120,3.775,Real Estate,2024,True,A
+s0745,capex_dir,4002,120,33.35,Industrials,2015,True,D
+s0746,non_candidate,1979968,100,19799.68,Financials,2024,False,D
+s0747,rest,25120,438,57.35159817351598,Information Technology,2020,True,D
+s0748,rest,25120,438,57.35159817351598,Consumer Discretionary,2022,True,D
+s0749,ai_demand,453,120,3.775,Energy,2025,True,E
+s0750,non_candidate,1979968,100,19799.68,Financials,2022,False,B
+s0751,rest,25120,438,57.35159817351598,Energy,2016,True,D
+s0752,rest,25120,438,57.35159817351598,Consumer Discretionary,2022,True,B
+s0753,rest,25120,438,57.35159817351598,Real Estate,2016,True,C
+s0754,supply,42,42,1.0,Industrials,2025,True,C
+s0755,rest,25120,438,57.35159817351598,Energy,2025,True,E
+s0756,supply,42,42,1.0,Materials,2022,True,D
+s0757,ai_other,4586,100,45.86,Communication Services,2025,True,A
+s0758,capex_dir,4002,120,33.35,Communication Services,2017,True,B
+s0759,ai_other,4586,100,45.86,Consumer Discretionary,2025,True,E
+s0760,rest,25120,438,57.35159817351598,Health Care,2018,True,B
+s0761,rest,25120,438,57.35159817351598,Energy,2022,True,C
+s0762,capex_dir,4002,120,33.35,Consumer Discretionary,2020,True,A
+s0763,rest,25120,438,57.35159817351598,Information Technology,2021,True,D
+s0764,ai_other,4586,100,45.86,Health Care,2020,True,E
+s0765,rest,25120,438,57.35159817351598,Industrials,2015,True,D
+s0766,non_candidate,1979968,100,19799.68,Information Technology,2020,False,B
+s0767,competition,233,80,2.9125,Financials,2025,True,D
+s0768,competition,233,80,2.9125,Consumer Discretionary,2023,True,A
+s0769,capex_dir,4002,120,33.35,Energy,2015,True,A
+s0770,rest,25120,438,57.35159817351598,Information Technology,2016,True,A
+s0771,rest,25120,438,57.35159817351598,Consumer Staples,2021,True,D
+s0772,rest,25120,438,57.35159817351598,Real Estate,2015,True,D
+s0773,rest,25120,438,57.35159817351598,Real Estate,2024,True,A
+s0774,rest,25120,438,57.35159817351598,Consumer Discretionary,2015,True,D
+s0775,ai_other,4586,100,45.86,Industrials,2025,True,B
+s0776,rest,25120,438,57.35159817351598,Information Technology,2023,True,B
+s0777,competition,233,80,2.9125,Financials,2024,True,B
+s0778,rest,25120,438,57.35159817351598,Utilities,2015,True,A
+s0779,rest,25120,438,57.35159817351598,Information Technology,2022,True,B
+s0780,ai_other,4586,100,45.86,Information Technology,2023,True,B
+s0781,rest,25120,438,57.35159817351598,Health Care,2017,True,E
+s0782,capex_dir,4002,120,33.35,Communication Services,2022,True,E
+s0783,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0784,capex_dir,4002,120,33.35,Health Care,2018,True,A
+s0785,rest,25120,438,57.35159817351598,Financials,2021,True,C
+s0786,ai_demand,453,120,3.775,Information Technology,2025,True,D
+s0787,rest,25120,438,57.35159817351598,Health Care,2025,True,D
+s0788,rest,25120,438,57.35159817351598,Information Technology,2020,True,B
+s0789,rest,25120,438,57.35159817351598,Industrials,2020,True,C
+s0790,competition,233,80,2.9125,Information Technology,2025,True,A
+s0791,rest,25120,438,57.35159817351598,Consumer Discretionary,2025,True,E
+s0792,rest,25120,438,57.35159817351598,Materials,2025,True,C
+s0793,ai_demand,453,120,3.775,Energy,2024,True,C
+s0794,rest,25120,438,57.35159817351598,Consumer Discretionary,2015,True,E
+s0795,rest,25120,438,57.35159817351598,Information Technology,2025,True,D
+s0796,rest,25120,438,57.35159817351598,Energy,2020,True,D
+s0797,competition,233,80,2.9125,Utilities,2025,True,E
+s0798,rest,25120,438,57.35159817351598,Health Care,2020,True,A
+s0799,competition,233,80,2.9125,Information Technology,2024,True,B
+s0800,rest,25120,438,57.35159817351598,Health Care,2016,True,E
+s0801,rest,25120,438,57.35159817351598,Energy,2024,True,D
+s0802,competition,233,80,2.9125,Communication Services,2024,True,C
+s0803,rest,25120,438,57.35159817351598,Industrials,2020,True,C
+s0804,rest,25120,438,57.35159817351598,Energy,2024,True,E
+s0805,capex_dir,4002,120,33.35,Energy,2022,True,B
+s0806,capex_dir,4002,120,33.35,Utilities,2023,True,A
+s0807,ai_other,4586,100,45.86,Industrials,2023,True,C
+s0808,rest,25120,438,57.35159817351598,Industrials,2023,True,E
+s0809,rest,25120,438,57.35159817351598,Energy,2019,True,D
+s0810,supply,42,42,1.0,Consumer Staples,2025,True,E
+s0811,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,B
+s0812,rest,25120,438,57.35159817351598,Industrials,2017,True,D
+s0813,non_candidate,1979968,100,19799.68,Industrials,2019,False,C
+s0814,ai_other,4586,100,45.86,Information Technology,2025,True,C
+s0815,ai_demand,453,120,3.775,Information Technology,2016,True,D
+s0816,non_candidate,1979968,100,19799.68,Communication Services,2025,False,B
+s0817,rest,25120,438,57.35159817351598,Health Care,2016,True,E
+s0818,rest,25120,438,57.35159817351598,Communication Services,2024,True,B
+s0819,rest,25120,438,57.35159817351598,Consumer Discretionary,2019,True,D
+s0820,capex_dir,4002,120,33.35,Utilities,2015,True,E
+s0821,ai_other,4586,100,45.86,Information Technology,2025,True,B
+s0822,competition,233,80,2.9125,Information Technology,2024,True,D
+s0823,non_candidate,1979968,100,19799.68,Industrials,2025,False,C
+s0824,rest,25120,438,57.35159817351598,Real Estate,2017,True,E
+s0825,rest,25120,438,57.35159817351598,Information Technology,2018,True,D
+s0826,rest,25120,438,57.35159817351598,Consumer Discretionary,2016,True,B
+s0827,rest,25120,438,57.35159817351598,Industrials,2015,True,A
+s0828,rest,25120,438,57.35159817351598,Materials,2020,True,D
+s0829,rest,25120,438,57.35159817351598,Industrials,2015,True,E
+s0830,ai_other,4586,100,45.86,Health Care,2024,True,C
+s0831,ai_other,4586,100,45.86,Information Technology,2025,True,E
+s0832,rest,25120,438,57.35159817351598,Real Estate,2018,True,C
+s0833,rest,25120,438,57.35159817351598,Information Technology,2021,True,D
+s0834,rest,25120,438,57.35159817351598,Energy,2018,True,A
+s0835,rest,25120,438,57.35159817351598,Utilities,2024,True,E
+s0836,ai_demand,453,120,3.775,Industrials,2025,True,A
+s0837,rest,25120,438,57.35159817351598,Consumer Discretionary,2021,True,A
+s0838,ai_other,4586,100,45.86,Industrials,2016,True,D
+s0839,ai_other,4586,100,45.86,Information Technology,2017,True,A
+s0840,competition,233,80,2.9125,Information Technology,2025,True,D
+s0841,rest,25120,438,57.35159817351598,Industrials,2017,True,E
+s0842,rest,25120,438,57.35159817351598,Real Estate,2017,True,D
+s0843,ai_demand,453,120,3.775,Information Technology,2024,True,E
+s0844,ai_other,4586,100,45.86,Information Technology,2024,True,C
+s0845,capex_dir,4002,120,33.35,Real Estate,2020,True,D
+s0846,ai_demand,453,120,3.775,Information Technology,2024,True,A
+s0847,capex_dir,4002,120,33.35,Health Care,2018,True,E
+s0848,ai_other,4586,100,45.86,Information Technology,2024,True,A
+s0849,ai_demand,453,120,3.775,Information Technology,2024,True,B
+s0850,rest,25120,438,57.35159817351598,Industrials,2018,True,A
+s0851,competition,233,80,2.9125,Consumer Staples,2015,True,C
+s0852,capex_dir,4002,120,33.35,Industrials,2021,True,C
+s0853,rest,25120,438,57.35159817351598,Financials,2015,True,A
+s0854,rest,25120,438,57.35159817351598,Consumer Staples,2015,True,D
+s0855,ai_demand,453,120,3.775,Information Technology,2025,True,A
+s0856,ai_demand,453,120,3.775,Information Technology,2023,True,E
+s0857,competition,233,80,2.9125,Information Technology,2025,True,A
+s0858,rest,25120,438,57.35159817351598,Information Technology,2023,True,A
+s0859,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,A
+s0860,capex_dir,4002,120,33.35,Communication Services,2022,True,E
+s0861,capex_dir,4002,120,33.35,Energy,2015,True,B
+s0862,rest,25120,438,57.35159817351598,Energy,2025,True,D
+s0863,ai_demand,453,120,3.775,Information Technology,2025,True,E
+s0864,rest,25120,438,57.35159817351598,Communication Services,2022,True,B
+s0865,rest,25120,438,57.35159817351598,Information Technology,2025,True,D
+s0866,competition,233,80,2.9125,Information Technology,2024,True,E
+s0867,rest,25120,438,57.35159817351598,Real Estate,2023,True,D
+s0868,ai_demand,453,120,3.775,Consumer Discretionary,2023,True,B
+s0869,rest,25120,438,57.35159817351598,Real Estate,2018,True,C
+s0870,ai_demand,453,120,3.775,Energy,2024,True,A
+s0871,rest,25120,438,57.35159817351598,Industrials,2024,True,C
+s0872,ai_demand,453,120,3.775,Information Technology,2024,True,A
+s0873,rest,25120,438,57.35159817351598,Real Estate,2020,True,A
+s0874,ai_demand,453,120,3.775,Information Technology,2024,True,E
+s0875,capex_dir,4002,120,33.35,Energy,2025,True,A
+s0876,rest,25120,438,57.35159817351598,Consumer Discretionary,2021,True,C
+s0877,capex_dir,4002,120,33.35,Industrials,2016,True,B
+s0878,capex_dir,4002,120,33.35,Consumer Discretionary,2023,True,E
+s0879,ai_other,4586,100,45.86,Information Technology,2019,True,C
+s0880,ai_demand,453,120,3.775,Information Technology,2022,True,E
+s0881,ai_other,4586,100,45.86,Information Technology,2025,True,A
+s0882,rest,25120,438,57.35159817351598,Health Care,2019,True,C
+s0883,capex_dir,4002,120,33.35,Communication Services,2024,True,E
+s0884,ai_other,4586,100,45.86,Information Technology,2021,True,A
+s0885,ai_other,4586,100,45.86,Financials,2019,True,A
+s0886,rest,25120,438,57.35159817351598,Information Technology,2025,True,C
+s0887,competition,233,80,2.9125,Consumer Staples,2019,True,E
+s0888,ai_demand,453,120,3.775,Consumer Discretionary,2024,True,C
+s0889,rest,25120,438,57.35159817351598,Materials,2020,True,A
+s0890,rest,25120,438,57.35159817351598,Energy,2020,True,C
+s0891,ai_other,4586,100,45.86,Financials,2023,True,A
+s0892,competition,233,80,2.9125,Financials,2025,True,A
+s0893,non_candidate,1979968,100,19799.68,Utilities,2015,False,C
+s0894,ai_other,4586,100,45.86,Information Technology,2019,True,D
+s0895,capex_dir,4002,120,33.35,Energy,2015,True,E
+s0896,capex_dir,4002,120,33.35,Energy,2025,True,A
+s0897,non_candidate,1979968,100,19799.68,Health Care,2019,False,E
+s0898,ai_demand,453,120,3.775,Information Technology,2025,True,D
+s0899,rest,25120,438,57.35159817351598,Information Technology,2021,True,A
+s0900,rest,25120,438,57.35159817351598,Real Estate,2024,True,A
+s0901,ai_demand,453,120,3.775,Information Technology,2025,True,D
+s0902,rest,25120,438,57.35159817351598,Utilities,2015,True,C
+s0903,rest,25120,438,57.35159817351598,Communication Services,2018,True,A
+s0904,competition,233,80,2.9125,Information Technology,2023,True,A
+s0905,ai_demand,453,120,3.775,Communication Services,2024,True,B
+s0906,capex_dir,4002,120,33.35,Energy,2017,True,E
+s0907,rest,25120,438,57.35159817351598,Industrials,2024,True,E
+s0908,capex_dir,4002,120,33.35,Energy,2017,True,B
+s0909,capex_dir,4002,120,33.35,Energy,2019,True,E
+s0910,non_candidate,1979968,100,19799.68,Consumer Staples,2018,False,C
+s0911,ai_demand,453,120,3.775,Utilities,2025,True,B
+s0912,non_candidate,1979968,100,19799.68,Utilities,2021,False,E
+s0913,rest,25120,438,57.35159817351598,Communication Services,2016,True,C
+s0914,non_candidate,1979968,100,19799.68,Financials,2023,False,B
+s0915,ai_demand,453,120,3.775,Information Technology,2025,True,C
+s0916,supply,42,42,1.0,Industrials,2021,True,E
+s0917,rest,25120,438,57.35159817351598,Energy,2016,True,B
+s0918,non_candidate,1979968,100,19799.68,Financials,2020,False,A
+s0919,rest,25120,438,57.35159817351598,Communication Services,2016,True,E
+s0920,rest,25120,438,57.35159817351598,Energy,2024,True,B
+s0921,rest,25120,438,57.35159817351598,Utilities,2016,True,C
+s0922,rest,25120,438,57.35159817351598,Materials,2025,True,D
+s0923,non_candidate,1979968,100,19799.68,Information Technology,2017,False,B
+s0924,rest,25120,438,57.35159817351598,Consumer Discretionary,2018,True,E
+s0925,ai_other,4586,100,45.86,Communication Services,2023,True,B
+s0926,rest,25120,438,57.35159817351598,Information Technology,2020,True,E
+s0927,rest,25120,438,57.35159817351598,Materials,2021,True,E
+s0928,non_candidate,1979968,100,19799.68,Health Care,2022,False,C
+s0929,non_candidate,1979968,100,19799.68,Consumer Staples,2021,False,A
+s0930,supply,42,42,1.0,Consumer Staples,2022,True,E
+s0931,ai_demand,453,120,3.775,Information Technology,2020,True,D
+s0932,ai_demand,453,120,3.775,Information Technology,2025,True,C
+s0933,rest,25120,438,57.35159817351598,Industrials,2018,True,B
+s0934,ai_demand,453,120,3.775,Industrials,2025,True,D
+s0935,rest,25120,438,57.35159817351598,Energy,2023,True,A
+s0936,ai_other,4586,100,45.86,Consumer Discretionary,2022,True,B
+s0937,capex_dir,4002,120,33.35,Consumer Staples,2015,True,B
+s0938,non_candidate,1979968,100,19799.68,Real Estate,2021,False,A
+s0939,ai_demand,453,120,3.775,Industrials,2025,True,E
+s0940,capex_dir,4002,120,33.35,Utilities,2022,True,A
+s0941,capex_dir,4002,120,33.35,Energy,2016,True,D
+s0942,rest,25120,438,57.35159817351598,Real Estate,2017,True,C
+s0943,competition,233,80,2.9125,Information Technology,2021,True,D
+s0944,capex_dir,4002,120,33.35,Communication Services,2023,True,E
+s0945,competition,233,80,2.9125,Consumer Staples,2019,True,E
+s0946,rest,25120,438,57.35159817351598,Consumer Discretionary,2023,True,A
+s0947,ai_demand,453,120,3.775,Information Technology,2024,True,A
+s0948,supply,42,42,1.0,Consumer Discretionary,2021,True,A
+s0949,rest,25120,438,57.35159817351598,Financials,2016,True,B
+s0950,non_candidate,1979968,100,19799.68,Communication Services,2025,False,E
+s0951,rest,25120,438,57.35159817351598,Consumer Discretionary,2018,True,A
+s0952,capex_dir,4002,120,33.35,Communication Services,2019,True,E
+s0953,rest,25120,438,57.35159817351598,Consumer Staples,2017,True,D
+s0954,capex_dir,4002,120,33.35,Industrials,2017,True,B
+s0955,capex_dir,4002,120,33.35,Energy,2025,True,D
+s0956,capex_dir,4002,120,33.35,Consumer Staples,2015,True,B
+s0957,non_candidate,1979968,100,19799.68,Real Estate,2016,False,D
+s0958,rest,25120,438,57.35159817351598,Communication Services,2019,True,C
+s0959,capex_dir,4002,120,33.35,Communication Services,2025,True,A
+s0960,capex_dir,4002,120,33.35,Consumer Discretionary,2017,True,C
+s0961,rest,25120,438,57.35159817351598,Real Estate,2019,True,C
+s0962,ai_other,4586,100,45.86,Information Technology,2024,True,B
+s0963,rest,25120,438,57.35159817351598,Communication Services,2023,True,D
+s0964,ai_demand,453,120,3.775,Information Technology,2021,True,D
+s0965,ai_demand,453,120,3.775,Industrials,2022,True,D
+s0966,competition,233,80,2.9125,Information Technology,2021,True,A
+s0967,rest,25120,438,57.35159817351598,Materials,2024,True,C
+s0968,ai_demand,453,120,3.775,Financials,2023,True,D
+s0969,rest,25120,438,57.35159817351598,Energy,2023,True,E
+s0970,rest,25120,438,57.35159817351598,Utilities,2020,True,D
+s0971,capex_dir,4002,120,33.35,Energy,2023,True,C
+s0972,ai_demand,453,120,3.775,Information Technology,2025,True,A
+s0973,capex_dir,4002,120,33.35,Communication Services,2022,True,E
+s0974,rest,25120,438,57.35159817351598,Industrials,2025,True,B
+s0975,ai_other,4586,100,45.86,Information Technology,2024,True,A
+s0976,non_candidate,1979968,100,19799.68,Consumer Discretionary,2021,False,B
+s0977,rest,25120,438,57.35159817351598,Energy,2017,True,A
+s0978,supply,42,42,1.0,Information Technology,2022,True,A
+s0979,rest,25120,438,57.35159817351598,Consumer Discretionary,2024,True,B
+s0980,rest,25120,438,57.35159817351598,Consumer Discretionary,2023,True,D
+s0981,rest,25120,438,57.35159817351598,Industrials,2023,True,D
+s0982,rest,25120,438,57.35159817351598,Energy,2021,True,B
+s0983,ai_demand,453,120,3.775,Industrials,2023,True,D
+s0984,rest,25120,438,57.35159817351598,Consumer Discretionary,2019,True,A
+s0985,ai_other,4586,100,45.86,Communication Services,2019,True,C
+s0986,rest,25120,438,57.35159817351598,Consumer Discretionary,2020,True,E
+s0987,ai_demand,453,120,3.775,Industrials,2025,True,A
+s0988,non_candidate,1979968,100,19799.68,Financials,2024,False,E
+s0989,non_candidate,1979968,100,19799.68,Financials,2021,False,D
+s0990,ai_other,4586,100,45.86,Information Technology,2021,True,C
+s0991,ai_other,4586,100,45.86,Information Technology,2016,True,C
+s0992,rest,25120,438,57.35159817351598,Energy,2021,True,B
+s0993,rest,25120,438,57.35159817351598,Industrials,2024,True,D
+s0994,capex_dir,4002,120,33.35,Communication Services,2015,True,C
+s0995,ai_demand,453,120,3.775,Information Technology,2024,True,C
+s0996,non_candidate,1979968,100,19799.68,Consumer Discretionary,2016,False,C
+s0997,rest,25120,438,57.35159817351598,Consumer Staples,2021,True,D
+s0998,ai_other,4586,100,45.86,Information Technology,2025,True,B
+s0999,capex_dir,4002,120,33.35,Energy,2019,True,A
