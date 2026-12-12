@@ -22,8 +22,9 @@ Walk-forward results (5 folds, 2019-2025, 1,455 test days):
     Early stopping keeps 1 tree in every fold, consistent with little learnable structure.
 
 WARNING: do not change the target construction. An earlier version used
-x.shift(-1).rolling(5).sum(), which spans t-3 ... t+1 and leaks past returns into the label;
-it produced a spurious IC of 0.061. See the leakage analysis in notebooks/cleaned/training.ipynb.
+x.shift(-1).rolling(5).sum(), which spans t-3 ... t+1 and leaks past returns into the label.
+With the current pipeline that target gives a spurious mean daily IC of 0.045
+(Newey-West t = 4.18, p < 0.001; mean fold IC 0.046) vs. 0.015 (p = 0.18) when correct.
 
 Usage (from the repository root):
     python scripts/full_model.py
