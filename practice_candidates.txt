@@ -1,0 +1,59 @@
+1,530,139 sentences outside the 1,000 and the practice set (21,962 pass the candidate filter)
+
+=== ai_demand_down: 9 matches ===
+- [WM 2021-04-27] cand=1 The decrease in capital spending was primarily driven by differences in the timing of fleet purchases and the Company s acceleration of certain capital expenditures into the fourth quarter of 2020.
+- [DVN 2023-08-01] cand=1 The decline in capital spending is driven by the drop of a temporary frac crew in the Delaware Basin and efficiency gains that accelerated completion activity into the first half of the year.
+- [PLTR 2024-11-04] cand=1 AI Demand that Won t Slow Down
+- [PLTR 2024-11-04] cand=1 We absolutely eviscerated this quarter driven by unrelenting AI demand that won t slow down.
+- [DOW 2025-10-23] cand=1 This includes a reduction in CapEx spending of billion this year as well as the accelerated delivery of our previously announced billion in targeted cost reductions by the end of 2026.
+- [CVNA 2022-11-03] cand=1 In Q4 we expect a sequential reduction in retail units sold and total GPU as the impacts of reduced used vehicle industry demand increasing benchmark interest rates higher used vehicle depreciation rates and our profitability initiatives flow through.
+- [NVDA 2019-05-16] cand=1 Despite the near term pause in demand from hyperscale customers the application of AI continues to accelerate.
+- [MRVL 2023-11-30] cand=1 The diversification of our portfolio is serving us well with strong growth from AI and cloud carrying us through a softening demand environment in other end markets.
+
+=== competition: 132 matches ===
+- [NKE 2021-06-24] cand=0 NIKE s strong results this quarter and full fiscal year demonstrate NIKE s unique competitive advantage and deep connection with consumers all over the world said John Donahoe President CEO NIKE Inc. FY21 was a pivotal year for NIKE as we brought our Consumer Direct Acceleration strategy to life across the marketplace.
+- [ENPH 2019-02-26] cand=0 These integrated systems allow installers to be more competitive through improved capital management reduced labor costs and accelerated design and installation times.
+- [FTNT 2025-11-05] cand=1 Launched the Secure AI Data Center solution the industry s first end to end framework designed specifically for AI workloads delivering high capacity connectivity and up to 69% lower energy consumption than alternative solutions.
+- [AMZN 2021-07-29] cand=0 Together AWS and Ferrari will accelerate the pace of innovation across the entire Ferrari organization including their road cars department GT Competitions the Ferrari Challenge and the Scuderia Ferrari FORMULA 1 F1 team.
+- [EPAM 2025-11-06] cand=1 We leverage AI and GenAI to deliver transformative solutions that accelerate our clients digital innovation and enhance their competitive edge.
+- [TSLA 2024-10-23] cand=0 Our cost of goods sold COGS per vehicle5 came down to its lowest level ever at In order to continue accelerating the world s transition to sustainable energy we need to make EVs affordable for everyone including making total cost of ownership per mile competitive with all forms of transportation.
+- [GPN 2025-08-06] cand=0 Further we have launched integration planning activities with an emphasis on accelerating growth enhancing our competitiveness and realizing targeted synergies all while unifying as one company under a single brand and combining the best talent from both organizations to build the industry s strongest team.
+- [CAT 2017-07-25] cand=0 During the second half of 2017 we anticipate making targeted investments in initiatives that are important to our future competitiveness including enhanced digital capabilities and accelerating technology updates to our products.
+
+=== ai_demand_up: 63 matches ===
+- [DD 2020-05-05] cand=1 Volume gains were led by Semiconductor Technologies where new technology ramps within logic and foundry coupled with robust demand for memory in servers and data centers delivered double digit growth versus the year ago period.
+- [EQIX 2023-08-02] cand=1 Exhibit 99.1 Equinix Reports Second Quarter 2023 Results Strong Demand for Digital Infrastructure as Customers Accelerate Integration of AI into their Operations and Remain Committed to Hybrid Cloud Architectures
+- [LITE 2025-08-12] cand=1 In our fiscal fourth quarter we executed exceptionally well in meeting robust demand across our portfolio of cloud products supporting AI data centers said Michael Hurlston Lumentum President and CEO.
+- [DLR 2017-02-16] cand=1 Based on strong demand for Turn Key Flex data centers the existing
+- [VRT 2023-08-02] cand=1 Albertazzi also added I am further encouraged by the growth acceleration potential which has just begun in our industry represented by data center infrastructure necessary to meet the rapidly growing demand for compute capacity driven by AI.
+- [AMD 2025-08-05] cand=1 We are seeing robust demand across our computing and AI product portfolio and are well positioned to deliver significant growth in the second half of the year driven by the ramp of our AMD Instinct MI350 series accelerators and ongoing EPYC and Ryzen processor share gains.
+- [CRH 2025-08-06] cand=1 In Building Infrastructure Solutions total revenues were 3% ahead of Q2 2024 driven by positive contributions from acquisitions and strong demand in water infrastructure and data center activity.
+- [GLW 2025-04-29] cand=1 Enterprise sales grew 106% on continued strong demand for new products for Gen AI
+
+=== capex_up: 73 matches ===
+- [COTY 2017-11-09] cand=1 Negative free cash flow of 120.3 millionwas impacted by acquisition and restructuring costs and declined from 101.8 millionfor Legacy Coty reflecting increased capital expenditures partially offset by improvements in cash from operations.
+- [STE 2020-02-10] cand=1 The decline as anticipated in free cash flow is primarily due to increased capital spending.
+- [AMGN 2022-02-07] cand=1 The Company generated billion of free cash flow in the fourth quarter of 2021 versus billion in the fourth quarter of 2020 driven by the timing of tax payments in the fourth quarter of 2020 and higher net income partially offset by increased capital expenditures.
+- [WMT 2019-11-14] cand=1 We generated free cash flow of billion for the nine months ended October 31 2019 which decreased when compared to billion for the nine months ended October 31 2018 due to the same reasons as the decline in net cash provided by operating activities as well as billion in increased capital expenditures .
+- [STE 2022-11-09] cand=1 Cash flow was limited during the fiscal 2023 period by higher working capital requirements in particular inventory as well as approximately million in increased capital spending mainly due to timing.
+- [EXPE 2019-02-07] cand=1 Free cash flow decrease d million in 2018 compared to the prior year period primarily due to increased capital expenditures related to our Seattle headquarters partly offset by higher net cash provided by operating activities.
+- [IP 2025-04-30] cand=1 Additionally first quarter of 2025 free cash flow reflects increased capital spending in line with our capital spending plan for 2025.
+- [GEHC 2023-07-25] cand=1 These items coupled with increased capital expenditures also impacted Free cash flow of 136 million which was down million year over year.
+
+=== capex_down: 288 matches ===
+- [TAP 2023-05-02] cand=1 Underlying free cash flow cash used of million for the three months ended March 31 2023 which represents a decrease in cash used of million from the prior year primarily due to higher net cash provided by operating activities and lower capital expenditures as result of the timing of capital projects.
+- [RCL 2020-05-08] cand=1 3 Reduced Capital Expenditures
+- [MSI 2018-05-03] cand=1 Cash flow for the quarter was down due to a million debt funded U.S. pension contribution higher cash tax payments higher incentive payments and a million collection of a legal judgment in the prior year offset by lower capital expenditures associated with the companys ERP implementation in the prior year.
+- [EXE 2020-02-26] cand=1 Reducing Capital Expenditure Budget by Approximately 30% Maintaining Relatively Flat Oil Production and Decreasing Gas Production Year Over Year
+- [XYL 2020-07-30] cand=1 Xylem ended the quarter with million of operating cash flow and million of free cash flow more than doubling from the prior year driven by strong working capital performance and reduced capital spending.
+- [ALB 2019-08-07] cand=1 The recently announced amendments to our transaction with Mineral Resources Limited and our decision to delay indefinitely certain lithium expansion projects will allow us to reduce capital expenditures significantly while still meeting the commitments we have made to our customers.
+- [ALB 2020-05-06] cand=1 3 In order to preserve cash and align with the current economic environment we are accelerating our previously announced cost savings initiatives implementing short term cash management tactics and delaying capital expenditures.
+- [EQT 2019-10-31] cand=1 The team has made significant progress and the execution of our planned initiatives is expected to reduce capital expenditures by approximately million in 2020 as compared to prior full year 2019 guidance.
+
+=== supply_limited: 0 matches ===
+
+=== two_topics: 4 matches ===
+- [GE 2024-07-23] cand=0 Culp continued We are accelerating our actions and leveraging FLIGHT DECK to unlock supply constraints and fully meet customer demand.  (matches: ai_demand_up + supply_limited?)
+- [CVNA 2021-02-25] cand=0 In FY 2021 we expect to accelerate growth in retail units sold and with demand for our offering currently outpacing our supply chain capacity we expect the level of growth and timing of sales to be governed primarily by the speed at which we scale our production.  (matches: ai_demand_up + supply_limited?)
+- [AIV 2024-05-08] cand=0 Demand for rental housing continues to outpace supply in the vast majority of Aimco s markets investment activity focused on multifamily assets has accelerated in recent months and our regional development teams are executing well.  (matches: ai_demand_up + supply_limited?)
+- [BALL 2021-05-06] cand=0 Packaging mix shift to sustainable aluminum cans for traditional and non traditional beverages continues to accelerate and demand is outstripping supply.  (matches: ai_demand_up + supply_limited?)
