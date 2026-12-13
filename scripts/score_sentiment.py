@@ -29,7 +29,7 @@ PANEL_PATH = 'outputs/v3/data/features_df.csv'   # daily panel with Date and Tic
 NEWS_CACHE = 'data/news_cache_eodhd'
 SENT_CACHE = 'outputs/v3/sentiment_cache'
 OUTPUT_PATH = 'outputs/v3/data/sentiment_df.csv'
-START, END = '2019-01-01', '2026-12-31'
+START, END = '2021-01-01', '2026-12-31'
 
 MAX_SYMBOLS = 3      # drop articles tagged with more tickers (tangential mentions)
 BATCH_SIZE = 64

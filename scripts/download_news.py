@@ -19,7 +19,7 @@ import requests
 # ---------------------------------------------------------------- settings
 PANEL_PATH = 'outputs/v3/data/features_df.csv'   # daily panel with Date and Ticker columns
 CACHE_DIR = 'data/news_cache_eodhd'
-START, END = '2019-01-01', '2026-12-31'
+START, END = '2021-01-01', '2026-12-31'
 
 NEWS_URL = 'https://eodhd.com/api/news'
 PAGE_SIZE = 1000          # articles per request
