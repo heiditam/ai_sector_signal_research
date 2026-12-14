@@ -11,3 +11,4 @@ data/fnspid/nasdaq_exteral_data.csv
 outputs/v3/data/
 outputs/v3/filing_text/
 outputs/v3/sealed/*_2026.csvdata/news_cache_eodhd/
+data/news_cache_eodhd/
