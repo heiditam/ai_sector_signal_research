@@ -6,7 +6,7 @@ Input JSONL, one object per line:
 
 Environment variables:
   OPENAI_API_KEY       required for gpt-5.4-mini
-  ANTHROPIC_API_KEY    required for claude-haiku-5-5
+  DEEPSEEK_API_KEY    required for DeepSeek API
 
 Outputs a JSONL with item-level predictions and a JSON summary. This script
 scores the supplied labels; it does not tune prompts, thresholds, or models.
@@ -25,8 +25,9 @@ from pathlib import Path
 from typing import Any
 
 PROMPT_VERSION = "extraction-comparison-v1"
-OPENAI_MODEL = "gpt-5.4-mini"
-ANTHROPIC_MODEL = "claude-haiku-5-5"
+OPENAI_MODEL = "gpt-6-luna"
+DEEPSEEK_MODEL = "deepseek-flash"
+DEEPSEEK_BASE_URL = "https://api.deepseek.com"
 LABELS = ("entailment", "neutral", "contradiction")
 SYSTEM_PROMPT = """You classify the relationship between a supplied SEC 8-K Item 2.02 earnings-release sentence and a supplied hypothesis. Use only the sentence and hypothesis. Do not use outside knowledge, company familiarity, or assumptions about what likely happened.
 
@@ -66,18 +67,17 @@ def classify_openai(client: Any, sentence: str, hypothesis: str) -> str:
     return parse_label(response.choices[0].message.content or "")
 
 
-def classify_anthropic(client: Any, sentence: str, hypothesis: str) -> str:
-    response = client.messages.create(
-        model=ANTHROPIC_MODEL,
-        max_tokens=100,
+def classify_deepseek(client: Any, sentence: str, hypothesis: str) -> str:
+    response = client.chat.completions.create(
+        model=DEEPSEEK_MODEL,
         temperature=0,
-        system=SYSTEM_PROMPT,
+        response_format={"type": "json_object"},
         messages=[
-            {"role": "user", "content": f"Sentence:\n{sentence}\n\nHypothesis:\n{hypothesis}"}
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "user", "content": f"Sentence:\n{sentence}\n\nHypothesis:\n{hypothesis}"},
         ],
     )
-    text = "".join(block.text for block in response.content if getattr(block, "type", None) == "text")
-    return parse_label(text)
+    return parse_label(response.choices[0].message.content or "")
 
 
 def load_items(path: Path) -> list[dict[str, Any]]:
@@ -152,23 +152,22 @@ def main() -> int:
     parser.add_argument("--pause-seconds", type=float, default=0.0, help="Optional delay between items")
     args = parser.parse_args()
 
-    if not os.getenv("OPENAI_API_KEY") or not os.getenv("ANTHROPIC_API_KEY"):
-        parser.error("Set OPENAI_API_KEY and ANTHROPIC_API_KEY before running")
+    if not os.getenv("OPENAI_API_KEY") or not os.getenv("DEEPSEEK_API_KEY"):
+        parser.error("Set OPENAI_API_KEY and DEEPSEEK_API_KEY before running")
 
     try:
         from openai import OpenAI
-        from anthropic import Anthropic
     except ImportError as exc:
-        parser.error("Install dependencies first: python -m pip install openai anthropic")
+        parser.error("Install dependency first: python -m pip install openai")
         raise exc
 
     items = load_items(args.input)
     openai_client = OpenAI()
-    anthropic_client = Anthropic()
+    deepseek_client = OpenAI(api_key=os.environ["DEEPSEEK_API_KEY"], base_url=DEEPSEEK_BASE_URL)
     timestamp = datetime.now(timezone.utc).isoformat()
     golds: list[str] = []
     openai_preds: list[str] = []
-    anthropic_preds: list[str] = []
+    deepseek_preds: list[str] = []
     args.predictions.parent.mkdir(parents=True, exist_ok=True)
     args.summary.parent.mkdir(parents=True, exist_ok=True)
 
@@ -176,16 +175,16 @@ def main() -> int:
         for index, item in enumerate(items, start=1):
             # One call per model per item; no retries that could silently change the run.
             pred_openai = classify_openai(openai_client, item["sentence"], item["hypothesis"])
-            pred_anthropic = classify_anthropic(anthropic_client, item["sentence"], item["hypothesis"])
+            pred_deepseek = classify_deepseek(deepseek_client, item["sentence"], item["hypothesis"])
             result = {
                 "item_id": item["item_id"],
                 "gold_label": item["gold_label"],
                 "openai_model": OPENAI_MODEL,
                 "openai_label": pred_openai,
                 "openai_correct": pred_openai == item["gold_label"],
-                "anthropic_model": ANTHROPIC_MODEL,
-                "anthropic_label": pred_anthropic,
-                "anthropic_correct": pred_anthropic == item["gold_label"],
+                "deepseek_model": DEEPSEEK_MODEL,
+                "deepseek_label": pred_deepseek,
+                "deepseek_correct": pred_deepseek == item["gold_label"],
                 "prompt_version": PROMPT_VERSION,
                 "temperature": 0,
                 "timestamp_utc": timestamp,
@@ -194,7 +193,7 @@ def main() -> int:
             output.flush()
             golds.append(item["gold_label"])
             openai_preds.append(pred_openai)
-            anthropic_preds.append(pred_anthropic)
+            deepseek_preds.append(pred_deepseek)
             print(f"Scored {index}/{len(items)}: {item['item_id']}", file=sys.stderr)
             if args.pause_seconds > 0 and index < len(items):
                 time.sleep(args.pause_seconds)
@@ -202,19 +201,20 @@ def main() -> int:
     summary = {
         "run_timestamp_utc": timestamp,
         "prompt_version": PROMPT_VERSION,
-        "models": {"openai": OPENAI_MODEL, "anthropic": ANTHROPIC_MODEL},
+        "models": {"openai": OPENAI_MODEL, "deepseek": DEEPSEEK_MODEL},
+        "deepseek_base_url": DEEPSEEK_BASE_URL,
         "temperature": 0,
         "input_file": str(args.input.resolve()),
         "predictions_file": str(args.predictions.resolve()),
         "metrics": {
             "openai": metrics(golds, openai_preds),
-            "anthropic": metrics(golds, anthropic_preds),
+            "deepseek": metrics(golds, deepseek_preds),
         },
         "paired_correctness": {
-            "both_correct": sum(a == g and b == g for g, a, b in zip(golds, openai_preds, anthropic_preds)),
-            "openai_only_correct": sum(a == g and b != g for g, a, b in zip(golds, openai_preds, anthropic_preds)),
-            "anthropic_only_correct": sum(a != g and b == g for g, a, b in zip(golds, openai_preds, anthropic_preds)),
-            "both_wrong": sum(a != g and b != g for g, a, b in zip(golds, openai_preds, anthropic_preds)),
+            "both_correct": sum(a == g and b == g for g, a, b in zip(golds, openai_preds, deepseek_preds)),
+            "openai_only_correct": sum(a == g and b != g for g, a, b in zip(golds, openai_preds, deepseek_preds)),
+            "deepseek_only_correct": sum(a != g and b == g for g, a, b in zip(golds, openai_preds, deepseek_preds)),
+            "both_wrong": sum(a != g and b != g for g, a, b in zip(golds, openai_preds, deepseek_preds)),
         },
         "nli_threshold": 0.8,
         "note": "NLI threshold is recorded as a separate protocol setting; this script does not run NLI or use the threshold.",

@@ -1,0 +1,1201 @@
+pair_id,ai_label,ai_reason
+s0000__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0000__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0000__capex_up,contradiction,States capital expenditures decreased 5.0%.
+s0000__capex_down,entailment,States capital expenditures decreased 5.0%.
+s0000__competition,neutral,Does not state that competition is affecting the company.
+s0000__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0001__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0001__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0001__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0001__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0001__competition,neutral,Does not state that competition is affecting the company.
+s0001__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0005__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0005__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0005__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0005__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0005__competition,neutral,Does not state that competition is affecting the company.
+s0005__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0006__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0006__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0006__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0006__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0006__competition,neutral,Does not state that competition is affecting the company.
+s0006__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0015__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0015__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0015__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0015__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0015__competition,neutral,Does not state that competition is affecting the company.
+s0015__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0016__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0016__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0016__capex_up,contradiction,Table shows capital expenditures fell from 43 in 2020 to 33 in 2021.
+s0016__capex_down,entailment,Table shows capital expenditures fell from 43 in 2020 to 33 in 2021.
+s0016__competition,neutral,Does not state that competition is affecting the company.
+s0016__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0018__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0018__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0018__capex_up,contradiction,Table shows capital expenditures decreased from 436 to 396 (3M) and 895 to 666 (6M).
+s0018__capex_down,entailment,Table shows capital expenditures decreased from 436 to 396 (3M) and 895 to 666 (6M).
+s0018__competition,neutral,Does not state that competition is affecting the company.
+s0018__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0023__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0023__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0023__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0023__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0023__competition,neutral,Does not state that competition is affecting the company.
+s0023__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0026__ai_demand_up,entailment,States increasing demand for infrastructure to support AI deployment.
+s0026__ai_demand_down,contradiction,States increasing demand for AI-supporting infrastructure.
+s0026__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0026__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0026__competition,neutral,Does not state that competition is affecting the company.
+s0026__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0039__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0039__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0039__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0039__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0039__competition,neutral,Does not state that competition is affecting the company.
+s0039__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0042__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0042__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0042__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0042__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0042__competition,neutral,Does not state that competition is affecting the company.
+s0042__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0051__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0051__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0051__capex_up,entailment,Table shows net capital expenditure increased from 228.0 in 2018 to 247.5 in 2019.
+s0051__capex_down,contradiction,Table shows net capital expenditure increased from 228.0 in 2018 to 247.5 in 2019.
+s0051__competition,neutral,Does not state that competition is affecting the company.
+s0051__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0052__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0052__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0052__capex_up,contradiction,"Table shows capital expenditures decreased from 3,142 in 2022 to 2,595 in 2023."
+s0052__capex_down,entailment,"Table shows capital expenditures decreased from 3,142 in 2022 to 2,595 in 2023."
+s0052__competition,neutral,Does not state that competition is affecting the company.
+s0052__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0056__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0056__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0056__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0056__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0056__competition,neutral,Does not state that competition is affecting the company.
+s0056__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0057__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0057__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0057__capex_up,entailment,States higher capital expenditures.
+s0057__capex_down,contradiction,States higher capital expenditures.
+s0057__competition,neutral,Does not state that competition is affecting the company.
+s0057__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0074__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0074__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0074__capex_up,entailment,States the company accelerated its capital investment.
+s0074__capex_down,contradiction,States the company accelerated its capital investment.
+s0074__competition,neutral,Does not state that competition is affecting the company.
+s0074__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0082__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0082__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0082__capex_up,entailment,Table shows combined net CapEx rose from 508 in 2014 to 650 in 2015.
+s0082__capex_down,contradiction,Table shows combined net CapEx rose from 508 in 2014 to 650 in 2015.
+s0082__competition,neutral,Does not state that competition is affecting the company.
+s0082__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0088__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0088__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0088__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0088__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0088__competition,neutral,Does not state that competition is affecting the company.
+s0088__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0091__ai_demand_up,entailment,States AI/HPC protocols propelled 28% growth with significant expansions.
+s0091__ai_demand_down,contradiction,States AI/HPC protocols propelled 28% growth and expansions.
+s0091__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0091__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0091__competition,entailment,Mentions competitive displacements at top-tier customers.
+s0091__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0092__ai_demand_up,entailment,States AI is a robust opportunity with no signs of slowing down.
+s0092__ai_demand_down,contradiction,States AI is a robust opportunity with no signs of slowing down.
+s0092__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0092__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0092__competition,neutral,Does not state that competition is affecting the company.
+s0092__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0101__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0101__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0101__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0101__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0101__competition,neutral,Does not state that competition is affecting the company.
+s0101__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0103__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0103__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0103__capex_up,neutral,Unclear whether capital expenditures declined or caused a decline in another metric.
+s0103__capex_down,neutral,Unclear whether capital expenditures declined or caused a decline in another metric.
+s0103__competition,neutral,Does not state that competition is affecting the company.
+s0103__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0108__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0108__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0108__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0108__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0108__competition,neutral,Does not state that competition is affecting the company.
+s0108__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0113__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0113__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0113__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0113__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0113__competition,neutral,Does not state that competition is affecting the company.
+s0113__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0118__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0118__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0118__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0118__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0118__competition,neutral,Does not state that competition is affecting the company.
+s0118__supply_limited,contradiction,States an improved supply chain environment.
+s0121__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0121__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0121__capex_up,contradiction,Table shows capital expenditures decreased across both periods.
+s0121__capex_down,entailment,Table shows capital expenditures decreased across both periods.
+s0121__competition,neutral,Does not state that competition is affecting the company.
+s0121__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0123__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0123__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0123__capex_up,entailment,States higher cash paid for capital expenditures.
+s0123__capex_down,contradiction,States higher cash paid for capital expenditures.
+s0123__competition,neutral,Does not state that competition is affecting the company.
+s0123__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0127__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0127__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0127__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0127__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0127__competition,neutral,Does not state that competition is affecting the company.
+s0127__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0132__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0132__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0132__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0132__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0132__competition,neutral,Does not state that competition is affecting the company.
+s0132__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0134__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0134__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0134__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0134__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0134__competition,neutral,Does not state that competition is affecting the company.
+s0134__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0141__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0141__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0141__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0141__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0141__competition,neutral,Does not state that competition is affecting the company.
+s0141__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0145__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0145__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0145__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0145__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0145__competition,neutral,Does not state that competition is affecting the company.
+s0145__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0148__ai_demand_up,entailment,States the industry drive for advanced compute and AI is gaining momentum.
+s0148__ai_demand_down,contradiction,States the drive for AI is gaining momentum.
+s0148__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0148__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0148__competition,neutral,Does not state that competition is affecting the company.
+s0148__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0151__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0151__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0151__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0151__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0151__competition,neutral,Does not state that competition is affecting the company.
+s0151__supply_limited,entailment,States projects were delayed due to supply chain constraints.
+s0159__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0159__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0159__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0159__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0159__competition,neutral,Does not state that competition is affecting the company.
+s0159__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0162__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0162__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0162__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0162__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0162__competition,neutral,Does not state that competition is affecting the company.
+s0162__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0164__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0164__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0164__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0164__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0164__competition,neutral,Does not state that competition is affecting the company.
+s0164__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0172__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0172__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0172__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0172__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0172__competition,neutral,Does not state that competition is affecting the company.
+s0172__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0173__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0173__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0173__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0173__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0173__competition,neutral,Does not state that competition is affecting the company.
+s0173__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0174__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0174__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0174__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0174__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0174__competition,neutral,Does not state that competition is affecting the company.
+s0174__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0179__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0179__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0179__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0179__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0179__competition,neutral,Does not state that competition is affecting the company.
+s0179__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0183__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0183__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0183__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0183__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0183__competition,neutral,Does not state that competition is affecting the company.
+s0183__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0187__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0187__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0187__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0187__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0187__competition,neutral,Does not state that competition is affecting the company.
+s0187__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0198__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0198__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0198__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0198__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0198__competition,neutral,Does not state that competition is affecting the company.
+s0198__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0199__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0199__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0199__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0199__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0199__competition,neutral,Does not state that competition is affecting the company.
+s0199__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0203__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0203__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0203__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0203__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0203__competition,neutral,Does not state that competition is affecting the company.
+s0203__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0211__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0211__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0211__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0211__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0211__competition,neutral,Does not state that competition is affecting the company.
+s0211__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0212__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0212__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0212__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0212__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0212__competition,neutral,Does not state that competition is affecting the company.
+s0212__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0220__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0220__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0220__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0220__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0220__competition,neutral,Does not state that competition is affecting the company.
+s0220__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0232__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0232__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0232__capex_up,contradiction,States capital spending was down 22 percent.
+s0232__capex_down,entailment,States capital spending was down 22 percent.
+s0232__competition,neutral,Does not state that competition is affecting the company.
+s0232__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0233__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0233__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0233__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0233__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0233__competition,neutral,Does not state that competition is affecting the company.
+s0233__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0236__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0236__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0236__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0236__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0236__competition,neutral,Does not state that competition is affecting the company.
+s0236__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0237__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0237__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0237__capex_up,contradiction,States full-year 2023 capital expenditures expectation was lowered.
+s0237__capex_down,entailment,States full-year 2023 capital expenditures expectation was lowered.
+s0237__competition,neutral,Does not state that competition is affecting the company.
+s0237__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0239__ai_demand_up,entailment,States investments are surging with breakthroughs in physical AI.
+s0239__ai_demand_down,contradiction,States investments are surging with breakthroughs in physical AI.
+s0239__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0239__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0239__competition,neutral,Does not state that competition is affecting the company.
+s0239__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0242__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0242__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0242__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0242__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0242__competition,neutral,Does not state that competition is affecting the company.
+s0242__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0246__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0246__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0246__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0246__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0246__competition,neutral,Does not state that competition is affecting the company.
+s0246__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0250__ai_demand_up,entailment,States record orders reflecting strong demand including from an AI infrastructure customer.
+s0250__ai_demand_down,contradiction,States record orders and strong demand including from an AI infrastructure customer.
+s0250__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0250__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0250__competition,neutral,Does not state that competition is affecting the company.
+s0250__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0251__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0251__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0251__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0251__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0251__competition,neutral,Does not state that competition is affecting the company.
+s0251__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0253__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0253__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0253__capex_up,contradiction,States capital expenditures were down from 2019.
+s0253__capex_down,entailment,States capital expenditures were down from 2019.
+s0253__competition,neutral,Does not state that competition is affecting the company.
+s0253__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0258__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0258__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0258__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0258__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0258__competition,neutral,Does not state that competition is affecting the company.
+s0258__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0262__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0262__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0262__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0262__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0262__competition,neutral,Does not state that competition is affecting the company.
+s0262__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0268__ai_demand_up,entailment,States demand for hybrid cloud and AI drove growth.
+s0268__ai_demand_down,contradiction,States demand for AI drove growth.
+s0268__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0268__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0268__competition,neutral,Does not state that competition is affecting the company.
+s0268__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0273__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0273__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0273__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0273__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0273__competition,neutral,Does not state that competition is affecting the company.
+s0273__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0275__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0275__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0275__capex_up,entailment,States higher capital expenditures.
+s0275__capex_down,contradiction,States higher capital expenditures.
+s0275__competition,neutral,Does not state that competition is affecting the company.
+s0275__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0281__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0281__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0281__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0281__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0281__competition,neutral,Does not state that competition is affecting the company.
+s0281__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0284__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0284__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0284__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0284__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0284__competition,neutral,Does not state that competition is affecting the company.
+s0284__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0290__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0290__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0290__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0290__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0290__competition,entailment,Compares the company against peers in navigating shifting market dynamics.
+s0290__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0303__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0303__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0303__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0303__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0303__competition,neutral,Does not state that competition is affecting the company.
+s0303__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0305__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0305__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0305__capex_up,entailment,States the updated outlook includes increased capital spending.
+s0305__capex_down,contradiction,States the updated outlook includes increased capital spending.
+s0305__competition,neutral,Does not state that competition is affecting the company.
+s0305__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0310__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0310__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0310__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0310__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0310__competition,neutral,Does not state that competition is affecting the company.
+s0310__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0313__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0313__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0313__capex_up,entailment,States higher development capital expenditures.
+s0313__capex_down,contradiction,States higher development capital expenditures.
+s0313__competition,neutral,Does not state that competition is affecting the company.
+s0313__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0317__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0317__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0317__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0317__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0317__competition,neutral,Does not state that competition is affecting the company.
+s0317__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0325__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0325__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0325__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0325__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0325__competition,neutral,Does not state that competition is affecting the company.
+s0325__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0330__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0330__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0330__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0330__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0330__competition,neutral,Does not state that competition is affecting the company.
+s0330__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0337__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0337__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0337__capex_up,entailment,Table shows capital expenditures increased from 51 in Q1 2016 to 62 in Q1 2017.
+s0337__capex_down,contradiction,Table shows capital expenditures increased from 51 in Q1 2016 to 62 in Q1 2017.
+s0337__competition,neutral,Does not state that competition is affecting the company.
+s0337__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0349__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0349__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0349__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0349__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0349__competition,neutral,Does not state that competition is affecting the company.
+s0349__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0354__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0354__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0354__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0354__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0354__competition,neutral,Does not state that competition is affecting the company.
+s0354__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0360__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0360__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0360__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0360__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0360__competition,neutral,Does not state that competition is affecting the company.
+s0360__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0366__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0366__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0366__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0366__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0366__competition,entailment,States the products compete on performance and price in the AI market.
+s0366__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0367__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0367__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0367__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0367__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0367__competition,neutral,Does not state that competition is affecting the company.
+s0367__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0372__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0372__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0372__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0372__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0372__competition,neutral,Does not state that competition is affecting the company.
+s0372__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0379__ai_demand_up,entailment,States incredible growth of computing demand for AI.
+s0379__ai_demand_down,contradiction,States incredible growth of computing demand for AI.
+s0379__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0379__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0379__competition,neutral,Does not state that competition is affecting the company.
+s0379__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0384__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0384__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0384__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0384__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0384__competition,entailment,Directly compares the product against the leading competitor.
+s0384__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0396__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0396__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0396__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0396__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0396__competition,neutral,Does not state that competition is affecting the company.
+s0396__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0398__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0398__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0398__capex_up,entailment,Table shows capital expenditures increased from 2.8 to 4.1 (3M) and 7.2 to 7.7 (6M).
+s0398__capex_down,contradiction,Table shows capital expenditures increased across both periods.
+s0398__competition,neutral,Does not state that competition is affecting the company.
+s0398__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0408__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0408__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0408__capex_up,entailment,Table shows capital expenditures increased from 459 in 2023 to 528 in 2024.
+s0408__capex_down,contradiction,Table shows capital expenditures increased from 459 in 2023 to 528 in 2024.
+s0408__competition,neutral,Does not state that competition is affecting the company.
+s0408__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0427__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0427__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0427__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0427__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0427__competition,neutral,Does not state that competition is affecting the company.
+s0427__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0431__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0431__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0431__capex_up,entailment,"Table shows trailing 12-month capital expenditures increased 74% from 603 to 1,052."
+s0431__capex_down,contradiction,Table shows trailing 12-month capital expenditures increased 74%.
+s0431__competition,neutral,Does not state that competition is affecting the company.
+s0431__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0437__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0437__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0437__capex_up,contradiction,Table shows capital expenditure guidance decreased from 7 to 2.
+s0437__capex_down,entailment,Table shows capital expenditure guidance decreased from 7 to 2.
+s0437__competition,neutral,Does not state that competition is affecting the company.
+s0437__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0439__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0439__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0439__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0439__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0439__competition,neutral,Does not state that competition is affecting the company.
+s0439__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0443__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0443__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0443__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0443__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0443__competition,neutral,Does not state that competition is affecting the company.
+s0443__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0451__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0451__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0451__capex_up,entailment,Table shows capital expenditures increased from 18.4 to 21.0 (3M) and 37.1 to 45.8 (6M).
+s0451__capex_down,contradiction,Table shows capital expenditures increased in both periods.
+s0451__competition,neutral,Does not state that competition is affecting the company.
+s0451__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0461__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0461__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0461__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0461__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0461__competition,neutral,Does not state that competition is affecting the company.
+s0461__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0466__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0466__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0466__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0466__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0466__competition,neutral,Does not state that competition is affecting the company.
+s0466__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0468__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0468__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0468__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0468__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0468__competition,neutral,Does not state that competition is affecting the company.
+s0468__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0472__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0472__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0472__capex_up,entailment,Table shows capital expenditures increased from 0.1 to 0.5 (3M) and 0.1 to 0.6 (6M).
+s0472__capex_down,contradiction,Table shows capital expenditures increased in both periods.
+s0472__competition,neutral,Does not state that competition is affecting the company.
+s0472__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0474__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0474__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0474__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0474__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0474__competition,neutral,Does not state that competition is affecting the company.
+s0474__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0479__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0479__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0479__capex_up,contradiction,"Table shows capital expenditures declined from 92,387 to 89,276."
+s0479__capex_down,entailment,"Table shows capital expenditures declined from 92,387 to 89,276."
+s0479__competition,neutral,Does not state that competition is affecting the company.
+s0479__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0484__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0484__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0484__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0484__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0484__competition,neutral,Does not state that competition is affecting the company.
+s0484__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0495__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0495__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0495__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0495__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0495__competition,neutral,Does not state that competition is affecting the company.
+s0495__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0496__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0496__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0496__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0496__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0496__competition,neutral,Does not state that competition is affecting the company.
+s0496__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0501__ai_demand_up,entailment,States growth was driven by client demand for hybrid cloud and AI offerings.
+s0501__ai_demand_down,contradiction,States client demand for AI offerings drove growth.
+s0501__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0501__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0501__competition,neutral,Does not state that competition is affecting the company.
+s0501__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0504__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0504__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0504__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0504__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0504__competition,neutral,Does not state that competition is affecting the company.
+s0504__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0506__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0506__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0506__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0506__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0506__competition,neutral,Does not state that competition is affecting the company.
+s0506__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0507__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0507__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0507__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0507__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0507__competition,entailment,Lists competitive factors including pricing pressures and new competitors as risks.
+s0507__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0510__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0510__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0510__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0510__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0510__competition,neutral,Does not state that competition is affecting the company.
+s0510__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0517__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0517__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0517__capex_up,entailment,Table shows capital expenditures and software purchases increased from 20.2 to 23.9.
+s0517__capex_down,contradiction,Table shows capital expenditures and software purchases increased from 20.2 to 23.9.
+s0517__competition,neutral,Does not state that competition is affecting the company.
+s0517__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0523__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0523__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0523__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0523__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0523__competition,neutral,Does not state that competition is affecting the company.
+s0523__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0528__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0528__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0528__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0528__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0528__competition,neutral,Does not state that competition is affecting the company.
+s0528__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0533__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0533__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0533__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0533__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0533__competition,neutral,Does not state that competition is affecting the company.
+s0533__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0540__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0540__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0540__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0540__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0540__competition,neutral,Does not state that competition is affecting the company.
+s0540__supply_limited,entailment,States the semiconductor chip shortage reduced sales and EPS.
+s0542__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0542__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0542__capex_up,contradiction,Table shows total capital expenditures decreased from 208 in Q1 2016 to 198 in Q1 2017.
+s0542__capex_down,entailment,Table shows total capital expenditures decreased from 208 in Q1 2016 to 198 in Q1 2017.
+s0542__competition,neutral,Does not state that competition is affecting the company.
+s0542__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0549__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0549__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0549__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0549__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0549__competition,neutral,Does not state that competition is affecting the company.
+s0549__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0551__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0551__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0551__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0551__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0551__competition,neutral,Does not state that competition is affecting the company.
+s0551__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0553__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0553__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0553__capex_up,entailment,States full-year 2014 capital expenditures increased from the prior year.
+s0553__capex_down,contradiction,States full-year 2014 capital expenditures increased from the prior year.
+s0553__competition,neutral,Does not state that competition is affecting the company.
+s0553__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0562__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0562__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0562__capex_up,entailment,"Table shows trailing 12-month capital expenditures increased 63% from 695 to 1,131."
+s0562__capex_down,contradiction,Table shows trailing 12-month capital expenditures increased 63%.
+s0562__competition,neutral,Does not state that competition is affecting the company.
+s0562__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0573__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0573__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0573__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0573__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0573__competition,neutral,Does not state that competition is affecting the company.
+s0573__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0577__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0577__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0577__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0577__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0577__competition,neutral,Does not state that competition is affecting the company.
+s0577__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0578__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0578__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0578__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0578__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0578__competition,neutral,Does not state that competition is affecting the company.
+s0578__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0585__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0585__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0585__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0585__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0585__competition,neutral,Does not state that competition is affecting the company.
+s0585__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0587__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0587__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0587__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0587__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0587__competition,neutral,Does not state that competition is affecting the company.
+s0587__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0588__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0588__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0588__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0588__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0588__competition,neutral,Does not state that competition is affecting the company.
+s0588__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0590__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0590__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0590__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0590__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0590__competition,neutral,Does not state that competition is affecting the company.
+s0590__supply_limited,entailment,States the company faced ongoing GPU supply constraints.
+s0593__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0593__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0593__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0593__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0593__competition,neutral,Does not state that competition is affecting the company.
+s0593__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0595__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0595__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0595__capex_up,contradiction,Table shows capital expenditures decreased from 18.2 to 14.6 (3M) and 34.5 to 29.9 (6M).
+s0595__capex_down,entailment,Table shows capital expenditures decreased in both periods.
+s0595__competition,neutral,Does not state that competition is affecting the company.
+s0595__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0597__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0597__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0597__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0597__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0597__competition,neutral,Does not state that competition is affecting the company.
+s0597__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0598__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0598__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0598__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0598__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0598__competition,neutral,Does not state that competition is affecting the company.
+s0598__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0603__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0603__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0603__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0603__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0603__competition,neutral,Does not state that competition is affecting the company.
+s0603__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0606__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0606__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0606__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0606__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0606__competition,neutral,Does not state that competition is affecting the company.
+s0606__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0607__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0607__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0607__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0607__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0607__competition,neutral,Does not state that competition is affecting the company.
+s0607__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0611__ai_demand_up,entailment,Explicitly states growing demand for AI SKUs.
+s0611__ai_demand_down,contradiction,Explicitly states growing demand for AI SKUs.
+s0611__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0611__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0611__competition,neutral,Does not state that competition is affecting the company.
+s0611__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0612__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0612__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0612__capex_up,contradiction,Table shows capital expenditures decreased from 46 to 37.
+s0612__capex_down,entailment,Table shows capital expenditures decreased from 46 to 37.
+s0612__competition,neutral,Does not state that competition is affecting the company.
+s0612__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0616__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0616__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0616__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0616__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0616__competition,neutral,Does not state that competition is affecting the company.
+s0616__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0621__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0621__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0621__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0621__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0621__competition,neutral,Does not state that competition is affecting the company.
+s0621__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0647__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0647__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0647__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0647__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0647__competition,neutral,Does not state that competition is affecting the company.
+s0647__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0654__ai_demand_up,entailment,Explicitly states increasing demand for artificial intelligence.
+s0654__ai_demand_down,contradiction,Explicitly states increasing demand for artificial intelligence.
+s0654__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0654__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0654__competition,neutral,Does not state that competition is affecting the company.
+s0654__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0687__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0687__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0687__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0687__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0687__competition,neutral,Does not state that competition is affecting the company.
+s0687__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0689__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0689__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0689__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0689__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0689__competition,neutral,Does not state that competition is affecting the company.
+s0689__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0692__ai_demand_up,entailment,Explicitly states growing demand for cloud and AI services.
+s0692__ai_demand_down,contradiction,Explicitly states growing demand for cloud and AI services.
+s0692__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0692__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0692__competition,neutral,Does not state that competition is affecting the company.
+s0692__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0695__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0695__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0695__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0695__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0695__competition,neutral,Does not state that competition is affecting the company.
+s0695__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0698__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0698__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0698__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0698__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0698__competition,neutral,Does not state that competition is affecting the company.
+s0698__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0705__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0705__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0705__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0705__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0705__competition,neutral,Does not state that competition is affecting the company.
+s0705__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0711__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0711__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0711__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0711__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0711__competition,neutral,Does not state that competition is affecting the company.
+s0711__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0713__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0713__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0713__capex_up,entailment,Table shows capital expenditures increased from 508 in 2023 to 543 in 2024.
+s0713__capex_down,contradiction,Table shows capital expenditures increased from 508 in 2023 to 543 in 2024.
+s0713__competition,neutral,Does not state that competition is affecting the company.
+s0713__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0720__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0720__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0720__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0720__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0720__competition,neutral,Does not state that competition is affecting the company.
+s0720__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0723__ai_demand_up,entailment,States strength in AI-driven demand across multiple segments.
+s0723__ai_demand_down,contradiction,States strength in AI-driven demand.
+s0723__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0723__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0723__competition,neutral,Does not state that competition is affecting the company.
+s0723__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0725__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0725__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0725__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0725__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0725__competition,neutral,Does not state that competition is affecting the company.
+s0725__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0730__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0730__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0730__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0730__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0730__competition,neutral,Does not state that competition is affecting the company.
+s0730__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0745__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0745__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0745__capex_up,contradiction,States the company is lowering capital expenditure guidance.
+s0745__capex_down,entailment,States the company is lowering capital expenditure guidance.
+s0745__competition,neutral,Does not state that competition is affecting the company.
+s0745__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0746__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0746__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0746__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0746__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0746__competition,neutral,Does not state that competition is affecting the company.
+s0746__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0750__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0750__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0750__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0750__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0750__competition,neutral,Does not state that competition is affecting the company.
+s0750__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0753__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0753__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0753__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0753__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0753__competition,neutral,Does not state that competition is affecting the company.
+s0753__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0754__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0754__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0754__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0754__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0754__competition,neutral,Does not state that competition is affecting the company.
+s0754__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0758__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0758__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0758__capex_up,entailment,States capital expenditures increased 0.8%.
+s0758__capex_down,contradiction,States capital expenditures increased 0.8%.
+s0758__competition,neutral,Does not state that competition is affecting the company.
+s0758__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0782__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0782__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0782__capex_up,contradiction,States an expectation of lower capital investment.
+s0782__capex_down,entailment,States an expectation of lower capital investment.
+s0782__competition,neutral,Does not state that competition is affecting the company.
+s0782__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0784__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0784__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0784__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0784__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0784__competition,neutral,Does not state that competition is affecting the company.
+s0784__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0785__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0785__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0785__capex_up,contradiction,"Table shows capital expenditures decreased from 39,563 in 2020 to 14,916 in 2021."
+s0785__capex_down,entailment,"Table shows capital expenditures decreased from 39,563 in 2020 to 14,916 in 2021."
+s0785__competition,neutral,Does not state that competition is affecting the company.
+s0785__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0796__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0796__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0796__capex_up,contradiction,States estimated capital spending is less than the original budget.
+s0796__capex_down,entailment,States estimated capital spending is less than the original budget.
+s0796__competition,neutral,Does not state that competition is affecting the company.
+s0796__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0803__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0803__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0803__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0803__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0803__competition,neutral,Does not state that competition is affecting the company.
+s0803__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0806__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0806__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0806__capex_up,entailment,States capital expenditures increased compared with the prior year.
+s0806__capex_down,contradiction,States capital expenditures increased compared with the prior year.
+s0806__competition,neutral,Does not state that competition is affecting the company.
+s0806__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0808__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0808__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0808__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0808__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0808__competition,neutral,Does not state that competition is affecting the company.
+s0808__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0812__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0812__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0812__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0812__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0812__competition,neutral,Does not state that competition is affecting the company.
+s0812__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0818__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0818__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0818__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0818__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0818__competition,neutral,Does not state that competition is affecting the company.
+s0818__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0820__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0820__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0820__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0820__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0820__competition,neutral,Does not state that competition is affecting the company.
+s0820__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0824__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0824__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0824__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0824__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0824__competition,neutral,Does not state that competition is affecting the company.
+s0824__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0827__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0827__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0827__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0827__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0827__competition,neutral,Does not state that competition is affecting the company.
+s0827__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0835__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0835__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0835__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0835__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0835__competition,neutral,Does not state that competition is affecting the company.
+s0835__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0843__ai_demand_up,entailment,States advances in generative AI are driving demand for more compute.
+s0843__ai_demand_down,contradiction,States advances in generative AI are driving demand for more compute.
+s0843__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0843__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0843__competition,neutral,Does not state that competition is affecting the company.
+s0843__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0850__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0850__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0850__capex_up,neutral,"Describes an oil & gas industry downturn in capital spending, not the company’s own capex."
+s0850__capex_down,neutral,"Describes an oil & gas industry downturn in capital spending, not the company’s own capex."
+s0850__competition,neutral,Does not state that competition is affecting the company.
+s0850__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0856__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0856__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0856__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0856__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0856__competition,neutral,Does not state that competition is affecting the company.
+s0856__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0857__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0857__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0857__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0857__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0857__competition,neutral,Does not state that competition is affecting the company.
+s0857__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0860__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0860__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0860__capex_up,contradiction,States capital spending is a decrease from 2021.
+s0860__capex_down,entailment,States capital spending is a decrease from 2021.
+s0860__competition,neutral,Does not state that competition is affecting the company.
+s0860__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0861__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0861__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0861__capex_up,contradiction,States capex is down a little bit.
+s0861__capex_down,entailment,States capex is down a little bit.
+s0861__competition,neutral,Does not state that competition is affecting the company.
+s0861__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0869__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0869__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0869__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0869__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0869__competition,neutral,Does not state that competition is affecting the company.
+s0869__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0870__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0870__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0870__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0870__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0870__competition,neutral,Does not state that competition is affecting the company.
+s0870__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0873__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0873__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0873__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0873__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0873__competition,neutral,Does not state that competition is affecting the company.
+s0873__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0875__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0875__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0875__capex_up,contradiction,States the midpoint of 2025 capital spending is being reduced.
+s0875__capex_down,entailment,States the midpoint of 2025 capital spending is being reduced.
+s0875__competition,neutral,Does not state that competition is affecting the company.
+s0875__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0878__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0878__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0878__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0878__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0878__competition,neutral,Does not state that competition is affecting the company.
+s0878__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0889__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0889__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0889__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0889__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0889__competition,neutral,Does not state that competition is affecting the company.
+s0889__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0893__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0893__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0893__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0893__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0893__competition,neutral,Does not state that competition is affecting the company.
+s0893__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0896__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0896__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0896__capex_up,contradiction,States capex in Q2 2025 was lower than last year.
+s0896__capex_down,entailment,States capex in Q2 2025 was lower than last year.
+s0896__competition,neutral,Does not state that competition is affecting the company.
+s0896__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0900__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0900__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0900__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0900__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0900__competition,neutral,Does not state that competition is affecting the company.
+s0900__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0907__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0907__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0907__capex_up,contradiction,Table shows capital expenditures decreased from 20.1 to 13.7 (3M) and 68.3 to 49.6 (9M).
+s0907__capex_down,entailment,Table shows capital expenditures decreased in both periods.
+s0907__competition,neutral,Does not state that competition is affecting the company.
+s0907__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0921__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0921__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0921__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0921__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0921__competition,neutral,Does not state that competition is affecting the company.
+s0921__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0924__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0924__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0924__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0924__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0924__competition,neutral,Does not state that competition is affecting the company.
+s0924__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0930__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0930__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0930__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0930__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0930__competition,neutral,Does not state that competition is affecting the company.
+s0930__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0934__ai_demand_up,entailment,States demand recovery was driven primarily by AI technology applications.
+s0934__ai_demand_down,contradiction,States demand recovery was driven primarily by AI technology applications.
+s0934__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0934__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0934__competition,neutral,Does not state that competition is affecting the company.
+s0934__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0935__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0935__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0935__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0935__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0935__competition,neutral,Does not state that competition is affecting the company.
+s0935__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0947__ai_demand_up,entailment,States orders grew in AI-driven network and data center applications.
+s0947__ai_demand_down,contradiction,States orders grew in AI-driven applications.
+s0947__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0947__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0947__competition,neutral,Does not state that competition is affecting the company.
+s0947__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0955__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0955__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0955__capex_up,contradiction,States capital expenditures were 19% below the midpoint of guidance.
+s0955__capex_down,entailment,States capital expenditures were 19% below the midpoint of guidance.
+s0955__competition,neutral,Does not state that competition is affecting the company.
+s0955__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0960__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0960__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0960__capex_up,entailment,States a fiscal 2017 increase in capital expenditures.
+s0960__capex_down,contradiction,States a fiscal 2017 increase in capital expenditures.
+s0960__competition,neutral,Does not state that competition is affecting the company.
+s0960__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0968__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0968__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0968__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0968__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0968__competition,neutral,Does not state that competition is affecting the company.
+s0968__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0970__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0970__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0970__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0970__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0970__competition,neutral,Does not state that competition is affecting the company.
+s0970__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0978__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0978__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0978__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0978__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0978__competition,neutral,Does not state that competition is affecting the company.
+s0978__supply_limited,entailment,States sales declined due to the semiconductor chip shortage.
+s0979__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0979__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0979__capex_up,neutral,Mixed: 3M capex rose (69.6 to 88.2) while 6M capex fell (132.8 to 129.6).
+s0979__capex_down,neutral,Mixed: 3M capex rose (69.6 to 88.2) while 6M capex fell (132.8 to 129.6).
+s0979__competition,neutral,Does not state that competition is affecting the company.
+s0979__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0980__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0980__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0980__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0980__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0980__competition,neutral,Does not state that competition is affecting the company.
+s0980__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0990__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0990__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0990__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0990__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0990__competition,neutral,Does not state that competition is affecting the company.
+s0990__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0993__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0993__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0993__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0993__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0993__competition,neutral,Does not state that competition is affecting the company.
+s0993__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0997__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0997__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0997__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0997__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0997__competition,neutral,Does not state that competition is affecting the company.
+s0997__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
+s0998__ai_demand_up,neutral,Does not state that demand for AI products or services is increasing.
+s0998__ai_demand_down,neutral,Does not state that demand for AI products or services is decreasing.
+s0998__capex_up,neutral,Does not state that the company’s capital spending is increasing.
+s0998__capex_down,neutral,Does not state that the company’s capital spending is decreasing.
+s0998__competition,neutral,Does not state that competition is affecting the company.
+s0998__supply_limited,neutral,Does not state that supply constraints are limiting the company’s ability to meet demand.
