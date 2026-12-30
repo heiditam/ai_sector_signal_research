@@ -1,0 +1,128 @@
+{
+  "run_timestamp_utc": "2026-12-29T16:00:41.779213+00:00",
+  "prompt_version": "extraction-comparison-v1",
+  "models": {
+    "openai": "gpt-6-luna",
+    "deepseek": "deepseek-flash"
+  },
+  "deepseek_base_url": "https://api.deepseek.com",
+  "temperature": {
+    "openai": "provider default (1; only supported value)",
+    "deepseek": 0
+  },
+  "input_file": "/Users/heiditam/Documents/summer_2026/factor_model/outputs/v3/labels/nli_three_way_review_sample_reviewed.csv",
+  "predictions_file": "/Users/heiditam/Documents/summer_2026/factor_model/predictions.jsonl",
+  "metrics": {
+    "openai": {
+      "n": 256,
+      "accuracy": 0.796875,
+      "correct": 204,
+      "gold_counts": {
+        "entailment": 55,
+        "neutral": 191,
+        "contradiction": 10
+      },
+      "prediction_counts": {
+        "entailment": 26,
+        "neutral": 219,
+        "contradiction": 11
+      },
+      "per_label": {
+        "entailment": {
+          "support": 55,
+          "precision": 0.7307692307692307,
+          "recall": 0.34545454545454546,
+          "f1": 0.4691358024691358
+        },
+        "neutral": {
+          "support": 191,
+          "precision": 0.817351598173516,
+          "recall": 0.93717277486911,
+          "f1": 0.8731707317073171
+        },
+        "contradiction": {
+          "support": 10,
+          "precision": 0.5454545454545454,
+          "recall": 0.6,
+          "f1": 0.5714285714285714
+        }
+      },
+      "confusion_matrix_rows_gold_columns_prediction": {
+        "entailment": {
+          "entailment": 19,
+          "neutral": 36,
+          "contradiction": 0
+        },
+        "neutral": {
+          "entailment": 7,
+          "neutral": 179,
+          "contradiction": 5
+        },
+        "contradiction": {
+          "entailment": 0,
+          "neutral": 4,
+          "contradiction": 6
+        }
+      }
+    },
+    "deepseek": {
+      "n": 256,
+      "accuracy": 0.80078125,
+      "correct": 205,
+      "gold_counts": {
+        "entailment": 55,
+        "neutral": 191,
+        "contradiction": 10
+      },
+      "prediction_counts": {
+        "entailment": 25,
+        "neutral": 222,
+        "contradiction": 9
+      },
+      "per_label": {
+        "entailment": {
+          "support": 55,
+          "precision": 0.72,
+          "recall": 0.32727272727272727,
+          "f1": 0.45
+        },
+        "neutral": {
+          "support": 191,
+          "precision": 0.8153153153153153,
+          "recall": 0.9476439790575916,
+          "f1": 0.8765133171912833
+        },
+        "contradiction": {
+          "support": 10,
+          "precision": 0.6666666666666666,
+          "recall": 0.6,
+          "f1": 0.631578947368421
+        }
+      },
+      "confusion_matrix_rows_gold_columns_prediction": {
+        "entailment": {
+          "entailment": 18,
+          "neutral": 37,
+          "contradiction": 0
+        },
+        "neutral": {
+          "entailment": 7,
+          "neutral": 181,
+          "contradiction": 3
+        },
+        "contradiction": {
+          "entailment": 0,
+          "neutral": 4,
+          "contradiction": 6
+        }
+      }
+    }
+  },
+  "paired_correctness": {
+    "both_correct": 202,
+    "openai_only_correct": 2,
+    "deepseek_only_correct": 3,
+    "both_wrong": 49
+  },
+  "note": "This three-way LLM evaluation does not use the separate NLI 0.8 threshold."
+}
