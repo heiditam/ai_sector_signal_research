@@ -1,0 +1,276 @@
+
+# ============================================================
+# FinNLP 2027 Project Configuration
+# ============================================================
+
+project:
+  name: "Guardrailed LLM Agents for Financial Signal Extraction from SEC 8-K Filings"
+  short_name: "FinNLP-8K-Agent"
+  conference: "FinNLP 2027"
+  submission_target: "2027-04-16"
+  official_deadline: "2027-04-23"
+
+  research_goal: >
+    Develop and evaluate guardrailed LLM agents that extract
+    structured financial signals from SEC 8-K filings and assess
+    their usefulness for predicting subsequent financial returns.
+
+  research_questions:
+    - "Can guardrailed LLM agents reliably extract financial signals from SEC 8-K filings?"
+    - "How do different LLMs compare in extraction accuracy and consistency?"
+    - "Do agent-based extraction workflows improve over simpler LLM extraction baselines?"
+    - "Do extracted signals provide useful information for financial return prediction?"
+
+# ------------------------------------------------------------
+# Timeline
+# ------------------------------------------------------------
+
+timeline:
+  model_selection_and_configuration: "2026-12-31"
+  synthetic_test_suite: "2027-01-02/2027-01-03"
+  extraction_and_agent_development: "2027-02-08/2027-03-07"
+  formal_evaluation: "2027-03-08/2027-03-14"
+  experiment_freeze: "2027-03-21"
+  holdout_evaluation: "2027-04-06/2027-04-10"
+  target_submission: "2027-04-16"
+
+# ------------------------------------------------------------
+# Model configuration
+# ------------------------------------------------------------
+
+models:
+  agent:
+    provider: "openai"
+    model_family: "GPT"
+    model_id: null
+    status: "provisional"
+    role: >
+      Orchestrate extraction workflows, apply guardrails,
+      validate structured outputs, and manage tool interactions.
+    selection_note: >
+      GPT is the provisional agent candidate. Finalize the exact
+      API model ID after verifying availability and testing
+      orchestration and tool-use performance.
+
+  extraction:
+    primary:
+      provider: "openai"
+      model_family: "GPT"
+      model_id: null
+      status: "provisional"
+      selection_note: >
+        GPT is the leading candidate based on the preliminary
+        three-way NLI comparison. This is not yet proof of superior
+        performance on the final 8-K extraction task.
+
+    secondary:
+      provider: "anthropic"
+      model_family: "Claude Sonnet"
+      model_id: null
+      status: "pending_validation"
+      selection_note: >
+        Use as an independent model-family comparison.
+        Confirm the exact API model ID and evaluate on the same
+        test cases as the primary extraction model.
+
+  preliminary_baseline:
+    provider: "deepseek"
+    model_id: "deepseek-flash"
+    status: "benchmark_only"
+    reason: >
+      Included in the preliminary comparison. Do not make it a
+      permanent primary model solely because it was accessible
+      during the initial work in China.
+
+  model_pinning:
+    require_exact_api_model_id: true
+    record_provider: true
+    record_model_snapshot: true
+    record_date_pinned: true
+    record_temperature: true
+    record_prompt_version: true
+    record_api_parameters: true
+
+# ------------------------------------------------------------
+# Preliminary model comparison
+# ------------------------------------------------------------
+
+preliminary_evaluation:
+  date: "2026-12-30"
+  task: "Three-way NLI classification"
+  sample_size: 221
+  prompt_version: "extraction-comparison-v1"
+  labels:
+    - "entailment"
+    - "neutral"
+    - "contradiction"
+
+  results:
+    gpt:
+      accuracy: 0.8281
+      correct: 183
+      entailment_recall: 0.3818
+      neutral_recall: 1.0000
+      contradiction_recall: 0.6000
+
+    deepseek:
+      accuracy: 0.8145
+      correct: 180
+      entailment_recall: 0.3273
+      neutral_recall: 1.0000
+      contradiction_recall: 0.6000
+
+  paired_correctness:
+    both_correct: 179
+    gpt_only_correct: 4
+    deepseek_only_correct: 1
+    both_wrong: 37
+
+  limitations:
+    - "GPT used provider-default temperature; DeepSeek used temperature 0."
+    - "The evaluation is NLI classification, not the complete 8-K extraction task."
+    - "Both models show a strong tendency to predict neutral."
+    - "The observed accuracy difference is preliminary and should not be treated as conclusive."
+
+# ------------------------------------------------------------
+# Data and annotation
+# ------------------------------------------------------------
+
+data:
+  primary_source: "SEC EDGAR"
+  document_type: "8-K"
+  document_format: "SEC filing text"
+
+  labels:
+    annotation_status: "in_progress"
+    manually_labeled_examples: 150
+    preliminary_evaluation_examples: 221
+    annotation_method: "human_review"
+    label_consistency: "to_be_evaluated"
+
+  data_splits:
+    train: "to_be_defined"
+    validation: "to_be_defined"
+    test: "to_be_defined"
+    holdout: "to_be_defined"
+
+  leakage_controls:
+    prevent_temporal_leakage: true
+    prevent_duplicate_filings_across_splits: true
+    preserve_filing_dates: true
+
+# ------------------------------------------------------------
+# Extraction task
+# ------------------------------------------------------------
+
+extraction:
+  output_format: "json"
+  require_schema_validation: true
+  require_evidence_spans: true
+  require_source_citations: true
+  allow_abstention: true
+
+  test_categories:
+    - "negation"
+    - "event direction"
+    - "hedging and uncertainty"
+    - "product launches"
+    - "financially material announcements"
+
+  evaluation:
+    metrics:
+      - "accuracy"
+      - "precision"
+      - "recall"
+      - "f1"
+      - "evidence_support"
+      - "schema_validity"
+
+# ------------------------------------------------------------
+# Agent design and guardrails
+# ------------------------------------------------------------
+
+agent_design:
+  structured_outputs: true
+  evidence_grounding: true
+  schema_validation: true
+  unsupported_inference_check: true
+  abstention_supported: true
+  retry_on_invalid_output: true
+
+  guardrails:
+    - "Do not infer facts absent from the filing."
+    - "Every extracted signal must have supporting evidence."
+    - "Distinguish explicit statements from inferred implications."
+    - "Preserve uncertainty and negation."
+    - "Return a defined abstention value when evidence is insufficient."
+    - "Validate all outputs against the extraction schema."
+
+# ------------------------------------------------------------
+# Experimental design
+# ------------------------------------------------------------
+
+experiments:
+  seeds: 3
+  conditions: 4
+  synthetic_test_suite:
+    enabled: true
+    focus:
+      - "negation"
+      - "directionality"
+      - "hedging"
+      - "product_launches"
+
+  formal_evaluation:
+    planned_start: "2027-03-08"
+    planned_end: "2027-03-14"
+
+  holdout:
+    planned_start: "2027-04-06"
+    planned_end: "2027-04-10"
+    run_once: true
+    no_prompt_tuning_after_holdout: true
+
+  freeze:
+    date: "2027-03-21"
+    max_finalists: 5
+    freeze_agent_configuration: true
+    freeze_extraction_prompts: true
+
+# ------------------------------------------------------------
+# Reproducibility
+# ------------------------------------------------------------
+
+reproducibility:
+  version_control: "git"
+  log_every_model_call: true
+  save_raw_responses: true
+  save_parsed_outputs: true
+  save_evaluation_metrics: true
+  save_prompt_versions: true
+  save_model_parameters: true
+  record_run_timestamps: true
+
+  required_run_metadata:
+    - "run_id"
+    - "timestamp_utc"
+    - "model_provider"
+    - "model_id"
+    - "prompt_version"
+    - "temperature"
+    - "dataset_version"
+    - "random_seed"
+    - "evaluation_metrics"
+
+# ------------------------------------------------------------
+# Current project status
+# ------------------------------------------------------------
+
+status:
+  phase: "model_selection_and_configuration"
+  agent_model: "provisional"
+  primary_extraction_model: "provisional"
+  secondary_extraction_model: "pending_validation"
+  extraction_schema: "to_be_finalized"
+  synthetic_test_suite: "not_started"
+  preregistration: "draft"
