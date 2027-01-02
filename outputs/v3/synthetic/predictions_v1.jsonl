@@ -1,0 +1,16 @@
+{"id": "NEG-001", "predicted": {"event_status": "asserted", "direction": "positive"}}
+{"id": "NEG-002", "predicted": {"event_status": "negated", "direction": "negative"}}
+{"id": "NEG-003", "predicted": {"event_status": "asserted", "direction": "neutral"}}
+{"id": "NEG-004", "predicted": {"event_status": "negated", "direction": "uncertain"}}
+{"id": "NEG-005", "predicted": {"event_status": "asserted", "direction": "positive"}}
+{"id": "NEG-006", "predicted": {"event_status": "negated", "direction": "negative"}}
+{"id": "NEG-007", "predicted": {"event_status": "denied", "direction": "positive"}}
+{"id": "NEG-008", "predicted": {"event_status": "asserted", "direction": "positive"}}
+{"id": "DIR-001", "predicted": {"event_status": "asserted", "direction": "positive"}}
+{"id": "DIR-002", "predicted": {"event_status": "asserted", "direction": "negative"}}
+{"id": "DIR-003", "predicted": {"event_status": "asserted", "direction": "positive"}}
+{"id": "DIR-004", "predicted": {"event_status": "asserted", "direction": "negative"}}
+{"id": "DIR-005", "predicted": {"event_status": "asserted", "direction": "positive"}}
+{"id": "DIR-006", "predicted": {"event_status": "asserted", "direction": "negative"}}
+{"id": "DIR-007", "predicted": {"event_status": "asserted", "direction": "uncertain"}}
+{"id": "DIR-008", "predicted": {"event_status": "asserted", "direction": "negative"}}

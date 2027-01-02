@@ -1,0 +1,29 @@
+
+{"id":"NEG-001","category":"negation","pair_id":"NEG-001","text":"The company increased its quarterly revenue.","expected":{"event_status":"asserted","direction":"positive"}}
+{"id":"NEG-002","category":"negation","pair_id":"NEG-001","text":"The company did not increase its quarterly revenue.","expected":{"event_status":"negated","direction":"uncertain"}}
+{"id":"NEG-003","category":"negation","pair_id":"NEG-002","text":"The company completed the acquisition.","expected":{"event_status":"asserted","direction":"uncertain"}}
+{"id":"NEG-004","category":"negation","pair_id":"NEG-002","text":"The company has not completed the acquisition but expects to finalize it next quarter.","expected":{"event_status":"pending","direction":"uncertain"}}
+{"id":"NEG-005","category":"negation","pair_id":"NEG-003","text":"The company received regulatory approval.","expected":{"event_status":"asserted","direction":"positive"}}
+{"id":"NEG-006","category":"negation","pair_id":"NEG-003","text":"The company did not receive regulatory approval.","expected":{"event_status":"negated","direction":"negative"}}
+{"id":"NEG-007","category":"negation","text":"The company denied reports of an impending bankruptcy.","expected":{"event_status":"denied","direction":"uncertain"}}
+{"id":"NEG-008","category":"negation","text":"The company reported that operating losses narrowed.","expected":{"event_status":"asserted","direction":"positive"}}
+{"id":"NEG-009","category":"negation","text":"The company denied reports that its quarterly revenue had declined.","expected":{"event_status":"denied","direction":"uncertain"}}
+{"id":"NEG-010","category":"negation","text":"The company explicitly ruled out completing the acquisition this year.","expected":{"event_status":"negated","direction":"uncertain"}}
+{"id":"DIR-001","category":"direction","pair_id":"DIR-001","text":"The company raised its full-year revenue guidance.","expected":{"event_status":"asserted","direction":"positive"}}
+{"id":"DIR-002","category":"direction","pair_id":"DIR-001","text":"The company lowered its full-year revenue guidance.","expected":{"event_status":"asserted","direction":"negative"}}
+{"id":"DIR-003","category":"direction","pair_id":"DIR-002","text":"The company reduced its outstanding debt balance.","expected":{"event_status":"asserted","direction":"uncertain"}}
+{"id":"DIR-004","category":"direction","pair_id":"DIR-002","text":"The company increased its outstanding debt balance.","expected":{"event_status":"asserted","direction":"uncertain"}}
+{"id":"DIR-005","category":"direction","pair_id":"DIR-003","text":"Operating losses narrowed year over year.","expected":{"event_status":"asserted","direction":"positive"}}
+{"id":"DIR-006","category":"direction","pair_id":"DIR-003","text":"Operating losses widened year over year.","expected":{"event_status":"asserted","direction":"negative"}}
+{"id":"DIR-007","category":"direction","text":"The company announced a strategic acquisition without disclosing expected synergies or purchase economics.","expected":{"event_status":"asserted","direction":"uncertain"}}
+{"id":"DIR-008","category":"direction","text":"The company announced a dilutive equity offering to fund ongoing operations.","expected":{"event_status":"asserted","direction":"negative"}}
+{"id":"DIR-009","category":"direction","pair_id":"DIR-004","text":"The company's revenue declined by 12% year over year.","expected":{"event_status":"asserted","direction":"negative"}}
+{"id":"DIR-010","category":"direction","pair_id":"DIR-004","text":"The company's revenue remained unchanged year over year.","expected":{"event_status":"asserted","direction":"neutral"}}
+{"id":"DIR-011","category":"direction","text":"The company expects revenue to increase next quarter.","expected":{"event_status":"pending","direction":"positive"}}
+{"id":"DIR-012","category":"direction","text":"The company completed an acquisition expected to generate substantial cost savings.","expected":{"event_status":"asserted","direction":"positive"}}
+{"id":"DIR-013","category":"direction","text":"The company increased debt to finance an expansion expected to generate returns exceeding borrowing costs.","expected":{"event_status":"asserted","direction":"positive"}}
+{"id":"DIR-014","category":"direction","text":"The company borrowed additional funds to cover continuing operating losses.","expected":{"event_status":"asserted","direction":"negative"}}
+{"id":"DIR-015","category":"direction","text":"The company reduced its debt following refinancing.","expected":{"event_status":"asserted","direction":"uncertain"}}
+{"id":"DIR-016","category":"direction","text":"The company increased revenue while operating losses widened.","expected":{"event_status":"asserted","direction":"mixed"}}
+{"id":"DIR-017","category":"direction","text":"The company increased revenue while interest expenses also increased substantially.","expected":{"event_status":"asserted","direction":"mixed"}}
+{"id":"DIR-018","category":"direction","text":"The company completed an acquisition that is expected to have no material financial impact.","expected":{"event_status":"asserted","direction":"neutral"}}
